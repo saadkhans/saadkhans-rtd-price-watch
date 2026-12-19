@@ -59,7 +59,7 @@ def test_classify(title, segment):
 
 
 def test_ready_to_drink_flag_rescues_missing_volume():
-    title = "Sparkling Protein Water With Vitamin C Tropical Burst 1 Piece Ready To Drink Protein Beverage"
+    title = "Sparkling Protein Water With Vitamin C Tropical Burst, Coconut Water Powder, Dairy Free"
     assert classify(title) is None
     assert classify(title, ready_to_drink=True) == "protein_water"
 
@@ -89,3 +89,32 @@ def test_variant_key_matches_across_retailers():
     assert variant_key("Red Bull Sugar Free Energy Drink 250ml") == ("sugarfree",)
     assert variant_key("Gatorade Zero Lemon-Lime 495ml") != variant_key("Gatorade Lemon-Lime 495ml")
     assert variant_key("Almarai Protein Milk Chocolate 400ml 34g Protein Fat Free No Added Sugar") == ("chocolate",)
+
+
+@pytest.mark.parametrize("title,brand,rtd,segment", [
+    # live noon titles, 19 Dec 2026
+    ("Protein2O 15G Whey Protein Isolate Infused Water, Ready To Drink, Gluten Free, Lactose Free, Flavor Fusion Variety Pack, 16.9 Oz Bottle (Pack Of 12)", "Health & Household", False, "protein_water"),
+    ("Bucked Up Lightly Carbonated Protein Soda - 25g Whey Isolate - RTD - Zero Sugar, Sparkling Protein Soda - 473 ml flavored (Berry Blast)", "bucked_up", False, "protein_water"),
+    ("Performance Protein Shake, Cocoa Pebbles, 30g of Protein, Ready to Drink, On-the-Go Snack, 11.5fl oz, 12 Pack", "Dymatize", False, "protein_shake"),
+    ("Optimum Nutrition Gold Standard Protein Shake, Chocolate, 24g Protein, Ready-to-Drink, Low Sugar | Pack of 12", "optimum_nutrition", True, "protein_shake"),
+    ("Max Protein Nutrition Shake with 30g of Protein, 1g of Sugar, French Vanilla, Liquid, 11 fl oz (Pack of 12)", "Ensure", False, "protein_shake"),
+    ("Green Energy Drink", "Monster", False, "energy"),
+    ("Fruit Punch Sports Drink Pet Bottle", "Gatorade", False, "hydration"),
+    ("WWE Hydration Drink", "Prime Hydration", False, "hydration"),
+    ("Pack Of 2 Hydralite Solution Salty Beverage With Sweetener Apple Flavor 200 Ml", "Hydralyte", False, "hydration"),
+    ("Applied Nutrition ABE Ultimate Pre-Workout Energy Drink, Energy Flavour, 330ml", "applied_nutrition", False, "energy"),
+    # not drinks / not ready to drink
+    ("Turtle Food Stick – 250 ml, Protein-Rich & Calcium", "AQUAFIN", False, None),
+    ("Three Layers Protein Powder Shake Exercise Bottle 500ml", "OUTAD", False, None),
+    ("Protein Shaker Bottle", "Myprotein", False, None),
+    ("PRIME 32 oz Blue Squeeze Sports Water Bottle, BPA Free, Dishwasher Safe", "Prime Hydration", False, None),
+    ("Ultima Replenisher Electrolyte Drink Mix – Tropical Variety Pack, 20 Stickpacks", "ultima_replenisher", False, None),
+    ("Hydration Drops with  Zero Calories and Zero Sugar, 120ml", "elete ELECTROLYTES", False, None),
+    ("Bucked Up Buck Shot Pre-Workout Energy Shot, Watermelon - 59ml", "bucked_up", False, None),
+    ("Clear Whey Protein Isolate Watermelon Flavor 875 G | 35 Servings", "Applied Nutrition", False, None),
+    ("Isopure Protein Powder, Whey Protein Isolate, Post Workout Recovery Drink Mix, Prime Drink, 16 Servings", "isopure", False, None),
+    ("Good Grip Hydrating Primer White", "SHEGLAM", False, None),
+    ("Red Power Can", "Rita", False, None),
+])
+def test_classify_live_noon_titles(title, brand, rtd, segment):
+    assert classify(title, brand, rtd) == segment

@@ -74,6 +74,11 @@ def parse_size(title: str) -> tuple[float | None, int]:
         if unit_ml <= 0 or unit_ml > 10000:
             unit_ml = None
 
+    if unit_ml is None:  # "16.9 Oz Bottle": ounces next to a bottle or can are fluid ounces
+        om = re.search(rf"{_NUM}\s*oz\.?\s*(?:bottles?|cans?|pet)\b", t)
+        if om:
+            unit_ml = round(float(om.group(1).replace(",", ".")) * FL_OZ_ML, 1)
+
     pack = 1
     for i, rx in enumerate(_PACK_RES):
         pm = rx.search(t)
@@ -166,12 +171,23 @@ _NOT_RTD = re.compile(
     r"\b(powder|scoops?|servings?|serv|sachets?|tablets?|effervescent|stick ?packs?|sticks|capsules?|"
     r"gummies|gummy|drink mix|concentrate|syrup|drops|ice[- ]cream|frozen)\b"
 )
+# Words that only rule an item out when it has no volume (a bar or a
+# cookie never prints ml, a protein milk with no size still says "milk").
+_NOT_DRINK = re.compile(
+    r"\b(bars?|cookies?|chips|crisps|pancakes?|cereal|oats|granola|pudding|wafer|biscuits?|cake|"
+    r"candy|gum|food|treats?|snacks?|spread|cheese|isolate|whey protein \d)\b"
+)
+_DRINK = re.compile(
+    r"\b(drinks?|shakes?|milk|water|beverages?|soda|laban|latte|coffee|smoothie|juice|cans?|"
+    r"bottles?|pet|rtd|ready[- ]to[- ]drink|solution|isotonic)\b"
+)
+_RTD_WORDS = re.compile(r"\b(ready[- ]to[- ]drink|rtd)\b")
 _ACCESSORY = re.compile(
     r"\b(shaker|tumbler|flask|infuser|stainless|insulated|bpa|tritan|sipper|lid|straws?|jug|"
     r"water bottle with|motivational|thermos|cooler bag|bottle holder|cup holder|mug)\b"
 )
 _KW = {
-    "protein_water": re.compile(r"\b(protein water|clear protein|clear whey|protein[- ]infused water|sparkling protein|protein2o|protein 2o|hydration protein|protein hydration)\b"),
+    "protein_water": re.compile(r"\b(protein water|clear protein|clear whey|protein[- ]infused water|sparkling protein|protein soda|protein2o|protein 2o|hydration protein|protein hydration)\b"),
     "protein": re.compile(r"\b(protein|muscle milk|high[- ]protein|بروتين)\b"),
     "hydration": re.compile(r"\b(electrolytes?|hydration|hydrate|isotonic|sports? drinks?|rehydration|oral rehydration|ors\b|إلكترول)"),
     "energy": re.compile(r"\b(energy drinks?|energy shot|مشروب طاقة)\b"),
@@ -181,18 +197,24 @@ _KW = {
 def classify(title: str, retailer_brand: str | None = None, ready_to_drink: bool = False) -> str | None:
     """Return the segment id, or None if the item is not a tracked RTD drink."""
     t = norm(title)
+    rtd = ready_to_drink or bool(_RTD_WORDS.search(t))
     unit_ml, _ = parse_size(t)
     if _ACCESSORY.search(t) or _excluded_rx().search(t):
         return None
-    if _NOT_RTD.search(t) and not ready_to_drink:
-        return None
-    if unit_ml is None and not ready_to_drink:
+    if _NOT_RTD.search(t) and not rtd:
         return None
     if unit_ml is not None and (unit_ml < 100 or unit_ml > 2500):
         return None  # shots, syrups and multi-litre water jugs are out of scope
 
     brand = detect_brand(title, retailer_brand)
     hint = brand.hint if brand else None
+    drinkish = rtd or bool(_DRINK.search(t))
+    if unit_ml is None:
+        # no volume printed: keep it only if the title says it is a drink
+        if not drinkish or _NOT_DRINK.search(t):
+            return None
+    elif not (drinkish or hint):
+        return None  # "Turtle Food Stick 250 ml, Protein-Rich"
 
     if _KW["protein_water"].search(t):
         return "protein_water"
