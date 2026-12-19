@@ -1,4 +1,5 @@
 name: Scrape prices
+# Runs daily, on demand (Actions tab > Scrape prices > Run workflow), and when the scraper or its config changes.
 
 on:
   schedule:
