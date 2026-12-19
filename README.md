@@ -4,7 +4,7 @@ A daily scraper that records the best-selling ready-to-drink competitor
 products in Saudi Arabia and the lowest price each one sells for online,
 plus a demo site that lists them.
 
-**Live site:** https://saadkhans.github.io/rtd-price-watch/
+**Live site:** https://saadkhans.github.io/saadkhans-rtd-price-watch/
 
 Segments tracked first (config/landscape.yml):
 
