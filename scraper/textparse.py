@@ -46,6 +46,8 @@ _PACK_RES = [
     re.compile(rf"(?<![\d.])(\d{{1,3}})\s*x\s*{_NUM}\s*({_UNIT})(?![a-z])"),
     # "250ml x 4", "185ml x 30", "500 ml x 12 pcs"
     re.compile(rf"{_NUM}\s*{_UNIT}\s*[x*]\s*(\d{{1,3}})(?![\d.])"),
+    # "Shake Banana 10 - 330 ml" (Nahdi style)
+    re.compile(rf"(?<![\d.])(\d{{1,2}})\s+-\s+{_NUM}\s*({_UNIT})(?![a-z])"),
     # "pack of 12", "case of 24", "box of 6"
     re.compile(r"(?:pack|case|box|set|carton|tray)\s+of\s+(\d{1,3})(?![\d.])"),
     # "12 pack", "12-pack", "24 pcs", "6 cans", "12 bottles", "4 pieces"
@@ -84,7 +86,7 @@ def parse_size(title: str) -> tuple[float | None, int]:
         pm = rx.search(t)
         if not pm:
             continue
-        if i == 0:
+        if i in (0, 2):
             pack = int(pm.group(1))
             unit_ml = _to_ml(pm.group(2), pm.group(3))
         elif i == 1:
@@ -169,7 +171,7 @@ def brand_name(title: str, retailer_brand: str | None = None) -> str:
 # already drops them).
 _NOT_RTD = re.compile(
     r"\b(powder|scoops?|servings?|serv|sachets?|tablets?|effervescent|stick ?packs?|sticks|capsules?|"
-    r"gummies|gummy|drink mix|concentrate|syrup|drops|ice[- ]cream|frozen)\b"
+    r"gummies|gummy|gels?|drink mix|concentrate|syrup|drops|ice[- ]cream|frozen)\b"
 )
 # Words that only rule an item out when it has no volume (a bar or a
 # cookie never prints ml, a protein milk with no size still says "milk").
@@ -181,6 +183,7 @@ _DRINK = re.compile(
     r"\b(drinks?|shakes?|milk|water|beverages?|soda|laban|latte|coffee|smoothie|juice|cans?|"
     r"bottles?|pet|rtd|ready[- ]to[- ]drink|solution|isotonic)\b"
 )
+_WEIGHT = re.compile(rf"(?<![\d.]){_NUM}\s*(g|gm|gms|grams?|kg|kgs|lbs?)\b")
 _RTD_WORDS = re.compile(r"\b(ready[- ]to[- ]drink|rtd)\b")
 _ACCESSORY = re.compile(
     r"\b(shaker|tumbler|flask|infuser|stainless|insulated|bpa|tritan|sipper|lid|straws?|jug|"
@@ -192,6 +195,12 @@ _KW = {
     "hydration": re.compile(r"\b(electrolytes?|hydration|hydrate|isotonic|sports? drinks?|rehydration|oral rehydration|ors\b|إلكترول)"),
     "energy": re.compile(r"\b(energy drinks?|energy shot|مشروب طاقة)\b"),
 }
+
+
+def _grams(m: re.Match) -> float:
+    v = float(m.group(1).replace(",", "."))
+    unit = m.group(2)
+    return v * 1000 if unit.startswith("kg") else v * 453.6 if unit.startswith("lb") else v
 
 
 def classify(title: str, retailer_brand: str | None = None, ready_to_drink: bool = False) -> str | None:
@@ -210,8 +219,11 @@ def classify(title: str, retailer_brand: str | None = None, ready_to_drink: bool
     hint = brand.hint if brand else None
     drinkish = rtd or bool(_DRINK.search(t))
     if unit_ml is None:
-        # no volume printed: keep it only if the title says it is a drink
+        # no volume printed: keep it only if the title says it is a drink,
+        # and not when it is sold by weight ("700 gm", "2 kg" = powder)
         if not drinkish or _NOT_DRINK.search(t):
+            return None
+        if not rtd and any(_grams(m) >= 100 for m in _WEIGHT.finditer(t)):
             return None
     elif not (drinkish or hint):
         return None  # "Turtle Food Stick 250 ml, Protein-Rich"

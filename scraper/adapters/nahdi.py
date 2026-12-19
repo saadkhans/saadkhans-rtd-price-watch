@@ -12,6 +12,8 @@ from scraper.models import Offer
 SITE = "https://www.nahdionline.com/en-sa"
 DEFAULT_PATH = "search/comp1756901173791___prod_en_products"
 PAGE_SIZE = 40
+# Nahdi's own product class; these are powders, gels and supplements
+NOT_RTD_CLASSES = ("WHEY", "POWDER", "PRE WORKOUT", "GAINER", "CREATINE", "AMINO", "BCAA", "VITAMIN")
 
 
 def _num(text) -> float | None:
@@ -27,7 +29,8 @@ def parse_search(data: dict, source: str, offset: int = 0) -> tuple[list[Offer],
     for i, h in enumerate(res.get("hits") or []):
         sar = ((h.get("price") or {}).get("SAR") or {})
         price = _num(sar.get("default"))
-        if not price:
+        cls = str(h.get("imf_class") or "").upper()
+        if not price or any(c in cls for c in NOT_RTD_CLASSES):
             continue
         was = _num(sar.get("default_original_formated"))
         slug = (h.get("url") or "").rstrip("/").split("/")[-1]

@@ -20,6 +20,11 @@ _BLOCK_TEXT = re.compile(
     re.I,
 )
 
+# How a bot-protection layer usually refuses a browser it won't serve:
+# the connection is dropped before any page comes back.
+_REFUSALS = ("ERR_HTTP2_PROTOCOL_ERROR", "ERR_CONNECTION_RESET", "ERR_EMPTY_RESPONSE",
+             "ERR_CONNECTION_CLOSED", "ERR_CONNECTION_REFUSED")
+
 _FETCH_JS = """
 async ({url, method, body, headers}) => {
   try {
@@ -62,8 +67,20 @@ class BrowserSession:
 
     async def open(self) -> None:
         self.page = await self.context.new_page()
-        resp = await self.page.goto(self.origin, wait_until="domcontentloaded", timeout=60000)
-        self.requests += 1
+        resp = None
+        for attempt in (1, 2):   # one retry for a network hiccup, no more
+            try:
+                resp = await self.page.goto(self.origin, wait_until="domcontentloaded", timeout=60000)
+                self.requests += 1
+                break
+            except Exception as exc:  # noqa: BLE001
+                self.requests += 1
+                refused = any(code in str(exc) for code in _REFUSALS)
+                if attempt == 2 or not refused:
+                    if refused:
+                        raise Blocked(f"site refused the connection ({str(exc).splitlines()[0]})") from exc
+                    raise
+                await asyncio.sleep(20)
         status = resp.status if resp else 0
         await self.page.wait_for_timeout(4000)   # let the site set its cookies
         html = await self.page.content()

@@ -118,3 +118,22 @@ def test_variant_key_matches_across_retailers():
 ])
 def test_classify_live_noon_titles(title, brand, rtd, segment):
     assert classify(title, brand, rtd) == segment
+
+
+@pytest.mark.parametrize("title,rtd,segment", [
+    # live Nahdi titles, 19 Dec 2026
+    ("Bio-Synergy Skinny Protein Shake - Chocolate Flavor - 700 gm", False, None),
+    ("Amix Isolyte Sport Drink Lemon-Lime 510 gm", False, None),
+    ("Applied Nutrition Isotonic Energy Gels Variety Pack (Box of 6 Gels)", False, None),
+    ("Atkins Rtd Strong Strawberry Protein Shake - 30 g - 4 pk", False, "protein_shake"),
+    ("U Fit 50g High Protein Shake Banana (8 x 500 g)", True, "protein_shake"),
+    ("Aquatein Protein Water Mango Pro Flavor - 500 ml", True, "protein_water"),
+    ("Aquatein Electrolyte Water Guava Flavor - 300 ml", False, "hydration"),
+])
+def test_classify_live_nahdi_titles(title, rtd, segment):
+    assert classify(title, None, rtd) == segment
+
+
+def test_dash_pack():
+    assert parse_size("U Fit 25g High Protein Shake Banana 10 - 330 ml") == (330, 10)
+    assert parse_size("Leolyte 4X237 Ml") == (237, 4)
