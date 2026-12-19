@@ -24,6 +24,8 @@ def _num(text) -> float | None:
 
 
 def parse_search(data: dict, source: str, offset: int = 0) -> tuple[list[Offer], int]:
+    """Return (drinks on this page, number of result pages). Powders and
+    supplements are skipped here, so paging must not rely on len(offers)."""
     res = (data.get("results") or [data])[0]
     offers = []
     for i, h in enumerate(res.get("hits") or []):
@@ -105,6 +107,6 @@ class Nahdi(Adapter):
                     break
                 out += found
                 self.note(stats, source, len(found))
-                if len(found) < PAGE_SIZE or page + 1 >= pages:
+                if page + 1 >= pages:
                     break
         return out
