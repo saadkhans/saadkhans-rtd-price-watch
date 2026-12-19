@@ -1,0 +1,1533 @@
+{
+ "clusters": {
+  "p01a87e12f1": {
+   "brand": "Ufit",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "ufit|protein_shake|500|8|saltedcaramel",
+   "title": "Ufit High Protein Shake Salted Caramel - 500 ml (8 Pieces)",
+   "unit_ml": 500.0,
+   "variant": [
+    "saltedcaramel"
+   ]
+  },
+  "p03bee2a081": {
+   "brand": "Atkins",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "atkins|protein_shake|0|4|strawberry",
+   "title": "Atkins Rtd Strong Strawberry Protein Shake - 30 g - 4 pk",
+   "unit_ml": null,
+   "variant": [
+    "strawberry"
+   ]
+  },
+  "p0478bacbff": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|0|1|caramel+latte",
+   "title": "Applied Nutrition Critical Whey Protein - Caramel Latte - 2 kg",
+   "unit_ml": null,
+   "variant": [
+    "caramel",
+    "latte"
+   ]
+  },
+  "p079e536d1a": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|500|12|orange",
+   "title": "Vitalix Lean Mass Protein Tango Orange - 500 ml X 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "orange"
+   ]
+  },
+  "p08e85ef2c0": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "aquatein|protein_water|500|1|berry",
+   "title": "Aquatein Protein Water Mix Berry Flavor 500 Ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "berry"
+   ]
+  },
+  "p11f46a2eb8": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "applied-nutrition|hydration|500|12|raspberry",
+   "title": "Applied Nutrition Body Fuel Electrolyte Water - Millions Raspberry - (12 x 500 ml)",
+   "unit_ml": 500.0,
+   "variant": [
+    "raspberry"
+   ]
+  },
+  "p1272ed8d9b": {
+   "brand": "Atkins",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "atkins|protein_shake|0|4|chocolate+peanutbutter",
+   "title": "Atkins Rtd Strong Chocolate Peanut Butter Protein Shake - 30 g - 4 pk",
+   "unit_ml": null,
+   "variant": [
+    "chocolate",
+    "peanutbutter"
+   ]
+  },
+  "p12d6a40480": {
+   "brand": "Musashi",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 6,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "musashi|protein_shake|375|6|chocolate",
+   "title": "Musashi High Protein Drink - Chocolate (375ml × 6)",
+   "unit_ml": 375.0,
+   "variant": [
+    "chocolate"
+   ]
+  },
+  "p13d99624c8": {
+   "brand": "Quest",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "quest|protein_shake|325|1|",
+   "title": "Quest Protein Shake, Vanila, 325 Ml",
+   "unit_ml": 325.0,
+   "variant": []
+  },
+  "p265f5f76e2": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|473|12|cherry",
+   "title": "Vitalix Aqua Protein 25 Sour Cherry 473 Ml X 12 Pcs",
+   "unit_ml": 473.0,
+   "variant": [
+    "cherry"
+   ]
+  },
+  "p272748c4c6": {
+   "brand": "Aqualytes",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "aqualytes|hydration|250|1|lemon",
+   "title": "Aqualytes Electrolyte Water Lemon Flavor 250 Ml",
+   "unit_ml": 250.0,
+   "variant": [
+    "lemon"
+   ]
+  },
+  "p2752ba81e8": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|330|1|saltedcaramel",
+   "title": "U Fit 25g High Protein Shake Salted Caramel 10 - 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "saltedcaramel"
+   ]
+  },
+  "p27d6c92db4": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|500|12|cherry",
+   "title": "Vitalix Lean Mass Protein Sour Cherry 500 Ml X 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "cherry"
+   ]
+  },
+  "p28ed38e22d": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|500|12|kiwi+strawberry",
+   "title": "Vitalix Lean Mass Protein Strawberry & Kiwi 500ml X 12pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "kiwi",
+    "strawberry"
+   ]
+  },
+  "p28f895da9c": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|330|1|strawberry",
+   "title": "U Fit 25g High Protein Shake Strawberry 10 - 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "strawberry"
+   ]
+  },
+  "p2a4d434d0c": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|500|8|chocolate",
+   "title": "Applied Nutrition Protein Shake Double Chocolate - 8 x 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "chocolate"
+   ]
+  },
+  "p2e6cc0a49a": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "aquatein|protein_water|500|1|apple+green",
+   "title": "Aquatein Protein Water Green Apple Flavor 500 Ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "apple",
+    "green"
+   ]
+  },
+  "p3cd4aefa04": {
+   "brand": "Bio-Synergy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "bio-synergy|protein_shake|0|1|vanilla",
+   "title": "Bio-Synergy Skinny Protein Shake Vanilla Flavor - 700 gm",
+   "unit_ml": null,
+   "variant": [
+    "vanilla"
+   ]
+  },
+  "p3f890227d4": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "aquatein|protein_water|500|1|mango+pro",
+   "title": "Aquatein Protein Water Mango Pro Flavor - 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "mango",
+    "pro"
+   ]
+  },
+  "p3fc96547ea": {
+   "brand": "Bio",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "bio|protein_shake|0|1|strawberry",
+   "title": "Bio Synergy Skinny Protein Shake Strawberry Flavour - 700 gm",
+   "unit_ml": null,
+   "variant": [
+    "strawberry"
+   ]
+  },
+  "p4266bdedbe": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|473|12|",
+   "title": "Vitalix Aqua Protein 25 Mojito 473 Ml X 12 Pcs",
+   "unit_ml": 473.0,
+   "variant": []
+  },
+  "p44b326e082": {
+   "brand": "Grenade",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "grenade|protein_shake|330|8|cookiescream",
+   "title": "Grenade Cookies & Cream High Protein Shake 330 ml - 8 Pcs",
+   "unit_ml": 330.0,
+   "variant": [
+    "cookiescream"
+   ]
+  },
+  "p4565fab4da": {
+   "brand": "Atkins",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "atkins|protein_shake|0|4|latte",
+   "title": "Atkins Rtd Strong Cafe Latte Protein Shake - 4 pk - 30 g",
+   "unit_ml": null,
+   "variant": [
+    "latte"
+   ]
+  },
+  "p4590840d0e": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|500|12|berry",
+   "title": "Vitalix Lean Mass Protein Forest Berry 500 Ml X 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "berry"
+   ]
+  },
+  "p4b81e7b202": {
+   "brand": "Pedialyte",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "pedialyte|hydration|200|1|apple",
+   "title": "Pedialyte Solution With Apple Flavor 200 ml",
+   "unit_ml": 200.0,
+   "variant": [
+    "apple"
+   ]
+  },
+  "p4cc1d6fc02": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|500|8|strawberry",
+   "title": "U Fit 50 g High Protein Shake 8 Pcs - Strawberry 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "strawberry"
+   ]
+  },
+  "p4cce3cd9a2": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|473|12|mango+passionfruit",
+   "title": "Vitalix Aqua Protein 25 Mango Passion Fruit 473 Ml X 12 Pcs",
+   "unit_ml": 473.0,
+   "variant": [
+    "mango",
+    "passionfruit"
+   ]
+  },
+  "p5091000bef": {
+   "brand": "Genius Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "genius-nutrition|protein_water|330|1|",
+   "title": "Genius Nutrition Warcry Clear Whey Protein Drink - 330 ml",
+   "unit_ml": 330.0,
+   "variant": []
+  },
+  "p5182432826": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|330|1|chocolate",
+   "title": "U Fit 25g High Protein Shake Chocolate 10 - 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "chocolate"
+   ]
+  },
+  "p51a993e6d7": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "aquatein|hydration|300|1|mango",
+   "title": "Aquatein Electrolyte Water Mango Flavor - 300 ml",
+   "unit_ml": 300.0,
+   "variant": [
+    "mango"
+   ]
+  },
+  "p54043ace7b": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|500|8|vanilla",
+   "title": "Applied Nutrition Protein Shake Vanilla Ice Cream - 8 x 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "vanilla"
+   ]
+  },
+  "p546f74d79e": {
+   "brand": "Quest",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "quest|protein_shake|330|4|chocolate",
+   "title": "Quest Protein Shake Chocolate Milkshake Box Of 4 *330ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "chocolate"
+   ]
+  },
+  "p59d80c0ebf": {
+   "brand": "Ready",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "ready|protein_shake|0|4|",
+   "title": "Atkins Ready to Drink Protein Shake Creamy Cinnamon Swirl - 4pk",
+   "unit_ml": null,
+   "variant": []
+  },
+  "p5bdd8069d5": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 6,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "applied-nutrition|hydration|0|6|",
+   "title": "Applied Nutrition Isotonic Energy Gels Variety Pack (Box of 6 Gels)",
+   "unit_ml": null,
+   "variant": []
+  },
+  "p5da9648db7": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "aquatein|protein_water|500|1|lychee+max",
+   "title": "Aquatein Protein Water Lychee Max Flavor - 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "lychee",
+    "max"
+   ]
+  },
+  "p64fd74a288": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|330|8|vanilla",
+   "title": "Applied Nutrition Protein Shake Vanilla Ice Cream - 8 x 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "vanilla"
+   ]
+  },
+  "p66aad3528f": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "applied-nutrition|hydration|0|12|",
+   "title": "Applied Nutrition Body Fuel Hydration & Vitamin Water - Blackcurrant Millions X 12 Packs",
+   "unit_ml": null,
+   "variant": []
+  },
+  "p6dbbfbcd86": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "aquatein|protein_water|500|1|strawberry",
+   "title": "Aquatein Protein Water Strawberry Flavor 500 Ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "strawberry"
+   ]
+  },
+  "p73f8591ad5": {
+   "brand": "Quest",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "quest|protein_shake|325|1|coffee",
+   "title": "Quest Protein Shake, Coffee, 325ml",
+   "unit_ml": 325.0,
+   "variant": [
+    "coffee"
+   ]
+  },
+  "p74d7b7c5c6": {
+   "brand": "Quest",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "quest|protein_shake|330|4|saltedcaramel",
+   "title": "Quest Protein Shake Salted Caramel Milkshake Box Of 4*330ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "saltedcaramel"
+   ]
+  },
+  "p7e046de397": {
+   "brand": "Quest",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "quest|protein_shake|330|4|vanilla",
+   "title": "Quest Protein Shake Vanilla Milkshake Box Of 4*330ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "vanilla"
+   ]
+  },
+  "p7edb72d800": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "aquatein|hydration|300|1|guava",
+   "title": "Aquatein Electrolyte Water Guava Flavor - 300 ml",
+   "unit_ml": 300.0,
+   "variant": [
+    "guava"
+   ]
+  },
+  "p80bed6fc96": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "applied-nutrition|protein_water|500|12|millionscola",
+   "title": "Applied Nutrition Beef - Xp Clear Protein Drink, Millions Cola (12 x 500 ml Cans)",
+   "unit_ml": 500.0,
+   "variant": [
+    "millionscola"
+   ]
+  },
+  "p818d4e5494": {
+   "brand": "Grenade",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "grenade|protein_shake|330|8|saltedcaramel",
+   "title": "Grenade Salted Caramel High Protein Shake - 330 ml 8 Pcs",
+   "unit_ml": 330.0,
+   "variant": [
+    "saltedcaramel"
+   ]
+  },
+  "p8490e1bb93": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|473|12|kiwi+strawberry",
+   "title": "Vitalix Aqua Protein 25 Strawberry & Kiwi 473 Ml X 12 Pcs",
+   "unit_ml": 473.0,
+   "variant": [
+    "kiwi",
+    "strawberry"
+   ]
+  },
+  "p84b8b32008": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "energy",
+   "signature": "applied-nutrition|energy|330|12|blueraspberry",
+   "title": "Applied Nutrition BODYFUEL Energy Drink - Blue Raspberry (330 ml X 12)",
+   "unit_ml": 330.0,
+   "variant": [
+    "blueraspberry"
+   ]
+  },
+  "p84cdd229e5": {
+   "brand": "Prime",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "prime|hydration|500|12|blueraspberry",
+   "title": "Prime Hydration Drink Blue Raspberry 500 Ml 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "blueraspberry"
+   ]
+  },
+  "p89b8543721": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|473|12|berry",
+   "title": "Vitalix Aqua Protein 25 Forest Berry 473 Ml X 12 Pcs",
+   "unit_ml": 473.0,
+   "variant": [
+    "berry"
+   ]
+  },
+  "p8de76a7f30": {
+   "brand": "Musashi",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 6,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "musashi|protein_shake|375|6|vanilla",
+   "title": "Musashi High Protein Drink - Vanilla (375ml × 6)",
+   "unit_ml": 375.0,
+   "variant": [
+    "vanilla"
+   ]
+  },
+  "p8df07de99b": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|473|12|lemonade+pink",
+   "title": "Vitalix Aqua Protein 25 Pink Lemonade 473 Ml X 12 Pcs",
+   "unit_ml": 473.0,
+   "variant": [
+    "lemonade",
+    "pink"
+   ]
+  },
+  "p8ee022b8a1": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|330|1|vanilla",
+   "title": "U Fit 25g High Protein Shake Vanilla 10 - 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "vanilla"
+   ]
+  },
+  "p90d6bfd4ec": {
+   "brand": "Prime",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "prime|hydration|500|12|lemonlime",
+   "title": "Prime Hydration Drink Lemon Lime 500 Ml 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "lemonlime"
+   ]
+  },
+  "p91ebc89a98": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|500|12|lemonade+pink",
+   "title": "Vitalix Lean Mass Protein Pink Lemonade 500 Ml X 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "lemonade",
+    "pink"
+   ]
+  },
+  "p925503e227": {
+   "brand": "Quest",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "quest|protein_shake|325|1|chocolate",
+   "title": "Quest Protein Shake, Chocolate, 325 Ml",
+   "unit_ml": 325.0,
+   "variant": [
+    "chocolate"
+   ]
+  },
+  "p99292c0d37": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|330|8|chocolate+white",
+   "title": "Applied Nutrition Protein Shake White Chocolate - 8 x 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "chocolate",
+    "white"
+   ]
+  },
+  "p9fd63811a4": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|330|1|banana",
+   "title": "U Fit 25g High Protein Shake Banana 10 - 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "banana"
+   ]
+  },
+  "paac95b7466": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|500|8|banana",
+   "title": "Applied Nutrition High Protein Shake Banana Delight - 8 x 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "banana"
+   ]
+  },
+  "paad0ffe578": {
+   "brand": "Bio-Synergy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "bio-synergy|protein_shake|0|1|chocolate",
+   "title": "Bio-Synergy Skinny Protein Shake - Chocolate Flavor - 700 gm",
+   "unit_ml": null,
+   "variant": [
+    "chocolate"
+   ]
+  },
+  "pab2508ea6e": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|0|1|chocolate",
+   "title": "U Fit 50g High Protein Shake Chocolate (8 x 500 g)",
+   "unit_ml": null,
+   "variant": [
+    "chocolate"
+   ]
+  },
+  "pab9bfb105c": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|500|12|",
+   "title": "Vitalix Lean Mass Protein Mojito 500 Ml X 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": []
+  },
+  "pae5cda770c": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "aquatein|protein_water|500|1|max",
+   "title": "Aquatein Protein Water Mixberry Max Flavor - 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "max"
+   ]
+  },
+  "pb5303be056": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "applied-nutrition|protein_water|500|12|cherryslushie",
+   "title": "Applied Nutrition Beef - XP Clear Protein Drink, Cherry Slushie (12 x 500 ml Cans)",
+   "unit_ml": 500.0,
+   "variant": [
+    "cherryslushie"
+   ]
+  },
+  "pb7b8532e10": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|0|1|",
+   "title": "Applied Nutrition Critical Whey Protein Choco Milk Shake - 2 kg",
+   "unit_ml": null,
+   "variant": []
+  },
+  "pb8e56d0811": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "aquatein|hydration|300|1|lychee",
+   "title": "Aquatein Electrolyte Water Lychee Flavor - 300 ml",
+   "unit_ml": 300.0,
+   "variant": [
+    "lychee"
+   ]
+  },
+  "pb95e54de1e": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|500|12|mango",
+   "title": "Vitalix Lean Mass Protein Mango 500 Ml X 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "mango"
+   ]
+  },
+  "pc150e34881": {
+   "brand": "Quest",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "quest|protein_shake|325|1|saltedcaramel",
+   "title": "Quest Protein Shake, Salted Caramel, 325ml",
+   "unit_ml": 325.0,
+   "variant": [
+    "saltedcaramel"
+   ]
+  },
+  "pc1d312ef00": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "aquatein|hydration|300|1|orange",
+   "title": "Aquatein Electrolyte Water Orange Flavor - 300 ml",
+   "unit_ml": 300.0,
+   "variant": [
+    "orange"
+   ]
+  },
+  "pc6a5fe1c45": {
+   "brand": "Grenade",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "grenade|protein_shake|330|8|",
+   "title": "Grenade Fudge Brownie High Protein Shake 330 ml - 8 Pcs",
+   "unit_ml": 330.0,
+   "variant": []
+  },
+  "pc8e316ef85": {
+   "brand": "Amix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "amix|hydration|0|1|lemonlime",
+   "title": "Amix Isolyte Sport Drink Lemon-Lime 510 gm",
+   "unit_ml": null,
+   "variant": [
+    "lemonlime"
+   ]
+  },
+  "pc994ecaffe": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|500|8|",
+   "title": "Applied Nutrition Protein Shake Strawberries & Cream - 8 x 500 ml",
+   "unit_ml": 500.0,
+   "variant": []
+  },
+  "pcb2d3ba4f9": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|330|1|",
+   "title": "U Fit 25g High Protein Shake Millionaire 10 - 330 ml",
+   "unit_ml": 330.0,
+   "variant": []
+  },
+  "pcd1d25e0af": {
+   "brand": "Amix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "amix|hydration|0|1|orange",
+   "title": "Amix Isolyte Sport Drink Orange 510 gm",
+   "unit_ml": null,
+   "variant": [
+    "orange"
+   ]
+  },
+  "pd65aa5e9e6": {
+   "brand": "Bio-Synergy",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "bio-synergy|protein_shake|0|1|strawberry",
+   "title": "Bio-Synergy Skinny Protein Shake - Strawberry Flavor - 700 gm",
+   "unit_ml": null,
+   "variant": [
+    "strawberry"
+   ]
+  },
+  "pd86d9562a2": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|0|1|diet+strawberry",
+   "title": "Applied Nutrition Diet Whey Protein - Strawberry Shake - 1.8 kg",
+   "unit_ml": null,
+   "variant": [
+    "diet",
+    "strawberry"
+   ]
+  },
+  "pd91de19ac9": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|0|1|banana",
+   "title": "U Fit 50g High Protein Shake Banana (8 x 500 g)",
+   "unit_ml": null,
+   "variant": [
+    "banana"
+   ]
+  },
+  "pda5d53448f": {
+   "brand": "Prime",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "prime|hydration|500|12|strawberry+watermelon",
+   "title": "Prime Hydration Drink Strawberry Watermelon 500ml 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "strawberry",
+    "watermelon"
+   ]
+  },
+  "pdb8dd4e30d": {
+   "brand": "Ready",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "ready|protein_shake|0|4|chocolate+coconut",
+   "title": "Atkins Ready to Drink Protein Shake Creamy Chocolate Coconut - 4pk",
+   "unit_ml": null,
+   "variant": [
+    "chocolate",
+    "coconut"
+   ]
+  },
+  "pe349c698ae": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "applied-nutrition|protein_shake|330|8|",
+   "title": "Applied Nutrition Protein Shake Strawberries & Cream - 8 x 330 ml",
+   "unit_ml": 330.0,
+   "variant": []
+  },
+  "pe835ef241f": {
+   "brand": "Prime",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "prime|hydration|500|12|tropical",
+   "title": "Prime Hydration Drink Tropical 500 Ml 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "tropical"
+   ]
+  },
+  "peff17d74cf": {
+   "brand": "Vitalix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "vitalix|protein_shake|500|12|blueraspberry",
+   "title": "Vitalix Lean Mass Protein Blue Raspberry 500 Ml X 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": [
+    "blueraspberry"
+   ]
+  },
+  "pf10a948ce9": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "aquatein|protein_water|500|1|pineapple+pro",
+   "title": "Aquatein Protein Water Pineapple Pro Flavor - 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "pineapple",
+    "pro"
+   ]
+  },
+  "pf1c2f16b12": {
+   "brand": "Prime",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "prime|hydration|500|12|",
+   "title": "Prime Hydration Drink Ice Pop 500 Ml 12 Pcs",
+   "unit_ml": 500.0,
+   "variant": []
+  },
+  "pf3e9bfc058": {
+   "brand": "Grenade",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 8,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "grenade|protein_shake|330|8|chocolate+white",
+   "title": "Grenade White Chocolate High Protein Shake - 330 ml 8 Pcs",
+   "unit_ml": 330.0,
+   "variant": [
+    "chocolate",
+    "white"
+   ]
+  },
+  "pf51fd4de8c": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "applied-nutrition|protein_water|500|12|pineapple",
+   "title": "Applied Nutrition Beef Xp Clear Protein Drink, Pineapple (12 x 500 ml Cans)",
+   "unit_ml": 500.0,
+   "variant": [
+    "pineapple"
+   ]
+  },
+  "pf601a180da": {
+   "brand": "Amix",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "amix|hydration|0|1|mango",
+   "title": "Amix Isolyte Sport Drink Mango Delicious 510 gm",
+   "unit_ml": null,
+   "variant": [
+    "mango"
+   ]
+  },
+  "pf6e4e11477": {
+   "brand": "Leolyte",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 4,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "hydration",
+   "signature": "leolyte|hydration|237|4|",
+   "title": "Leolyte 4X237 Ml",
+   "unit_ml": 237.0,
+   "variant": []
+  },
+  "pf782a77451": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|330|1|latte",
+   "title": "U Fit 25g High Protein Shake Iced Latte 10 - 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "latte"
+   ]
+  },
+  "pf8535edf99": {
+   "brand": "Aquatein",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "aquatein|protein_water|500|1|lychee+pro",
+   "title": "Aquatein Protein Water Lychee Pro Flavor - 500 ml",
+   "unit_ml": 500.0,
+   "variant": [
+    "lychee",
+    "pro"
+   ]
+  },
+  "pfc0497f007": {
+   "brand": "Applied Nutrition",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 12,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_water",
+   "signature": "applied-nutrition|protein_water|500|12|mixedberry",
+   "title": "Applied Nutrition Beef Xp Clear Protein Drink, Mixed Berry (12 x 500 ml Cans)",
+   "unit_ml": 500.0,
+   "variant": [
+    "mixedberry"
+   ]
+  },
+  "pfd9c8c48f6": {
+   "brand": "U",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "pack": 1,
+   "retailers": [
+    "nahdi"
+   ],
+   "segment": "protein_shake",
+   "signature": "u|protein_shake|330|1|chocolate+white",
+   "title": "U Fit 25g High Protein Shake White Chocolate 10 - 330 ml",
+   "unit_ml": 330.0,
+   "variant": [
+    "chocolate",
+    "white"
+   ]
+  }
+ },
+ "listings": {
+  "nahdi:100890936": "p4b81e7b202",
+  "nahdi:101572577": "pf6e4e11477",
+  "nahdi:102917611": "pf1c2f16b12",
+  "nahdi:102917629": "pda5d53448f",
+  "nahdi:102917637": "p84cdd229e5",
+  "nahdi:102917645": "pf1c2f16b12",
+  "nahdi:102917653": "p90d6bfd4ec",
+  "nahdi:102917661": "pe835ef241f",
+  "nahdi:102922727": "p5091000bef",
+  "nahdi:102948783": "p6dbbfbcd86",
+  "nahdi:102948804": "p2e6cc0a49a",
+  "nahdi:102948812": "p08e85ef2c0",
+  "nahdi:102962956": "p546f74d79e",
+  "nahdi:102962964": "p7e046de397",
+  "nahdi:102962972": "p74d7b7c5c6",
+  "nahdi:103036612": "p272748c4c6",
+  "nahdi:103047696": "p925503e227",
+  "nahdi:103047709": "p13d99624c8",
+  "nahdi:103047717": "pc150e34881",
+  "nahdi:103050060": "paad0ffe578",
+  "nahdi:103050078": "pd65aa5e9e6",
+  "nahdi:103050086": "p3cd4aefa04",
+  "nahdi:103267883": "p3fc96547ea",
+  "nahdi:103518654": "pb7b8532e10",
+  "nahdi:103539041": "pc8e316ef85",
+  "nahdi:103539050": "pf601a180da",
+  "nahdi:103539068": "pcd1d25e0af",
+  "nahdi:103548811": "p12d6a40480",
+  "nahdi:103548829": "p8de76a7f30",
+  "nahdi:103550611": "p28f895da9c",
+  "nahdi:103550620": "p5182432826",
+  "nahdi:103550638": "p8ee022b8a1",
+  "nahdi:103550646": "pf782a77451",
+  "nahdi:103550654": "p9fd63811a4",
+  "nahdi:103550662": "p2752ba81e8",
+  "nahdi:103550671": "pfd9c8c48f6",
+  "nahdi:103550689": "pcb2d3ba4f9",
+  "nahdi:103550697": "p4cc1d6fc02",
+  "nahdi:103550700": "pab2508ea6e",
+  "nahdi:103550718": "p01a87e12f1",
+  "nahdi:103550726": "pd91de19ac9",
+  "nahdi:103576900": "peff17d74cf",
+  "nahdi:103576918": "p4590840d0e",
+  "nahdi:103576926": "pab9bfb105c",
+  "nahdi:103576934": "pb95e54de1e",
+  "nahdi:103576942": "pab9bfb105c",
+  "nahdi:103576951": "p079e536d1a",
+  "nahdi:103576969": "p91ebc89a98",
+  "nahdi:103576977": "pab9bfb105c",
+  "nahdi:103576985": "p28ed38e22d",
+  "nahdi:103576993": "p27d6c92db4",
+  "nahdi:103577056": "p89b8543721",
+  "nahdi:103577064": "p4266bdedbe",
+  "nahdi:103577072": "p4cce3cd9a2",
+  "nahdi:103577081": "p4266bdedbe",
+  "nahdi:103577099": "p8df07de99b",
+  "nahdi:103577101": "p265f5f76e2",
+  "nahdi:103577110": "p8490e1bb93",
+  "nahdi:103608836": "p73f8591ad5",
+  "nahdi:103773858": "p4565fab4da",
+  "nahdi:103773866": "p1272ed8d9b",
+  "nahdi:103773874": "p03bee2a081",
+  "nahdi:103773911": "p59d80c0ebf",
+  "nahdi:103773920": "pdb8dd4e30d",
+  "nahdi:103838640": "p44b326e082",
+  "nahdi:103838658": "pc6a5fe1c45",
+  "nahdi:103838666": "p818d4e5494",
+  "nahdi:103838674": "pc6a5fe1c45",
+  "nahdi:103838682": "pf3e9bfc058",
+  "nahdi:103881293": "pe349c698ae",
+  "nahdi:103881306": "pe349c698ae",
+  "nahdi:103881314": "p64fd74a288",
+  "nahdi:103881322": "p99292c0d37",
+  "nahdi:103881331": "paac95b7466",
+  "nahdi:103881349": "p2a4d434d0c",
+  "nahdi:103881357": "pc994ecaffe",
+  "nahdi:103881365": "p54043ace7b",
+  "nahdi:103881429": "pfc0497f007",
+  "nahdi:103881621": "pd86d9562a2",
+  "nahdi:103881630": "pd86d9562a2",
+  "nahdi:103881832": "p5bdd8069d5",
+  "nahdi:103882659": "p0478bacbff",
+  "nahdi:103886369": "p66aad3528f",
+  "nahdi:103886502": "p11f46a2eb8",
+  "nahdi:103886511": "p84b8b32008",
+  "nahdi:103887732": "pb5303be056",
+  "nahdi:103887741": "p80bed6fc96",
+  "nahdi:103887759": "pf51fd4de8c",
+  "nahdi:104030845": "p7edb72d800",
+  "nahdi:104030853": "pc1d312ef00",
+  "nahdi:104030861": "pb8e56d0811",
+  "nahdi:104030870": "p51a993e6d7",
+  "nahdi:104030888": "pf8535edf99",
+  "nahdi:104030896": "pf10a948ce9",
+  "nahdi:104030909": "p3f890227d4",
+  "nahdi:104030917": "pae5cda770c",
+  "nahdi:104030925": "p5da9648db7"
+ }
+}
