@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-19T11:09:40+00:00",
+ "finished_at": "2026-12-19T11:12:48+00:00",
  "date": "2026-12-19",
  "retailers": {
   "noon": {
@@ -26,21 +26,21 @@
   },
   "nahdi": {
    "status": "ok",
-   "requests": 9,
-   "offers": 225,
+   "requests": 16,
+   "offers": 412,
    "errors": [],
    "sources": {
-    "search:protein water": 28,
-    "search:clear protein": 8,
-    "search:protein drink": 37,
-    "search:protein shake": 33,
-    "search:electrolyte": 39,
-    "search:hydration drink": 32,
+    "search:protein water": 67,
+    "search:clear protein": 12,
+    "search:protein drink": 72,
+    "search:protein shake": 52,
+    "search:electrolyte": 69,
+    "search:hydration drink": 62,
     "search:pedialyte": 9,
-    "search:aquatein": 39
+    "search:aquatein": 69
    },
-   "seconds": 29,
-   "tracked": 78
+   "seconds": 49,
+   "tracked": 83
   },
   "lulu": {
    "status": "blocked",
@@ -54,6 +54,6 @@
    "tracked": 0
   }
  },
- "tracked_listings": 78,
- "products": 73
+ "tracked_listings": 83,
+ "products": 77
 }
