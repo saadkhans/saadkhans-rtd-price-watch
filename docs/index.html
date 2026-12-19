@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RTD Price Watch KSA</title>
+<meta name="description" content="Lowest prices found today for best-selling ready-to-drink protein, hydration and energy drinks across noon, Carrefour KSA, Nahdi and LuLu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <div>
+      <h1 class="brandline">RTD Price Watch <span class="brandline__market">KSA</span></h1>
+      <p class="lede">The lowest price we found for each best-selling ready-to-drink competitor, checked daily across Saudi online stores.</p>
+    </div>
+    <div class="runbox" id="runbox" aria-live="polite">Loading prices…</div>
+  </div>
+</header>
+
+<nav class="wrap segtabs" id="segtabs" role="tablist" aria-label="Drink segments"></nav>
+
+<main class="wrap">
+  <section class="toolbar" aria-label="Filter and sort">
+    <p class="segblurb" id="segblurb"></p>
+    <div class="controls">
+      <label class="field">
+        <span>Search</span>
+        <input id="q" type="search" placeholder="Brand, flavour, size" autocomplete="off">
+      </label>
+      <label class="field">
+        <span>Retailer</span>
+        <select id="retailer"><option value="">All retailers</option></select>
+      </label>
+      <label class="field">
+        <span>Sort by</span>
+        <select id="sort">
+          <option value="rank">Best sellers</option>
+          <option value="price">Lowest price</option>
+          <option value="per100">Lowest per 100 ml</option>
+          <option value="spread">Biggest price gap</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="count" id="count"></p>
+  <ol class="shelf" id="shelf"></ol>
+  <div class="empty" id="empty" hidden></div>
+</main>
+
+<footer class="wrap foot">
+  <div>
+    <h2>How this works</h2>
+    <p>A scraper runs every morning on GitHub Actions. It searches each retailer for protein water, protein shakes, electrolyte, sports and energy drinks, keeps only ready-to-drink items, and matches the same drink across stores by brand, flavour, volume and pack size.</p>
+    <p>Best-seller order combines each product's position in the retailer's own ranking, how many retailers stock it, best-seller badges and review counts.</p>
+  </div>
+  <div>
+    <h2>Read before you rely on it</h2>
+    <p>Prices are what each store showed online at the time of the run, VAT included, for its default delivery area. Store prices, app-only deals and coupons can differ. Not affiliated with any retailer or brand shown.</p>
+    <p><a href="latest.csv" download>Download today's prices (CSV)</a></p>
+  </div>
+</footer>
+
+<template id="ticket-tpl">
+  <li class="ticket">
+    <div class="ticket__strip"></div>
+    <div class="ticket__top">
+      <span class="ticket__rank"></span>
+      <span class="ticket__flags"></span>
+    </div>
+    <div class="ticket__body">
+      <div class="ticket__img"><img alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+      <div class="ticket__id">
+        <p class="ticket__brand"></p>
+        <h3 class="ticket__title"></h3>
+        <p class="ticket__size"></p>
+      </div>
+    </div>
+    <div class="price">
+      <span class="price__cur">SAR</span><span class="price__int"></span><span class="price__dec"></span>
+      <span class="price__was"></span>
+    </div>
+    <p class="ticket__where"></p>
+    <p class="ticket__unit"></p>
+    <div class="ticket__trend"></div>
+    <details class="ticket__offers">
+      <summary></summary>
+      <ul></ul>
+    </details>
+  </li>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+:root {
+  --paper: #ffffff;
+  --shelf: #e9eef1;        /* chiller-cabinet grey the tickets sit on */
+  --ink: #0e2233;          /* deep navy print */
+  --muted: #56687a;
+  --rule: #cdd6dd;
+  --offer: #ffd400;        /* supermarket offer-tag yellow */
+  --seg-protein_water: #00a3a3;
+  --seg-protein_shake: #8a4b2a;
+  --seg-hydration: #1d5bff;
+  --seg-energy: #e0262f;
+  --seg: var(--seg-protein_water);
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --text: "Barlow", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--shelf);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--text);
+}
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--seg-hydration); outline-offset: 2px; }
+
+.wrap { width: min(1240px, 100% - 2rem); margin-inline: auto; }
+
+/* ---------- masthead */
+.masthead { background: var(--paper); border-bottom: 1px solid var(--rule); }
+.masthead__inner {
+  display: grid; grid-template-columns: 1fr auto; gap: 1.5rem 2.5rem;
+  align-items: end; padding-block: 2rem 1.5rem;
+}
+.brandline {
+  margin: 0; font: 800 clamp(2.4rem, 6vw, 4.2rem)/0.9 var(--display);
+  letter-spacing: -0.01em;
+}
+.brandline__market {
+  display: inline-block; font-weight: 600; font-size: 0.42em; vertical-align: 0.95em;
+  padding: 0.1em 0.35em; margin-left: 0.15em; background: var(--ink); color: var(--paper); border-radius: 3px;
+}
+.lede { margin: 0.75rem 0 0; max-width: 34rem; color: var(--muted); font-size: 1.05rem; }
+
+.runbox { font-size: 0.875rem; color: var(--muted); text-align: right; }
+.runbox strong { color: var(--ink); font-weight: 600; }
+.runbox ul { list-style: none; margin: 0.4rem 0 0; padding: 0; display: flex; gap: 0.4rem; flex-wrap: wrap; justify-content: flex-end; }
+.chip { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.15rem 0.55rem; border: 1px solid var(--rule); border-radius: 99px; background: var(--paper); color: var(--ink); }
+.chip::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: #1f9d55; }
+.chip[data-status="blocked"]::before, .chip[data-status="error"]::before { background: var(--seg-energy); }
+.chip[data-status="partial"]::before { background: #d99a00; }
+.chip[data-status="not run"]::before, .chip[data-status="disabled"]::before { background: var(--rule); }
+
+/* ---------- segment tabs */
+.segtabs { display: flex; gap: 0; margin-top: 1.5rem; overflow-x: auto; border-bottom: 2px solid var(--ink); }
+.segtab {
+  flex: 0 0 auto; appearance: none; border: 0; background: none; cursor: pointer;
+  padding: 0.6rem 1.1rem 0.5rem; font: 700 1.25rem/1 var(--display); color: var(--muted);
+  border-top: 6px solid transparent; margin-bottom: -2px; border-bottom: 2px solid transparent;
+}
+.segtab span { font-weight: 500; font-size: 0.95rem; margin-left: 0.25rem; }
+.segtab:hover { color: var(--ink); }
+.segtab[aria-selected="true"] { color: var(--ink); background: var(--paper); border-top-color: var(--tabc); border-bottom-color: var(--paper); }
+
+/* ---------- toolbar */
+.toolbar { display: grid; grid-template-columns: 1fr auto; gap: 1rem 2rem; align-items: end; padding: 1.25rem 0 0.5rem; }
+.segblurb { margin: 0; max-width: 38rem; font-size: 1.05rem; }
+.controls { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.field { display: grid; gap: 0.2rem; font-size: 0.8rem; color: var(--muted); }
+.field input, .field select {
+  font: 500 0.95rem var(--text); color: var(--ink); background: var(--paper);
+  border: 1px solid var(--rule); border-radius: 4px; padding: 0.45rem 0.6rem; min-width: 11rem;
+}
+.count { margin: 0.5rem 0 1rem; color: var(--muted); font-size: 0.9rem; }
+
+/* ---------- the shelf of tickets */
+.shelf {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1rem;
+}
+.ticket {
+  position: relative; background: var(--paper); border-radius: 2px;
+  padding: 0 1rem 0.9rem; display: flex; flex-direction: column;
+  box-shadow: 0 1px 0 var(--rule), 0 6px 0 -3px #d3dbe1;  /* sits on a shelf lip */
+}
+.ticket__strip { height: 8px; margin: 0 -1rem 0.7rem; background: var(--seg); }
+.ticket--own { outline: 3px solid var(--seg); outline-offset: -3px; }
+.ticket__top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; min-height: 1.6rem; }
+.ticket__rank { font: 700 1rem var(--display); color: var(--muted); }
+.ticket__flags { display: flex; gap: 0.3rem; flex-wrap: wrap; justify-content: flex-end; }
+.flag { font: 600 0.75rem/1 var(--text); padding: 0.3rem 0.45rem; border-radius: 3px; background: var(--shelf); }
+.flag--offer { background: var(--offer); }
+.flag--own { background: var(--seg); color: #fff; }
+
+.ticket__body { display: grid; grid-template-columns: 72px 1fr; gap: 0.8rem; margin-top: 0.5rem; }
+.ticket--noimg .ticket__body { grid-template-columns: 1fr; }
+.ticket__img { width: 72px; height: 88px; display: grid; place-items: center; }
+.ticket__img img { max-height: 88px; object-fit: contain; }
+.ticket__brand { margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.ticket__title {
+  margin: 0.1rem 0 0.2rem; font: 600 1rem/1.25 var(--text);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.ticket__size { margin: 0; font-size: 0.85rem; color: var(--muted); }
+
+/* the price: the one loud thing on the page */
+.price { display: flex; align-items: flex-start; margin-top: 0.8rem; line-height: 0.82; font-family: var(--display); font-variant-numeric: tabular-nums; }
+.price__cur { font-weight: 700; font-size: 1.05rem; margin: 0.25rem 0.3rem 0 0; }
+.price__int { font-weight: 800; font-size: 3.6rem; letter-spacing: -0.02em; }
+.price__dec { font-weight: 800; font-size: 1.6rem; margin-top: 0.18rem; }
+.price__was { align-self: flex-end; margin-left: auto; font: 500 1rem var(--display); color: var(--muted); text-decoration: line-through; }
+.ticket__where { margin: 0.45rem 0 0; font-weight: 600; }
+.ticket__where a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ticket__unit { margin: 0.1rem 0 0; font-size: 0.875rem; color: var(--muted); }
+
+.ticket__trend { margin-top: 0.6rem; min-height: 34px; font-size: 0.8rem; color: var(--muted); display: flex; align-items: center; gap: 0.5rem; }
+.ticket__trend svg { flex: 0 0 auto; }
+.up { color: var(--seg-energy); font-weight: 600; }
+.down { color: #1f7a45; font-weight: 600; }
+
+.ticket__offers { margin-top: auto; padding-top: 0.6rem; border-top: 1px dashed var(--rule); font-size: 0.9rem; }
+.ticket__offers summary { cursor: pointer; font-weight: 600; padding: 0.3rem 0; }
+.ticket__offers ul { list-style: none; margin: 0.25rem 0 0; padding: 0; }
+.ticket__offers li { display: grid; grid-template-columns: 1fr auto; gap: 0.1rem 0.75rem; padding: 0.4rem 0; border-top: 1px solid var(--shelf); }
+.ticket__offers li .o-name { grid-column: 1 / -1; font-size: 0.8rem; color: var(--muted); }
+.ticket__offers .o-price { font: 700 1.1rem var(--display); font-variant-numeric: tabular-nums; }
+.ticket__offers .o-oos { color: var(--seg-energy); }
+
+.empty { background: var(--paper); padding: 2rem; border-left: 8px solid var(--seg); max-width: 40rem; }
+.empty h2 { margin: 0 0 0.5rem; font: 700 1.6rem var(--display); }
+.empty p { margin: 0; }
+
+/* ---------- footer */
+.foot { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; padding: 3rem 0 4rem; color: var(--muted); font-size: 0.925rem; }
+.foot h2 { margin: 0 0 0.4rem; font: 700 1.2rem var(--display); color: var(--ink); }
+.foot p { margin: 0 0 0.6rem; max-width: 34rem; }
+
+@media (max-width: 760px) {
+  .masthead__inner, .toolbar { grid-template-columns: 1fr; }
+  .runbox { text-align: left; }
+  .runbox ul { justify-content: flex-start; }
+  .field input, .field select { min-width: 0; width: 100%; }
+  .controls { display: grid; grid-template-columns: 1fr 1fr; }
+  .controls .field:first-child { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

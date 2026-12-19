@@ -1,0 +1,95 @@
+# The competitive landscape the scraper tracks.
+# Segments decide where a product shows on the site; brands help the
+# classifier and the cross-retailer matching. Add a brand here and it is
+# picked up on the next run.
+
+own_brands: [Aquatein, Aqualytes]
+
+# Brands whose products in these searches are powders, drops or tablets,
+# never ready-to-drink. Their listings are skipped.
+exclude_brands: [Trace Minerals, oneshot, Liquid I.V., Sports Research, Precision Hydration, Skratch Labs, DripDrop, Redmond, Elete, Nuun]
+
+segments:
+  protein_water:
+    label: Protein water
+    blurb: Clear, water-based protein drinks. Head-to-head with Aquatein PRO and MAX.
+  protein_shake:
+    label: Protein shakes & milk
+    blurb: Ready-to-drink protein milks and shakes from the dairy chiller and sports nutrition aisles.
+  hydration:
+    label: Electrolyte & sports drinks
+    blurb: Sports, electrolyte and rehydration drinks. Head-to-head with Aqualytes.
+  energy:
+    label: Energy drinks
+    blurb: The biggest functional RTD shelf in KSA, tracked for price context.
+
+# hint: segment used only when a product name has no segment keywords
+# (for example "Gatorade Orange 495ml" or "Red Bull 250ml").
+brands:
+  # --- our brands ---
+  - {name: Aquatein, aliases: [aquatein, اكواتين, أكواتين], hint: protein_water}
+  - {name: Aqualytes, aliases: [aqualytes, اكواليتس], hint: hydration}
+
+  # --- protein water ---
+  - {name: Protein2o, aliases: [protein2o, protein 2o], hint: protein_water}
+  - {name: Applied Nutrition, aliases: [applied nutrition]}
+  - {name: Ready, aliases: [ready®, ready clear protein]}
+  - {name: Myprotein, aliases: [myprotein, my protein]}
+  - {name: Isopure, aliases: [isopure]}
+  - {name: Clean Simple Eats, aliases: [clean simple eats]}
+
+  # --- protein shakes & milk ---
+  - {name: Almarai, aliases: [almarai, المراعي]}
+  - {name: Nada, aliases: [nada, ندى]}
+  - {name: Nadec, aliases: [nadec, نادك]}
+  - {name: Yopro, aliases: [yopro]}
+  - {name: Arla, aliases: [arla]}
+  - {name: Alpro, aliases: [alpro]}
+  - {name: Al Safi Danone, aliases: [al safi, alsafi]}
+  - {name: QNT, aliases: [qnt]}
+  - {name: Musashi, aliases: [musashi]}
+  - {name: Vitalix, aliases: [vitalix]}
+  - {name: Barebells, aliases: [barebells]}
+  - {name: Grenade, aliases: [grenade]}
+  - {name: Fairlife, aliases: [fairlife, core power]}
+  - {name: Premier Protein, aliases: [premier protein]}
+  - {name: Muscle Milk, aliases: [muscle milk], hint: protein_shake}
+  - {name: Labrada, aliases: [labrada, lean body]}
+  - {name: Optimum Nutrition, aliases: [optimum nutrition]}
+  - {name: Genius Nutrition, aliases: [genius nutrition]}
+  - {name: Oath, aliases: [oath]}
+  - {name: Chike, aliases: [chike]}
+  - {name: Amix, aliases: [amix]}
+  - {name: Dymatize, aliases: [dymatize]}
+  - {name: Nesquik, aliases: [nesquik]}
+  - {name: Mars, aliases: [mars hi protein, mars protein]}
+  - {name: Snickers, aliases: [snickers hi protein, snickers protein]}
+
+  # --- hydration ---
+  - {name: Gatorade, aliases: [gatorade, جاتوريد], hint: hydration}
+  - {name: Powerade, aliases: [powerade, باورايد], hint: hydration}
+  - {name: Prime, aliases: [prime hydration, prime], hint: hydration}
+  - {name: iPRO, aliases: [ipro], hint: hydration}
+  - {name: Pedialyte, aliases: [pedialyte], hint: hydration}
+  - {name: Hydralyte, aliases: [hydralyte], hint: hydration}
+  - {name: Electrolit, aliases: [electrolit], hint: hydration}
+  - {name: Electrorush, aliases: [electrorush], hint: hydration}
+  - {name: Leolyte, aliases: [leolyte], hint: hydration}
+  - {name: BodyArmor, aliases: [bodyarmor, body armor], hint: hydration}
+  - {name: Lucozade, aliases: [lucozade], hint: hydration}
+  - {name: Oshee, aliases: [oshee], hint: hydration}
+
+  # --- energy ---
+  - {name: Red Bull, aliases: [red bull, redbull, ريد بول], hint: energy}
+  - {name: Monster, aliases: [monster energy, monster], hint: energy}
+  - {name: Code Red, aliases: [code red, كود ريد], hint: energy}
+  - {name: Power Horse, aliases: [power horse, powerhorse, باور هورس], hint: energy}
+  - {name: Sting, aliases: [sting], hint: energy}
+  - {name: Bison, aliases: [bison], hint: energy}
+  - {name: Celsius, aliases: [celsius], hint: energy}
+  - {name: Liftup, aliases: [liftup, lift up], hint: energy}
+  - {name: Battery, aliases: [battery energy, battery classic], hint: energy}
+  - {name: Rockstar, aliases: [rockstar], hint: energy}
+  - {name: XL, aliases: [xl energy], hint: energy}
+  - {name: Hell, aliases: [hell energy], hint: energy}
+  - {name: Reign, aliases: [reign total body], hint: energy}

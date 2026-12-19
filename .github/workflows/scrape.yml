@@ -1,0 +1,58 @@
+name: Scrape prices
+
+on:
+  schedule:
+    - cron: "17 3 * * *"        # 06:17 Riyadh, every day
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "scraper/**"
+      - "config/**"
+      - "requirements.txt"
+      - ".github/workflows/scrape.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Test parsers
+        run: python -m pytest -q
+
+      - name: Scrape
+        run: python -m scraper.run
+
+      - name: Build site data
+        if: always()
+        run: python -m scraper.build_site
+
+      - name: Commit records
+        if: always()
+        run: |
+          git config user.name "rtd-price-watch bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data docs/data.json docs/latest.csv
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Prices $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash
+          git push

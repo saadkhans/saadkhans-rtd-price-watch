@@ -1,0 +1,89 @@
+# Where the scraper looks. Each retailer runs in its own browser tab:
+# the tab opens the retailer's home page once, then calls the same
+# search/category endpoints the website itself uses.
+#
+# Politeness: one request at a time per retailer, a random pause between
+# requests, a page cap per query. A retailer that answers with a block
+# (403/429 or a bot check) is stopped for that run and logged; the
+# scraper never tries to get around a block.
+
+defaults:
+  max_pages: 2
+  delay_seconds: [1.5, 3.5]
+
+# Search terms shared by every search-based retailer.
+queries:
+  - protein water
+  - clear protein
+  - protein2o
+  - protein milk
+  - protein shake
+  - protein drink
+  - muscle milk
+  - sports drink
+  - electrolyte drink
+  - hydration drink
+  - gatorade
+  - powerade
+  - prime hydration
+  - pedialyte
+  - energy drink
+  - red bull
+  - monster energy
+  - code red
+  - power horse
+  - aquatein
+  - aqualytes
+
+retailers:
+  noon:
+    name: noon
+    enabled: true
+    origin: https://www.noon.com/saudi-en/
+    max_pages: 2          # 50 results a page
+
+  carrefour:
+    name: Carrefour KSA
+    enabled: true
+    origin: https://www.carrefourksa.com/mafsau/en/
+    # Category pages ranked by Carrefour's own relevance order.
+    categories:
+      - {id: FKSA1630508, label: Protein milk}
+      - {id: FKSA1550201, label: Sports drinks}
+      - {id: FKSA1550203, label: Energy drinks}
+    # Carrefour search is broad, so only a few targeted terms.
+    queries: [protein shake, electrolyte drink, prime hydration, powerade, red bull, aquatein]
+
+  nahdi:
+    name: Nahdi
+    enabled: true
+    origin: https://www.nahdionline.com/en-sa/
+    queries:
+      - protein water
+      - clear protein
+      - protein drink
+      - protein shake
+      - electrolyte
+      - hydration drink
+      - pedialyte
+      - aquatein
+
+  lulu:
+    name: LuLu KSA
+    enabled: true
+    origin: https://gcc.luluhypermarket.com/en-sa/
+    # LuLu search ranks loosely, so brand-led terms work best.
+    queries:
+      - protein milk
+      - nada protein
+      - almarai protein
+      - protein water
+      - gatorade
+      - powerade
+      - prime hydration
+      - energy drink
+      - red bull
+      - monster energy
+      - code red
+      - power horse
+      - aquatein

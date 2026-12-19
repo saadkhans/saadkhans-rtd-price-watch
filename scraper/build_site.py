@@ -1,0 +1,131 @@
+"""Build docs/data.json (what the demo site shows) from the records.
+
+    python -m scraper.build_site
+"""
+from __future__ import annotations
+
+import csv
+import json
+from collections import defaultdict
+from datetime import date, timedelta
+from pathlib import Path
+
+import yaml
+
+from scraper.pipeline import DATA, group_by_cluster, now_utc, read_history, score
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+CSV_FIELDS = ["segment", "rank", "brand", "title", "retailer", "price", "was_price", "pack",
+              "unit_ml", "per_100ml", "in_stock", "seller", "url", "scraped_at"]
+
+
+def _offer_view(o: dict, names: dict) -> dict:
+    return {
+        "retailer": o["retailer"],
+        "retailer_name": names.get(o["retailer"], o["retailer"]),
+        "name": o["name"],
+        "price": o["price"],
+        "was_price": o.get("was_price"),
+        "per_100ml": o.get("per_100ml"),
+        "url": o["url"],
+        "in_stock": o.get("in_stock", True),
+        "seller": o.get("seller"),
+        "stale": bool(o.get("stale")),
+        "scraped_at": o.get("scraped_at"),
+    }
+
+
+def build() -> dict:
+    landscape = yaml.safe_load((ROOT / "config" / "landscape.yml").read_text(encoding="utf-8"))
+    retailers_cfg = yaml.safe_load((ROOT / "config" / "retailers.yml").read_text(encoding="utf-8"))["retailers"]
+    names = {rid: r.get("name", rid) for rid, r in retailers_cfg.items()}
+
+    offers_path = DATA / "latest_offers.json"
+    offers = json.loads(offers_path.read_text(encoding="utf-8")) if offers_path.exists() else []
+    run_path = DATA / "runs" / "latest.json"
+    run = json.loads(run_path.read_text(encoding="utf-8")) if run_path.exists() else {}
+
+    # daily lowest price per product, last 90 days
+    series: dict[str, dict[str, float]] = defaultdict(dict)
+    for r in read_history(90):
+        try:
+            p = float(r["price"])
+        except (TypeError, ValueError):
+            continue
+        if r.get("in_stock") == "False":
+            continue
+        cur = series[r["cluster_id"]].get(r["date"])
+        series[r["cluster_id"]][r["date"]] = p if cur is None else min(cur, p)
+
+    week_ago = (date.today() - timedelta(days=7)).isoformat()
+    products = []
+    for cid, group in group_by_cluster(offers).items():
+        available = [o for o in group if o.get("in_stock", True)] or group
+        best = min(available, key=lambda o: o["price"])
+        lead = min(group, key=lambda o: (o["rank"], o["retailer"]))   # best-named listing
+        image = next((o["image"] for o in sorted(group, key=lambda o: o["rank"]) if o.get("image")), None)
+        hist = sorted(series.get(cid, {}).items())
+        older = [p for d, p in hist if d <= week_ago]
+        prices = [o["price"] for o in available]
+        products.append({
+            "id": cid,
+            "segment": best["segment"],
+            "brand": best["brand"],
+            "own": any(o.get("own") for o in group),
+            "title": lead["title"],
+            "image": image,
+            "unit_ml": best.get("unit_ml"),
+            "pack": best.get("pack", 1),
+            "protein_g": next((o["protein_g"] for o in group if o.get("protein_g")), None),
+            "score": score(group),
+            "bestseller_badge": any(o.get("is_bestseller") for o in group),
+            "rating": max((o.get("rating") or 0) for o in group) or None,
+            "reviews": max((o.get("rating_count") or 0) for o in group) or None,
+            "best": _offer_view(best, names),
+            "spread": round(max(prices) - min(prices), 2) if len(prices) > 1 else 0,
+            "retailer_count": len({o["retailer"] for o in group}),
+            "offers": [_offer_view(o, names) for o in sorted(group, key=lambda o: (not o.get("in_stock", True), o["price"]))],
+            "history": [[d, p] for d, p in hist],
+            "change_7d": round(best["price"] - older[-1], 2) if older else None,
+        })
+
+    # rank inside each segment by best-seller score
+    by_seg = defaultdict(list)
+    for p in products:
+        by_seg[p["segment"]].append(p)
+    for seg_products in by_seg.values():
+        seg_products.sort(key=lambda p: (-p["score"], p["best"]["price"]))
+        for i, p in enumerate(seg_products, 1):
+            p["rank"] = i
+
+    segments = [{"id": sid, **s, "count": len(by_seg.get(sid, []))} for sid, s in landscape["segments"].items()]
+    site = {
+        "generated_at": now_utc(),
+        "run": run,
+        "segments": segments,
+        "retailers": [{"id": rid, "name": names[rid],
+                       "status": (run.get("retailers", {}).get(rid) or {}).get("status", "not run"),
+                       "listings": sum(1 for o in offers if o["retailer"] == rid)}
+                      for rid in retailers_cfg],
+        "products": sorted(products, key=lambda p: (p["segment"], p["rank"])),
+    }
+    DOCS.mkdir(parents=True, exist_ok=True)
+    (DOCS / "data.json").write_text(json.dumps(site, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+    with open(DOCS / "latest.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=CSV_FIELDS)
+        w.writeheader()
+        for p in site["products"]:
+            for o in p["offers"]:
+                w.writerow({"segment": p["segment"], "rank": p["rank"], "brand": p["brand"], "title": p["title"],
+                            "retailer": o["retailer_name"], "price": o["price"], "was_price": o["was_price"],
+                            "pack": p["pack"], "unit_ml": p["unit_ml"], "per_100ml": o["per_100ml"],
+                            "in_stock": o["in_stock"], "seller": o["seller"], "url": o["url"],
+                            "scraped_at": o["scraped_at"]})
+    return site
+
+
+if __name__ == "__main__":
+    s = build()
+    print(f"site data: {len(s['products'])} products in {len(s['segments'])} segments")

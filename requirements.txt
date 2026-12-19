@@ -1,0 +1,5 @@
+playwright==1.66.1
+parsel==1.12.1
+price-parser==0.5.1
+pyyaml==6.0.5
+pytest==9.2.0
