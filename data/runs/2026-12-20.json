@@ -1,0 +1,59 @@
+{
+ "finished_at": "2026-12-20T09:28:35+00:00",
+ "date": "2026-12-20",
+ "retailers": {
+  "noon": {
+   "status": "blocked",
+   "requests": 2,
+   "offers": 0,
+   "errors": [
+    "site refused the connection (Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.noon.com/saudi-en/)"
+   ],
+   "sources": {},
+   "seconds": 21,
+   "tracked": 0
+  },
+  "carrefour": {
+   "status": "blocked",
+   "requests": 2,
+   "offers": 0,
+   "errors": [
+    "site refused the connection (Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.carrefourksa.com/mafsau/en/)"
+   ],
+   "sources": {},
+   "seconds": 21,
+   "tracked": 0
+  },
+  "nahdi": {
+   "status": "ok",
+   "requests": 16,
+   "offers": 412,
+   "errors": [],
+   "sources": {
+    "search:protein water": 67,
+    "search:clear protein": 12,
+    "search:protein drink": 72,
+    "search:protein shake": 52,
+    "search:electrolyte": 69,
+    "search:hydration drink": 62,
+    "search:pedialyte": 9,
+    "search:aquatein": 69
+   },
+   "seconds": 43,
+   "tracked": 83
+  },
+  "lulu": {
+   "status": "blocked",
+   "requests": 1,
+   "offers": 0,
+   "errors": [
+    "home page answered 403: '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>Attention Required! | Cloudflare</title>\\n<meta charset=\"UTF-8\">\\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\">\\n<meta name=\"robots\" content=\"noindex'"
+   ],
+   "sources": {},
+   "seconds": 4,
+   "tracked": 0
+  }
+ },
+ "tracked_listings": 83,
+ "products": 77
+}
