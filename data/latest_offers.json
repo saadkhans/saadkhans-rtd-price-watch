@@ -34,7 +34,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -77,7 +77,7 @@
    "berry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -120,7 +120,7 @@
    "green"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -164,7 +164,7 @@
    "max"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -206,7 +206,7 @@
    "max"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -249,7 +249,7 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -292,7 +292,7 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -335,140 +335,12 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
   ],
   "cluster_id": "pf8535edf99"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103577101",
-  "name": "Vitalix Aqua Protein 25 Sour Cherry 473 Ml X 12 Pcs",
-  "price": 75.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-sour-cherry-473-ml-x-12-pcs/pdp/103577101",
-  "was_price": 180.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577101_a01429ffe2489d271_62101.png",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "source": "search:protein water",
-  "rank": 15,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103577101",
-  "title": "Vitalix Aqua Protein 25 Sour Cherry 473 Ml X 12 Pcs",
-  "brand": "Vitalix",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 473.0,
-  "pack": 12,
-  "per_unit": 6.25,
-  "per_100ml": 1.32,
-  "variant": [
-   "cherry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
-  "sources": [
-   "search:protein water",
-   "search:protein drink",
-   "search:aquatein"
-  ],
-  "cluster_id": "p265f5f76e2"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103576934",
-  "name": "Vitalix Lean Mass Protein Mango 500 Ml X 12 Pcs",
-  "price": 80.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-mango-500-ml-x-12-pcs/pdp/103576934",
-  "was_price": 216.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576934_a4c91d36456f65e0c_90674.png",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "source": "search:protein drink",
-  "rank": 5,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103576934",
-  "title": "Vitalix Lean Mass Protein Mango 500 Ml X 12 Pcs",
-  "brand": "Vitalix",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 500.0,
-  "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
-  "variant": [
-   "mango"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
-  "sources": [
-   "search:protein water",
-   "search:protein drink",
-   "search:aquatein"
-  ],
-  "cluster_id": "pb95e54de1e"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103576993",
-  "name": "Vitalix Lean Mass Protein Sour Cherry 500 Ml X 12 Pcs",
-  "price": 80.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-sour-cherry-500-ml-x-12-pcs/pdp/103576993",
-  "was_price": 216.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576993_ae9aba59d1558fe6e_67999.png",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "source": "search:protein drink",
-  "rank": 22,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103576993",
-  "title": "Vitalix Lean Mass Protein Sour Cherry 500 Ml X 12 Pcs",
-  "brand": "Vitalix",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 500.0,
-  "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
-  "variant": [
-   "cherry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
-  "sources": [
-   "search:protein water",
-   "search:protein drink"
-  ],
-  "cluster_id": "p27d6c92db4"
  },
  {
   "retailer": "nahdi",
@@ -485,7 +357,7 @@
   "rating_count": null,
   "is_bestseller": false,
   "ready_to_drink": true,
-  "source": "search:aquatein",
+  "source": "search:protein water",
   "rank": 15,
   "currency": "SAR",
   "extra": {
@@ -503,143 +375,13 @@
   "per_100ml": 1.32,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
    "search:aquatein"
   ],
   "cluster_id": "p4266bdedbe"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103577110",
-  "name": "Vitalix Aqua Protein 25 Strawberry & Kiwi 473 Ml X 12 Pcs",
-  "price": 75.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-strawberry-kiwi-473-ml-x-12-pcs/pdp/103577110",
-  "was_price": 180.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577110_a2ce5a0fa93193071_43771.png",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "source": "search:protein drink",
-  "rank": 18,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103577110",
-  "title": "Vitalix Aqua Protein 25 Strawberry & Kiwi 473 Ml X 12 Pcs",
-  "brand": "Vitalix",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 473.0,
-  "pack": 12,
-  "per_unit": 6.25,
-  "per_100ml": 1.32,
-  "variant": [
-   "kiwi",
-   "strawberry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
-  "sources": [
-   "search:protein water",
-   "search:protein drink",
-   "search:aquatein"
-  ],
-  "cluster_id": "p8490e1bb93"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103576985",
-  "name": "Vitalix Lean Mass Protein Strawberry & Kiwi 500ml X 12pcs",
-  "price": 80.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-strawberry-kiwi-500ml-x-12pcs/pdp/103576985",
-  "was_price": 216.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576985_ae883ecdd6ddec0a6_1377.png",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "source": "search:protein drink",
-  "rank": 13,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103576985",
-  "title": "Vitalix Lean Mass Protein Strawberry & Kiwi 500ml X 12pcs",
-  "brand": "Vitalix",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 500.0,
-  "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
-  "variant": [
-   "kiwi",
-   "strawberry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
-  "sources": [
-   "search:protein water",
-   "search:protein drink",
-   "search:aquatein"
-  ],
-  "cluster_id": "p28ed38e22d"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103576900",
-  "name": "Vitalix Lean Mass Protein Blue Raspberry 500 Ml X 12 Pcs",
-  "price": 80.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-blue-raspberry-500-ml-x-12-pcs/pdp/103576900",
-  "was_price": 216.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576900_a3618ab43632dd2c7_42058.png",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "source": "search:protein drink",
-  "rank": 19,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103576900",
-  "title": "Vitalix Lean Mass Protein Blue Raspberry 500 Ml X 12 Pcs",
-  "brand": "Vitalix",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 500.0,
-  "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
-  "variant": [
-   "blueraspberry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
-  "sources": [
-   "search:protein water",
-   "search:protein drink"
-  ],
-  "cluster_id": "peff17d74cf"
  },
  {
   "retailer": "nahdi",
@@ -677,7 +419,7 @@
    "passionfruit"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -687,12 +429,12 @@
  },
  {
   "retailer": "nahdi",
-  "product_id": "103576918",
-  "name": "Vitalix Lean Mass Protein Forest Berry 500 Ml X 12 Pcs",
+  "product_id": "103576934",
+  "name": "Vitalix Lean Mass Protein Mango 500 Ml X 12 Pcs",
   "price": 80.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-forest-berry-500-ml-x-12-pcs/pdp/103576918",
+  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-mango-500-ml-x-12-pcs/pdp/103576934",
   "was_price": 216.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576918_aa220660f82abb451_20676.png",
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576934_a4c91d36456f65e0c_90674.png",
   "brand_raw": null,
   "in_stock": true,
   "seller": null,
@@ -701,14 +443,14 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein drink",
-  "rank": 16,
+  "rank": 5,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
    "fulfilment": "UAE DC"
   },
-  "key": "nahdi:103576918",
-  "title": "Vitalix Lean Mass Protein Forest Berry 500 Ml X 12 Pcs",
+  "key": "nahdi:103576934",
+  "title": "Vitalix Lean Mass Protein Mango 500 Ml X 12 Pcs",
   "brand": "Vitalix",
   "own": false,
   "segment": "protein_shake",
@@ -717,15 +459,103 @@
   "per_unit": 6.67,
   "per_100ml": 1.33,
   "variant": [
-   "berry"
+   "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
-   "search:protein drink"
+   "search:protein drink",
+   "search:aquatein"
   ],
-  "cluster_id": "p4590840d0e"
+  "cluster_id": "pb95e54de1e"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103577101",
+  "name": "Vitalix Aqua Protein 25 Sour Cherry 473 Ml X 12 Pcs",
+  "price": 75.0,
+  "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-sour-cherry-473-ml-x-12-pcs/pdp/103577101",
+  "was_price": 180.0,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577101_a01429ffe2489d271_62101.png",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "source": "search:aquatein",
+  "rank": 16,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
+  "key": "nahdi:103577101",
+  "title": "Vitalix Aqua Protein 25 Sour Cherry 473 Ml X 12 Pcs",
+  "brand": "Vitalix",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 473.0,
+  "pack": 12,
+  "per_unit": 6.25,
+  "per_100ml": 1.32,
+  "variant": [
+   "cherry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-22T10:21:32+00:00",
+  "sources": [
+   "search:protein water",
+   "search:protein drink",
+   "search:aquatein"
+  ],
+  "cluster_id": "p265f5f76e2"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103577110",
+  "name": "Vitalix Aqua Protein 25 Strawberry & Kiwi 473 Ml X 12 Pcs",
+  "price": 75.0,
+  "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-strawberry-kiwi-473-ml-x-12-pcs/pdp/103577110",
+  "was_price": 180.0,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577110_a2ce5a0fa93193071_43771.png",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "source": "search:protein drink",
+  "rank": 19,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
+  "key": "nahdi:103577110",
+  "title": "Vitalix Aqua Protein 25 Strawberry & Kiwi 473 Ml X 12 Pcs",
+  "brand": "Vitalix",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 473.0,
+  "pack": 12,
+  "per_unit": 6.25,
+  "per_100ml": 1.32,
+  "variant": [
+   "kiwi",
+   "strawberry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-22T10:21:32+00:00",
+  "sources": [
+   "search:protein water",
+   "search:protein drink",
+   "search:aquatein"
+  ],
+  "cluster_id": "p8490e1bb93"
  },
  {
   "retailer": "nahdi",
@@ -762,7 +592,7 @@
    "berry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -772,12 +602,12 @@
  },
  {
   "retailer": "nahdi",
-  "product_id": "103576969",
-  "name": "Vitalix Lean Mass Protein Pink Lemonade 500 Ml X 12 Pcs",
+  "product_id": "103576993",
+  "name": "Vitalix Lean Mass Protein Sour Cherry 500 Ml X 12 Pcs",
   "price": 80.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-pink-lemonade-500-ml-x-12-pcs/pdp/103576969",
+  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-sour-cherry-500-ml-x-12-pcs/pdp/103576993",
   "was_price": 216.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576969_af15f986b0b70f36f_53670.png",
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576993_ae9aba59d1558fe6e_67999.png",
   "brand_raw": null,
   "in_stock": true,
   "seller": null,
@@ -786,14 +616,14 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein drink",
-  "rank": 31,
+  "rank": 14,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
    "fulfilment": "UAE DC"
   },
-  "key": "nahdi:103576969",
-  "title": "Vitalix Lean Mass Protein Pink Lemonade 500 Ml X 12 Pcs",
+  "key": "nahdi:103576993",
+  "title": "Vitalix Lean Mass Protein Sour Cherry 500 Ml X 12 Pcs",
   "brand": "Vitalix",
   "own": false,
   "segment": "protein_shake",
@@ -802,17 +632,143 @@
   "per_unit": 6.67,
   "per_100ml": 1.33,
   "variant": [
-   "lemonade",
-   "pink"
+   "cherry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
+  "sources": [
+   "search:protein water",
+   "search:protein drink"
+  ],
+  "cluster_id": "p27d6c92db4"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103576985",
+  "name": "Vitalix Lean Mass Protein Strawberry & Kiwi 500ml X 12pcs",
+  "price": 80.0,
+  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-strawberry-kiwi-500ml-x-12pcs/pdp/103576985",
+  "was_price": 216.0,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576985_ae883ecdd6ddec0a6_1377.png",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "source": "search:protein drink",
+  "rank": 21,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
+  "key": "nahdi:103576985",
+  "title": "Vitalix Lean Mass Protein Strawberry & Kiwi 500ml X 12pcs",
+  "brand": "Vitalix",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 500.0,
+  "pack": 12,
+  "per_unit": 6.67,
+  "per_100ml": 1.33,
+  "variant": [
+   "kiwi",
+   "strawberry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
    "search:aquatein"
   ],
-  "cluster_id": "p91ebc89a98"
+  "cluster_id": "p28ed38e22d"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103576900",
+  "name": "Vitalix Lean Mass Protein Blue Raspberry 500 Ml X 12 Pcs",
+  "price": 80.0,
+  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-blue-raspberry-500-ml-x-12-pcs/pdp/103576900",
+  "was_price": 216.0,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576900_a3618ab43632dd2c7_42058.png",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "source": "search:protein drink",
+  "rank": 16,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
+  "key": "nahdi:103576900",
+  "title": "Vitalix Lean Mass Protein Blue Raspberry 500 Ml X 12 Pcs",
+  "brand": "Vitalix",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 500.0,
+  "pack": 12,
+  "per_unit": 6.67,
+  "per_100ml": 1.33,
+  "variant": [
+   "blueraspberry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-22T10:21:32+00:00",
+  "sources": [
+   "search:protein water",
+   "search:protein drink"
+  ],
+  "cluster_id": "peff17d74cf"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103576918",
+  "name": "Vitalix Lean Mass Protein Forest Berry 500 Ml X 12 Pcs",
+  "price": 80.0,
+  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-forest-berry-500-ml-x-12-pcs/pdp/103576918",
+  "was_price": 216.0,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576918_aa220660f82abb451_20676.png",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "source": "search:protein drink",
+  "rank": 17,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
+  "key": "nahdi:103576918",
+  "title": "Vitalix Lean Mass Protein Forest Berry 500 Ml X 12 Pcs",
+  "brand": "Vitalix",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 500.0,
+  "pack": 12,
+  "per_unit": 6.67,
+  "per_100ml": 1.33,
+  "variant": [
+   "berry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-22T10:21:32+00:00",
+  "sources": [
+   "search:protein water",
+   "search:protein drink"
+  ],
+  "cluster_id": "p4590840d0e"
  },
  {
   "retailer": "nahdi",
@@ -850,7 +806,7 @@
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -860,12 +816,12 @@
  },
  {
   "retailer": "nahdi",
-  "product_id": "103576926",
-  "name": "Vitalix Lean Mass Protein Mojito 500 Ml X 12 Pcs",
+  "product_id": "103576969",
+  "name": "Vitalix Lean Mass Protein Pink Lemonade 500 Ml X 12 Pcs",
   "price": 80.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-mojito-500-ml-x-12-pcs/pdp/103576926",
+  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-pink-lemonade-500-ml-x-12-pcs/pdp/103576969",
   "was_price": 216.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576926_aad6bd63953eacd6a_23308.png",
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576969_af15f986b0b70f36f_53670.png",
   "brand_raw": null,
   "in_stock": true,
   "seller": null,
@@ -874,14 +830,14 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein drink",
-  "rank": 35,
+  "rank": 31,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
    "fulfilment": "UAE DC"
   },
-  "key": "nahdi:103576926",
-  "title": "Vitalix Lean Mass Protein Mojito 500 Ml X 12 Pcs",
+  "key": "nahdi:103576969",
+  "title": "Vitalix Lean Mass Protein Pink Lemonade 500 Ml X 12 Pcs",
   "brand": "Vitalix",
   "own": false,
   "segment": "protein_shake",
@@ -889,14 +845,18 @@
   "pack": 12,
   "per_unit": 6.67,
   "per_100ml": 1.33,
-  "variant": [],
+  "variant": [
+   "lemonade",
+   "pink"
+  ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
-   "search:protein drink"
+   "search:protein drink",
+   "search:aquatein"
   ],
-  "cluster_id": "pab9bfb105c"
+  "cluster_id": "p91ebc89a98"
  },
  {
   "retailer": "nahdi",
@@ -914,7 +874,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein drink",
-  "rank": 37,
+  "rank": 38,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -931,7 +891,47 @@
   "per_100ml": 1.33,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
+  "sources": [
+   "search:protein water",
+   "search:protein drink"
+  ],
+  "cluster_id": "pab9bfb105c"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103576926",
+  "name": "Vitalix Lean Mass Protein Mojito 500 Ml X 12 Pcs",
+  "price": 80.0,
+  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-mojito-500-ml-x-12-pcs/pdp/103576926",
+  "was_price": 216.0,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576926_aad6bd63953eacd6a_23308.png",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "source": "search:protein drink",
+  "rank": 33,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
+  "key": "nahdi:103576926",
+  "title": "Vitalix Lean Mass Protein Mojito 500 Ml X 12 Pcs",
+  "brand": "Vitalix",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 500.0,
+  "pack": 12,
+  "per_unit": 6.67,
+  "per_100ml": 1.33,
+  "variant": [],
+  "protein_g": null,
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -954,7 +954,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein drink",
-  "rank": 45,
+  "rank": 44,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -971,7 +971,7 @@
   "per_100ml": 1.33,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -1013,7 +1013,7 @@
    "mixedberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1057,7 +1057,7 @@
    "cherryslushie"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1101,7 +1101,7 @@
    "pineapple"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1145,7 +1145,7 @@
    "millionscola"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1187,7 +1187,7 @@
   "per_100ml": 4.08,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1230,7 +1230,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink"
   ],
@@ -1271,7 +1271,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink"
   ],
@@ -1293,7 +1293,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 2,
+  "rank": 3,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -1310,7 +1310,7 @@
   "per_100ml": 4.06,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1333,7 +1333,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 3,
+  "rank": 2,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -1352,7 +1352,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1394,7 +1394,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1434,7 +1434,7 @@
   "per_100ml": 5.83,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1476,7 +1476,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1518,7 +1518,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1560,7 +1560,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1602,7 +1602,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1642,7 +1642,7 @@
   "per_100ml": 2.85,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:aquatein"
@@ -1684,7 +1684,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1724,7 +1724,7 @@
   "per_100ml": 4.9,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1766,7 +1766,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:aquatein"
@@ -1808,7 +1808,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1831,7 +1831,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 34,
+  "rank": 33,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -1850,7 +1850,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1890,7 +1890,7 @@
   "per_100ml": 4.09,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1933,7 +1933,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1975,7 +1975,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake",
@@ -2018,12 +2018,54 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
   ],
   "cluster_id": "p9fd63811a4"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103881365",
+  "name": "Applied Nutrition Protein Shake Vanilla Ice Cream - 8 x 500 ml",
+  "price": 65.0,
+  "url": "https://www.nahdionline.com/en-sa/applied-nutrition-protein-shake-vanilla-ice-cream-8-x-500-ml/pdp/103881365",
+  "was_price": 133.22,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103881365_a54552ff493236b3b_28381.jpg",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "source": "search:protein shake",
+  "rank": 7,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
+  "key": "nahdi:103881365",
+  "title": "Applied Nutrition Protein Shake Vanilla Ice Cream - 8 x 500 ml",
+  "brand": "Applied Nutrition",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 500.0,
+  "pack": 8,
+  "per_unit": 8.12,
+  "per_100ml": 1.62,
+  "variant": [
+   "vanilla"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-22T10:21:32+00:00",
+  "sources": [
+   "search:protein drink",
+   "search:protein shake"
+  ],
+  "cluster_id": "p54043ace7b"
  },
  {
   "retailer": "nahdi",
@@ -2060,7 +2102,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2102,7 +2144,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2125,7 +2167,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 42,
+  "rank": 41,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2144,7 +2186,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2167,7 +2209,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 43,
+  "rank": 42,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2186,54 +2228,12 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
   ],
   "cluster_id": "p28f895da9c"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103881365",
-  "name": "Applied Nutrition Protein Shake Vanilla Ice Cream - 8 x 500 ml",
-  "price": 65.0,
-  "url": "https://www.nahdionline.com/en-sa/applied-nutrition-protein-shake-vanilla-ice-cream-8-x-500-ml/pdp/103881365",
-  "was_price": 133.22,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103881365_a54552ff493236b3b_28381.jpg",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "source": "search:protein shake",
-  "rank": 7,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103881365",
-  "title": "Applied Nutrition Protein Shake Vanilla Ice Cream - 8 x 500 ml",
-  "brand": "Applied Nutrition",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 500.0,
-  "pack": 8,
-  "per_unit": 8.12,
-  "per_100ml": 1.62,
-  "variant": [
-   "vanilla"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
-  "sources": [
-   "search:protein drink",
-   "search:protein shake"
-  ],
-  "cluster_id": "p54043ace7b"
  },
  {
   "retailer": "nahdi",
@@ -2251,7 +2251,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 5,
+  "rank": 4,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2270,53 +2270,12 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
   ],
   "cluster_id": "p2a4d434d0c"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103047717",
-  "name": "Quest Protein Shake, Salted Caramel, 325ml",
-  "price": 18.95,
-  "url": "https://www.nahdionline.com/en-sa/quest-protein-shake-salted-caramel-325ml/pdp/103047717",
-  "was_price": null,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103047717_67039e551a824e97f_60709.png",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "source": "search:protein shake",
-  "rank": 4,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "Hubstore"
-  },
-  "key": "nahdi:103047717",
-  "title": "Quest Protein Shake, Salted Caramel, 325ml",
-  "brand": "Quest",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 325.0,
-  "pack": 1,
-  "per_unit": 18.95,
-  "per_100ml": 5.83,
-  "variant": [
-   "saltedcaramel"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
-  "sources": [
-   "search:protein shake"
-  ],
-  "cluster_id": "pc150e34881"
  },
  {
   "retailer": "nahdi",
@@ -2351,11 +2310,53 @@
   "per_100ml": 2.68,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
+   "search:protein drink",
    "search:protein shake"
   ],
   "cluster_id": "pc994ecaffe"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103047717",
+  "name": "Quest Protein Shake, Salted Caramel, 325ml",
+  "price": 18.95,
+  "url": "https://www.nahdionline.com/en-sa/quest-protein-shake-salted-caramel-325ml/pdp/103047717",
+  "was_price": null,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103047717_67039e551a824e97f_60709.png",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "source": "search:protein shake",
+  "rank": 5,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "Hubstore"
+  },
+  "key": "nahdi:103047717",
+  "title": "Quest Protein Shake, Salted Caramel, 325ml",
+  "brand": "Quest",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 325.0,
+  "pack": 1,
+  "per_unit": 18.95,
+  "per_100ml": 5.83,
+  "variant": [
+   "saltedcaramel"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-22T10:21:32+00:00",
+  "sources": [
+   "search:protein shake"
+  ],
+  "cluster_id": "pc150e34881"
  },
  {
   "retailer": "nahdi",
@@ -2392,7 +2393,7 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2414,7 +2415,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 17,
+  "rank": 13,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2434,7 +2435,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2456,7 +2457,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 22,
+  "rank": 21,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2475,7 +2476,7 @@
    "cookiescream"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2497,7 +2498,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 23,
+  "rank": 22,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2514,7 +2515,7 @@
   "per_100ml": 3.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2536,7 +2537,7 @@
   "is_bestseller": false,
   "ready_to_drink": true,
   "source": "search:protein shake",
-  "rank": 24,
+  "rank": 23,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2553,7 +2554,7 @@
   "per_100ml": 4.9,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2595,7 +2596,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2637,7 +2638,7 @@
    "coconut"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2676,7 +2677,7 @@
   "per_100ml": null,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2718,7 +2719,7 @@
    "peanutbutter"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2759,7 +2760,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2800,7 +2801,7 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2841,7 +2842,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2882,7 +2883,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2923,7 +2924,7 @@
    "apple"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:electrolyte",
    "search:pedialyte"
@@ -2946,7 +2947,7 @@
   "is_bestseller": false,
   "ready_to_drink": false,
   "source": "search:hydration drink",
-  "rank": 31,
+  "rank": 33,
   "currency": "SAR",
   "extra": {
    "class": "HYDRATION",
@@ -2965,7 +2966,7 @@
    "raspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:electrolyte",
    "search:hydration drink",
@@ -3008,7 +3009,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:electrolyte",
    "search:hydration drink",
@@ -3051,7 +3052,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3093,7 +3094,7 @@
    "lychee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3135,7 +3136,7 @@
    "guava"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3177,7 +3178,7 @@
    "lemon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3219,7 +3220,7 @@
    "tropical"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3260,7 +3261,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3299,7 +3300,7 @@
   "per_100ml": 2.5,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3340,7 +3341,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3382,7 +3383,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3421,7 +3422,7 @@
   "per_100ml": 2.5,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3460,7 +3461,7 @@
   "per_100ml": 6.39,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-21T10:43:00+00:00",
+  "scraped_at": "2026-12-22T10:21:32+00:00",
   "sources": [
    "search:pedialyte"
   ],
