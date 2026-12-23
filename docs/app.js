@@ -1,7 +1,9 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const STOCK = "running-short";
-  const state = { data: null, seg: null, q: "", retailer: "", sort: "rank", ssort: "risk", show: "attention" };
+  const SALES = "top-sellers";
+  const state = { data: null, seg: null, q: "", retailer: "", sort: "rank", ssort: "risk", show: "attention", scat: "", tsort: "value" };
+  const num = (n) => Math.round(n).toLocaleString("en");
   const STATUS_TEXT = { out: "Out everywhere", short: "Short", falling: "Falling", watch: "Watch", ok: "In stock" };
   const ATTENTION = ["out", "short", "falling"];
 
@@ -40,7 +42,7 @@
     const node = tpl.content.firstElementChild.cloneNode(true);
     node.style.setProperty("--seg", `var(--seg-${p.segment})`);
     if (p.own) node.classList.add("ticket--own");
-    node.querySelector(".ticket__rank").textContent = `#${p.rank} best seller`;
+    node.querySelector(".ticket__rank").textContent = `#${p.rank} in store rankings`;
 
     const flags = node.querySelector(".ticket__flags");
     const flag = (text, cls) => { const s = document.createElement("span"); s.className = `flag ${cls || ""}`; s.textContent = text; flags.append(s); };
@@ -77,6 +79,11 @@
       st.hidden = false;
       st.dataset.status = p.stock.status;
       st.textContent = p.stock.by_retailer.map((r) => `${r.in} of ${r.total} ${r.name} stores have it`).join(", ");
+    }
+    if (p.sales) {
+      const sl = node.querySelector(".ticket__sales");
+      sl.hidden = false;
+      sl.textContent = `Sells about ${num(p.sales.per_day)} a day at Tamimi, #${p.sales.rank} in this category`;
     }
 
     const trend = node.querySelector(".ticket__trend");
@@ -231,16 +238,108 @@
     }
   }
 
+  const MEASURE = {
+    value: { get: (s) => s.sar_per_day, big: (s) => `SAR ${num(s.sar_per_day)}`, small: (s) => `a day, ${num(s.per_day)} units`, share: "of category sales value" },
+    units: { get: (s) => s.per_day, big: (s) => `${num(s.per_day)} units`, small: (s) => `a day, SAR ${num(s.sar_per_day)}`, share: "of units sold in category" },
+    litres: { get: (s) => s.litres_per_day || 0, big: (s) => `${s.litres_per_day == null ? "?" : num(s.litres_per_day)} L`, small: (s) => `a day, ${num(s.per_day)} units`, share: "of litres sold in category" },
+  };
+
+  function sellerRow(p, rank, share, tpl) {
+    const m = MEASURE[state.tsort];
+    const node = tpl.content.firstElementChild.cloneNode(true);
+    node.style.setProperty("--seg", `var(--seg-${p.segment})`);
+    if (p.own) node.classList.add("trow--own");
+    node.querySelector(".trow__rank").textContent = rank;
+    const img = node.querySelector(".trow__img img");
+    const noImage = () => img.closest(".trow__img").remove();
+    if (p.image) { img.src = p.image; img.onerror = noImage; } else noImage();
+    node.querySelector(".trow__brand").textContent = p.own ? `${p.brand}, our product` : p.brand;
+    node.querySelector(".trow__title").textContent = p.title;
+    const tam = p.offers.find((o) => o.retailer === "tamimi");
+    const meta = node.querySelector(".trow__meta");
+    const a = document.createElement("a");
+    a.href = p.best.url; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = `SAR ${sar(p.best.price)} at ${p.best.retailer_name}`;
+    meta.append(`${sizeText(p)}. ${tam ? `SAR ${sar(tam.price)} at Tamimi, lowest ` : "Lowest "}`, a);
+    if (p.stock && ATTENTION.includes(p.stock.status)) {
+      const al = node.querySelector(".trow__alert");
+      al.hidden = false; al.dataset.status = p.stock.status;
+      const r = p.stock.by_retailer.map((x) => `${x.in} of ${x.total} ${x.name} stores have it`).join(", ");
+      al.textContent = `${STATUS_TEXT[p.stock.status]}: ${r}`;
+    }
+    node.querySelector(".sharebar span").style.width = `${Math.max(1, share * 100).toFixed(1)}%`;
+    node.querySelector(".trow__sharetext").textContent = `${(share * 100).toFixed(share < 0.1 ? 1 : 0)}% ${m.share}`;
+    node.querySelector(".trow__big").textContent = m.big(p.sales);
+    node.querySelector(".trow__small").textContent = m.small(p.sales);
+    return node;
+  }
+
+  function renderSales() {
+    const { data } = state;
+    const meta = data.sales || { segments: {}, products: 0 };
+    const m = MEASURE[state.tsort];
+    $("segblurb").textContent = "What sells fastest in each category, from units leaving the shelves at Tamimi's 37 stores. Products Tamimi doesn't carry aren't ranked.";
+    const note = $("historynote");
+    note.hidden = !meta.products;
+    if (meta.products) {
+      const h = meta.hours >= 48 ? `${Math.round(meta.hours / 24)} days` : `${Math.round(meta.hours)} hours`;
+      note.textContent = `Based on ${h} of readings. A store restocked between two readings counts nothing for that stretch, so treat these as minimums.` + (meta.hours < 72 ? " Rankings settle after a few days." : "");
+    }
+
+    const q = state.q.trim().toLowerCase();
+    const wrap = $("topsellers");
+    const tpl = $("trow-tpl");
+    const sections = [];
+    let shown = 0;
+    for (const seg of data.segments) {
+      if (state.scat && seg.id !== state.scat) continue;
+      let list = data.products.filter((p) => p.segment === seg.id && p.sales);
+      if (!list.length) continue;
+      const total = list.reduce((t, p) => t + m.get(p.sales), 0);
+      list.sort((a, b) => m.get(b.sales) - m.get(a.sales));
+      let ranked = list.map((p, i) => ({ p, rank: i + 1, share: total ? m.get(p.sales) / total : 0 }));
+      if (q) ranked = ranked.filter(({ p }) => `${p.brand} ${p.title}`.toLowerCase().includes(q));
+      if (!state.scat && !q) ranked = ranked.slice(0, 10);
+      if (!ranked.length) continue;
+      shown += ranked.length;
+      const sec = document.createElement("section");
+      sec.className = "tsec";
+      sec.style.setProperty("--seg", `var(--seg-${seg.id})`);
+      const head = document.createElement("header");
+      head.className = "tsec__head";
+      const t = meta.segments[seg.id] || {};
+      head.innerHTML = `<h2></h2><p></p>`;
+      head.querySelector("h2").textContent = seg.label;
+      head.querySelector("p").textContent = `Tamimi sells about SAR ${num(t.sar_per_day || 0)} a day of the ${list.length} drinks ranked here, ${num(t.units_per_day || 0)} units.`;
+      const ol = document.createElement("ol");
+      ol.className = "tlist";
+      ol.append(...ranked.map(({ p, rank, share }) => sellerRow(p, rank, share, tpl)));
+      sec.append(head, ol);
+      sections.push(sec);
+    }
+    wrap.replaceChildren(...sections);
+    $("count").textContent = meta.products ? `${shown} shown of ${meta.products} drinks with sales measured.` : "";
+    const empty = $("empty");
+    empty.hidden = shown > 0;
+    empty.style.setProperty("--seg", "var(--ink)");
+    if (!shown) {
+      empty.innerHTML = !meta.products
+        ? "<h2>Sales figures start after tonight's run</h2><p>Each run compares every Tamimi store's stock with the run before. The first comparison comes from the 21:17 Riyadh run; rankings settle after a few days of readings.</p>"
+        : "<h2>No matches</h2><p>Clear the search or pick All categories.</p>";
+    }
+  }
+
   function render() {
     const { data } = state;
-    const isStock = state.seg === STOCK;
-    document.querySelectorAll("[data-view]").forEach((el) => { el.hidden = el.dataset.view !== (isStock ? "stock" : "prices"); });
-    $("stocklist").hidden = !isStock;
-    $("shelf").hidden = isStock;
-    if (isStock) {
-      document.querySelectorAll(".segtab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.seg === STOCK)));
-      renderStock();
-      const url = new URL(location); url.hash = STOCK; history.replaceState(null, "", url);
+    const view = state.seg === STOCK ? "stock" : state.seg === SALES ? "sales" : "prices";
+    document.querySelectorAll("[data-view]").forEach((el) => { el.hidden = !el.dataset.view.split(" ").includes(view); });
+    $("stocklist").hidden = view !== "stock";
+    $("topsellers").hidden = view !== "sales";
+    $("shelf").hidden = view !== "prices";
+    if (view !== "prices") {
+      document.querySelectorAll(".segtab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.seg === state.seg)));
+      if (view === "stock") renderStock(); else renderSales();
+      const url = new URL(location); url.hash = state.seg; history.replaceState(null, "", url);
       return;
     }
     $("historynote").hidden = true;
@@ -291,7 +390,13 @@
     st.style.setProperty("--tabc", "var(--ink)");
     st.innerHTML = `Running short<span>${meta.tracked ? urgent : "new"}</span>`;
     st.addEventListener("click", () => { state.seg = STOCK; render(); });
-    tabs.append(st);
+    const sm = data.sales || {};
+    const tb = document.createElement("button");
+    tb.className = "segtab segtab--sales"; tb.type = "button"; tb.role = "tab"; tb.dataset.seg = SALES;
+    tb.style.setProperty("--tabc", "var(--ink)");
+    tb.innerHTML = `Top sellers<span>${sm.products || "new"}</span>`;
+    tb.addEventListener("click", () => { state.seg = SALES; render(); });
+    tabs.append(st, tb);
     for (const s of data.segments) {
       const b = document.createElement("button");
       b.className = "segtab"; b.type = "button"; b.role = "tab"; b.dataset.seg = s.id;
@@ -301,7 +406,13 @@
       tabs.append(b);
     }
     const fromHash = location.hash.slice(1);
-    state.seg = data.segments.some((s) => s.id === fromHash) ? fromHash : STOCK;
+    state.seg = data.segments.some((s) => s.id === fromHash) || fromHash === SALES ? fromHash : STOCK;
+    const scat = $("scat");
+    for (const s of data.segments) {
+      const o = document.createElement("option"); o.value = s.id; o.textContent = s.label; scat.append(o);
+    }
+    scat.addEventListener("change", (e) => { state.scat = e.target.value; render(); });
+    $("tsort").addEventListener("change", (e) => { state.tsort = e.target.value; render(); });
 
     const sel = $("retailer");
     for (const r of data.retailers) {

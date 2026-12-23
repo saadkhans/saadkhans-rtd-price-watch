@@ -12,13 +12,16 @@ from pathlib import Path
 
 import yaml
 
-from scraper.pipeline import DATA, group_by_cluster, now_utc, read_history, read_stock, score
+from scraper.pipeline import DATA, group_by_cluster, now_utc, read_history, read_sales, read_stock, score
+from scraper.sales import listing_rates, product_sales, rank_segments
 from scraper.shortage import STATUS_ORDER, assess, listing_series
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 CSV_FIELDS = ["segment", "rank", "brand", "title", "retailer", "price", "was_price", "pack",
               "unit_ml", "per_100ml", "in_stock", "seller", "url", "scraped_at"]
+SALES_CSV_FIELDS = ["segment", "rank", "brand", "title", "pack", "unit_ml", "units_per_day", "sar_per_day",
+                    "litres_per_day", "share_of_segment_value", "tamimi_price", "hours_measured", "stock_status"]
 STOCK_CSV_FIELDS = ["status", "segment", "brand", "title", "pack", "unit_ml", "stores_in_stock", "stores_total",
                     "availability", "change_7d", "tamimi_units", "units_per_day", "days_left", "readings", "why"]
 
@@ -69,6 +72,8 @@ def build() -> dict:
 
     stock_rows = read_stock(35)
     stock_series = listing_series(stock_rows)
+    sales_rows = read_sales(35)
+    rates = listing_rates(sales_rows)
 
     week_ago = (date.today() - timedelta(days=7)).isoformat()
     products = []
@@ -100,7 +105,8 @@ def build() -> dict:
             "offers": [_offer_view(o, names) for o in sorted(group, key=lambda o: (not o.get("in_stock", True), o["price"]))],
             "history": [[d, p] for d, p in hist],
             "change_7d": round(best["price"] - older[-1], 2) if older else None,
-            "stock": assess([o for o in group if not o.get("stale")], stock_series),
+            "stock": assess([o for o in group if not o.get("stale")], stock_series, rates=rates),
+            "sales": product_sales([o for o in group if not o.get("stale")], rates),
         })
 
     # rank inside each segment by best-seller score
@@ -113,6 +119,14 @@ def build() -> dict:
             p["rank"] = i
 
     segments = [{"id": sid, **s, "count": len(by_seg.get(sid, []))} for sid, s in landscape["segments"].items()]
+    sales_totals = rank_segments(products)
+    sales_stamps = sorted({r["ts"] for r in sales_rows})
+    sales_meta = {
+        "segments": sales_totals,
+        "products": sum(t["products"] for t in sales_totals.values()),
+        "first": sales_stamps[0] if sales_stamps else None,
+        "hours": max((r["hours"] for r in rates.values()), default=0),
+    }
     tracked = [p for p in products if p["stock"]]
     counts = {k: sum(1 for p in tracked if p["stock"]["status"] == k) for k in STATUS_ORDER}
     stamps = sorted({r["ts"] for r in stock_rows})
@@ -128,6 +142,7 @@ def build() -> dict:
         "run": run,
         "segments": segments,
         "stock": stock_meta,
+        "sales": sales_meta,
         "retailers": [{"id": rid, "name": names[rid],
                        "status": (run.get("retailers", {}).get(rid) or {}).get("status", "not run"),
                        "listings": sum(1 for o in offers if o["retailer"] == rid)}
@@ -158,10 +173,23 @@ def build() -> dict:
                         "stores_total": st["stores_total"], "availability": st["availability"],
                         "change_7d": st["change_7d"], "tamimi_units": st["units"], "units_per_day": st["per_day"],
                         "days_left": st["days_left"], "readings": st["readings"], "why": "; ".join(st["reasons"])})
+
+    with open(DOCS / "top_sellers.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=SALES_CSV_FIELDS)
+        w.writeheader()
+        for p in sorted((p for p in products if p["sales"]), key=lambda p: (p["segment"], p["sales"]["rank"])):
+            sa = p["sales"]
+            tam = next((o["price"] for o in p["offers"] if o["retailer"] == "tamimi"), None)
+            w.writerow({"segment": p["segment"], "rank": sa["rank"], "brand": p["brand"], "title": p["title"],
+                        "pack": p["pack"], "unit_ml": p["unit_ml"], "units_per_day": sa["per_day"],
+                        "sar_per_day": sa["sar_per_day"], "litres_per_day": sa["litres_per_day"],
+                        "share_of_segment_value": sa["share"], "tamimi_price": tam, "hours_measured": sa["hours"],
+                        "stock_status": (p["stock"] or {}).get("status")})
     return site
 
 
 if __name__ == "__main__":
     s = build()
     print(f"site data: {len(s['products'])} products in {len(s['segments'])} segments; "
-          f"stock tracked for {s['stock']['tracked']}: {s['stock']['counts']}")
+          f"stock tracked for {s['stock']['tracked']}: {s['stock']['counts']}; "
+          f"sales measured for {s['sales']['products']}")

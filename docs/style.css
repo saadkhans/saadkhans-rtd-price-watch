@@ -64,7 +64,8 @@ img { display: block; max-width: 100%; }
 .segtab span { font-weight: 500; font-size: 0.95rem; margin-left: 0.25rem; }
 .segtab:hover { color: var(--ink); }
 .segtab[aria-selected="true"] { color: var(--ink); background: var(--paper); border-top-color: var(--tabc); border-bottom-color: var(--paper); }
-.segtab--stock { margin-right: 1.25rem; }
+.segtab--sales { margin-right: 1.25rem; }
+.segtab--sales span { color: var(--muted); }
 .segtab--stock span { display: inline-block; min-width: 1.4em; padding: 0.1em 0.35em; border-radius: 3px; background: var(--seg-energy); color: #fff; font-weight: 600; text-align: center; }
 [hidden] { display: none !important; }
 
@@ -184,6 +185,39 @@ img { display: block; max-width: 100%; }
 .srow__run svg { margin-top: 0.3rem; color: var(--ink); }
 .srow__why { grid-column: 2 / -1; margin: 0; padding: 0.45rem 0 0; border-top: 1px dashed var(--rule); list-style: none; display: flex; flex-wrap: wrap; gap: 0.2rem 1.25rem; font-size: 0.82rem; color: var(--muted); }
 
+.ticket__sales { margin: 0.2rem 0 0; font-size: 0.85rem; font-weight: 600; }
+
+/* ---------- top sellers: ranked per category, share of the category's sales */
+.tsec { margin-bottom: 2rem; }
+.tsec__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 1rem; padding-bottom: 0.4rem; margin-bottom: 0.6rem; border-bottom: 4px solid var(--seg); }
+.tsec__head h2 { margin: 0; font: 800 1.9rem/1 var(--display); }
+.tsec__head p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.tlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.trow {
+  display: grid; grid-template-columns: 3.2rem minmax(0, 1.5fr) minmax(0, 1fr) 9.5rem;
+  gap: 0.4rem 1.25rem; align-items: center; background: var(--paper); padding: 0.7rem 1.1rem 0.7rem 0;
+  box-shadow: 0 1px 0 var(--rule);
+}
+.trow--own { outline: 3px solid var(--seg); outline-offset: -3px; }
+.trow__rank { justify-self: end; font: 800 2.2rem/1 var(--display); font-variant-numeric: tabular-nums; color: var(--seg); }
+.trow__id { display: grid; grid-template-columns: 44px 1fr; gap: 0.75rem; align-items: center; }
+.trow__id:not(:has(.trow__img)) { grid-template-columns: 1fr; }
+.trow__img { width: 44px; height: 54px; display: grid; place-items: center; }
+.trow__img img { max-height: 54px; object-fit: contain; }
+.trow__brand { margin: 0; font-size: 0.8rem; font-weight: 600; color: var(--muted); }
+.trow__title { margin: 0.05rem 0 0.1rem; font: 600 1rem/1.25 var(--text); }
+.trow__meta { margin: 0; font-size: 0.82rem; color: var(--muted); }
+.trow__meta a { color: var(--ink); text-underline-offset: 3px; }
+.trow__alert { margin: 0.3rem 0 0; font-size: 0.8rem; font-weight: 600; display: inline-block; padding: 0.15rem 0.4rem; border-radius: 3px; background: var(--seg-energy); color: #fff; }
+.trow__alert[data-status="out"] { background: var(--ink); }
+.trow__alert[data-status="falling"] { background: var(--offer); color: var(--ink); }
+.trow__share { display: grid; gap: 0.3rem; font-size: 0.8rem; color: var(--muted); }
+.sharebar { display: block; height: 10px; background: var(--shelf); }
+.sharebar span { display: block; height: 100%; background: var(--seg); }
+.trow__fig { display: grid; justify-items: end; text-align: right; }
+.trow__big { font: 800 1.7rem/1 var(--display); font-variant-numeric: tabular-nums; }
+.trow__small { font-size: 0.8rem; color: var(--muted); }
+
 .empty { background: var(--paper); padding: 2rem; border-left: 8px solid var(--seg); max-width: 40rem; }
 .empty h2 { margin: 0 0 0.5rem; font: 700 1.6rem var(--display); }
 .empty p { margin: 0; }
@@ -199,6 +233,13 @@ img { display: block; max-width: 100%; }
   .srow__run { grid-column: 3; grid-row: 1; }
 }
 @media (max-width: 760px) {
+  .trow { grid-template-columns: 2.4rem minmax(0, 1fr) auto; padding-right: 0.8rem; gap: 0.5rem 0.75rem; }
+  .trow__rank { font-size: 1.7rem; }
+  .trow__share { grid-column: 2 / -1; grid-row: 2; }
+  .trow__fig { grid-column: 3; grid-row: 1; }
+  .trow__big { font-size: 1.35rem; }
+  .trow__img { display: none; }
+  .trow__id { grid-template-columns: 1fr; }
   .srow { grid-template-columns: minmax(0, 1fr) auto; padding-left: 0.9rem; gap: 0.6rem 0.8rem; }
   .srow__status { margin-left: 0; grid-column: 1 / -1; }
   .srow__id { grid-column: 1; grid-row: 2; }

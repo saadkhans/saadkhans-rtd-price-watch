@@ -46,6 +46,12 @@ def test_short_and_falling_products():
     assert st["per_day"] == 200 and st["days_left"] == 5
     assert any("roughly 5 days left" in r for r in st["reasons"])
 
+    # a store-by-store sales rate, where there is one, wins over the total
+    st = assess([offer("tamimi", "b", 38, 33, 1000)], series, today="2026-12-23",
+                rates={"tamimi:b": {"per_day": 50, "hours": 48, "restock_share": 0.2}})
+    assert st["per_day"] == 50 and st["days_left"] == 20 and st["status"] == "ok"
+    assert "Some Tamimi stores restocked in the last week" in st["reasons"]
+
 
 def test_availability_drop_over_a_week():
     series = listing_series(rows("danube", "c", [

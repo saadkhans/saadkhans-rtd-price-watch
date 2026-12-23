@@ -15,7 +15,7 @@
   <div class="wrap masthead__inner">
     <div>
       <h1 class="brandline">RTD Shelf Watch <span class="brandline__market">KSA</span></h1>
-      <p class="lede">Which ready-to-drink competitors are running short in Saudi stores, and the lowest price for each. Checked twice a day.</p>
+      <p class="lede">Which ready-to-drink competitors sell fastest, which are running short in Saudi stores, and the lowest price for each. Checked twice a day.</p>
     </div>
     <div class="runbox" id="runbox" aria-live="polite">Loading prices…</div>
   </div>
@@ -31,7 +31,19 @@
         <span>Search</span>
         <input id="q" type="search" placeholder="Brand, flavour, size" autocomplete="off">
       </label>
-      <label class="field">
+      <label class="field" data-view="sales">
+        <span>Category</span>
+        <select id="scat"><option value="">All categories, top 10 each</option></select>
+      </label>
+      <label class="field" data-view="sales">
+        <span>Rank by</span>
+        <select id="tsort">
+          <option value="value">Sales value</option>
+          <option value="units">Units sold</option>
+          <option value="litres">Litres sold</option>
+        </select>
+      </label>
+      <label class="field" data-view="prices stock">
         <span>Retailer</span>
         <select id="retailer"><option value="">All retailers</option></select>
       </label>
@@ -55,7 +67,7 @@
       <label class="field" data-view="prices">
         <span>Sort by</span>
         <select id="sort">
-          <option value="rank">Best sellers</option>
+          <option value="rank">Store ranking</option>
           <option value="price">Lowest price</option>
           <option value="per100">Lowest per 100 ml</option>
           <option value="spread">Biggest price gap</option>
@@ -67,11 +79,18 @@
   <p class="history-note" id="historynote" hidden></p>
   <p class="count" id="count"></p>
   <ol class="stocklist" id="stocklist" hidden></ol>
+  <div id="topsellers" hidden></div>
   <ol class="shelf" id="shelf"></ol>
   <div class="empty" id="empty" hidden></div>
 </main>
 
 <footer class="wrap foot">
+  <div>
+    <h2>How top sellers are measured</h2>
+    <p>Each run reads how many units every Tamimi store holds and compares them with the previous run. A fall in a store's count is counted as units sold. A store restocked in between counts nothing for that stretch, so the figures are minimums. Sales value is units times Tamimi's price; litres puts 4-packs and single cans on the same footing.</p>
+    <p>Rankings cover the last 7 days and only drinks Tamimi carries. Other stores don't publish anything that shows sales.</p>
+    <p><a href="top_sellers.csv" download>Download the top sellers (CSV)</a></p>
+  </div>
   <div>
     <h2>How shortages are spotted</h2>
     <p>Two chains publish stock store by store. Danube shows whether each of its stores has an item; Tamimi shows how many units each store holds. Every run records both, so the site can show how many stores have a drink now, how that compares with a week ago, and, for Tamimi, how fast stock is selling down and roughly how many days it will last.</p>
@@ -113,6 +132,7 @@
     <p class="ticket__where"></p>
     <p class="ticket__unit"></p>
     <p class="ticket__stock" hidden></p>
+    <p class="ticket__sales" hidden></p>
     <div class="ticket__trend"></div>
     <details class="ticket__offers">
       <summary></summary>
@@ -139,6 +159,29 @@
       <span class="srow__days"></span>
     </div>
     <ul class="srow__why"></ul>
+  </li>
+</template>
+
+<template id="trow-tpl">
+  <li class="trow">
+    <span class="trow__rank"></span>
+    <div class="trow__id">
+      <div class="trow__img"><img alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+      <div>
+        <p class="trow__brand"></p>
+        <h3 class="trow__title"></h3>
+        <p class="trow__meta"></p>
+        <p class="trow__alert" hidden></p>
+      </div>
+    </div>
+    <div class="trow__share">
+      <span class="sharebar"><span></span></span>
+      <span class="trow__sharetext"></span>
+    </div>
+    <div class="trow__fig">
+      <span class="trow__big"></span>
+      <span class="trow__small"></span>
+    </div>
   </li>
 </template>
 

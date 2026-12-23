@@ -1,8 +1,19 @@
 # RTD Shelf Watch KSA
 
 A scraper that runs twice a day and records which ready-to-drink competitor
-products are running short in Saudi stores, and the lowest price each one
-sells for online, plus a site that shows both.
+products sell fastest, which are running short in Saudi stores, and the
+lowest price each one sells for online, plus a site that shows all three.
+
+## Top sellers
+
+Tamimi's per-store unit counts also show what sells. Each run compares every
+store's count with the previous run (`data/sales/YYYY-MM.csv`): a fall is
+counted as units sold; a store restocked in between counts nothing for that
+stretch, so the figures are minimums. `scraper/sales.py` turns the last 7
+days into units a day, sales value a day (units times Tamimi's price) and
+litres a day, and ranks each category by value with each drink's share.
+Tamimi has no "best selling" sort of its own, and none of the other stores
+publish anything that shows sales.
 
 ## Spotting shortages
 
@@ -67,11 +78,13 @@ every change to the scraper or its config, and on demand (Actions tab,
 | `data/latest_offers.json` | every tracked listing with its newest price |
 | `data/history/YYYY-MM.csv` | one row per listing per run, the price history |
 | `data/stock/YYYY-MM.csv` | one row per Danube or Tamimi listing per run: stores carrying it, stores with stock, Tamimi units |
-| `data/stock/latest_stores.json` | Tamimi units per store, newest run |
+| `data/stock/latest_stores.json` | Tamimi units per store, newest run (the baseline for the next sales count) |
+| `data/sales/YYYY-MM.csv` | per Tamimi listing per run: hours since the last run, units sold, stores restocked |
 | `data/catalog.json` | product ids and which listing belongs to which product |
 | `data/runs/latest.json` | per retailer: status, requests, items found, errors |
 | `docs/latest.csv` | today's prices as a spreadsheet (also linked from the site) |
 | `docs/stock.csv` | today's shortage status per product, with the reasons |
+| `docs/top_sellers.csv` | top sellers per category: units, SAR and litres a day, share of the category |
 
 If a retailer blocks a run, its last good listings stay on the site for up
 to 7 days, marked with the time they were checked.

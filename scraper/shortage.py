@@ -77,8 +77,11 @@ def sell_down(rows: list[dict], days: int = 7) -> tuple[float | None, bool]:
     return drops / span, restocked
 
 
-def assess(group: list[dict], series: dict[str, list[dict]], today: str | None = None) -> dict | None:
-    """Stock view for one product (all its listings)."""
+def assess(group: list[dict], series: dict[str, list[dict]], today: str | None = None,
+           rates: dict[str, dict] | None = None) -> dict | None:
+    """Stock view for one product (all its listings). `rates` are units sold
+    per day counted store by store (scraper/sales.py); where a listing has
+    one it is used for days left, as it isn't hidden by restocks elsewhere."""
     today = today or date.today().isoformat()
     tracked = [o for o in group if o.get("stores_total")]
     if not tracked:
@@ -93,7 +96,11 @@ def assess(group: list[dict], series: dict[str, list[dict]], today: str | None =
             have_units = True
             units_now += o["units"]
             entry["units"] = o["units"]
-            rate, rs = sell_down(series.get(o["key"], []))
+            measured = (rates or {}).get(o["key"])
+            if measured:
+                rate, rs = measured["per_day"], bool(measured.get("restock_share"))
+            else:
+                rate, rs = sell_down(series.get(o["key"], []))
             restocked |= rs
             if rate is not None:
                 have_rate = True
@@ -147,12 +154,12 @@ def assess(group: list[dict], series: dict[str, list[dict]], today: str | None =
         reasons.append(f"Availability {word} from {round(baseline[1] * 100)}% of stores {since}")
     if have_rate:
         if per_day > 0:
-            reasons.append(f"Tamimi stock falling about {per_day:,.0f} units a day"
+            reasons.append(f"Tamimi selling about {per_day:,.0f} units a day"
                            + (f", roughly {days_left:g} days left at that pace" if days_left is not None else ""))
         else:
             reasons.append("Tamimi stock not falling")
     if restocked:
-        reasons.append("Tamimi restocked in the last week")
+        reasons.append("Some Tamimi stores restocked in the last week")
 
     risk = (1 - (availability or 0)) * 100
     risk += max(0.0, -(change or 0)) * 100

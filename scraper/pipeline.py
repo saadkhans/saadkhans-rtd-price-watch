@@ -22,6 +22,8 @@ from scraper.textparse import (brand_name, classify, detect_brand, grams_protein
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
+SALES_FIELDS = ["ts", "date", "retailer", "product_id", "cluster_id", "hours", "sold",
+                "restocked_stores", "stores_compared"]
 STOCK_FIELDS = ["ts", "date", "retailer", "product_id", "cluster_id", "stores_total", "stores_in_stock", "units"]
 HISTORY_FIELDS = ["date", "retailer", "product_id", "cluster_id", "segment", "brand", "title",
                   "price", "was_price", "per_100ml", "in_stock", "url"]
@@ -203,6 +205,8 @@ def append_stock(offers: list[dict], ts: str) -> Path | None:
     rows = [o for o in offers if o.get("stores_total")]
     if not rows:
         return None
+    latest = DATA / "stock" / "latest_stores.json"
+    prev, prev_ts = _read_latest_stores(latest)       # before this run's rows are added
     path = DATA / "stock" / f"{ts[:7]}.csv"
     path.parent.mkdir(parents=True, exist_ok=True)
     new = not path.exists()
@@ -212,11 +216,82 @@ def append_stock(offers: list[dict], ts: str) -> Path | None:
             w.writeheader()
         for o in rows:
             w.writerow({k: o.get(k) for k in STOCK_FIELDS} | {"ts": ts, "date": ts[:10]})
-    # per-store units, latest run only (Tamimi)
+    # per-store units (Tamimi): compare with the previous run to count units
+    # sold, then keep this run's as the new baseline
     stores = {o["key"]: o["store_units"] for o in offers if o.get("store_units")}
     if stores:
-        (DATA / "stock" / "latest_stores.json").write_text(json.dumps(stores, sort_keys=True), encoding="utf-8")
+        if prev and prev_ts:
+            append_sales(offers, prev, prev_ts, ts)
+        latest.write_text(json.dumps({"ts": ts, "stores": stores}, sort_keys=True), encoding="utf-8")
     return path
+
+
+def _read_latest_stores(path: Path) -> tuple[dict, str | None]:
+    if not path.exists():
+        return {}, None
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if "stores" in data and "ts" in data:
+        return data["stores"], data["ts"]
+    # first format had no time: take it from the last Tamimi stock reading
+    last = None
+    for f in sorted((DATA / "stock").glob("*.csv")):
+        with open(f, newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if r["retailer"] == "tamimi":
+                    last = r["ts"]
+    return data, last
+
+
+def units_sold(before: dict, after: dict) -> tuple[int, int, int]:
+    """Units that left the shelves between two readings, store by store.
+    A store whose count went up was restocked: its sales in between can't be
+    seen, so it counts nothing (an undercount, never an overcount from the
+    delivery). Returns (sold, restocked stores, stores compared)."""
+    sold = restocked = compared = 0
+    for store, now in after.items():
+        if store not in before:
+            continue
+        compared += 1
+        if now < before[store]:
+            sold += before[store] - now
+        elif now > before[store]:
+            restocked += 1
+    return sold, restocked, compared
+
+
+def append_sales(offers: list[dict], prev: dict, prev_ts: str, ts: str) -> Path | None:
+    hours = (datetime.fromisoformat(ts) - datetime.fromisoformat(prev_ts)).total_seconds() / 3600
+    if hours <= 0.25:
+        return None
+    rows = []
+    for o in offers:
+        before = prev.get(o.get("key"))
+        if not o.get("store_units") or not before:
+            continue
+        sold, restocked, compared = units_sold(before, o["store_units"])
+        rows.append({"ts": ts, "date": ts[:10], "retailer": o["retailer"], "product_id": o["product_id"],
+                     "cluster_id": o.get("cluster_id"), "hours": round(hours, 2), "sold": sold,
+                     "restocked_stores": restocked, "stores_compared": compared})
+    if not rows:
+        return None
+    path = DATA / "sales" / f"{ts[:7]}.csv"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    new = not path.exists()
+    with open(path, "a", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=SALES_FIELDS)
+        if new:
+            w.writeheader()
+        w.writerows(rows)
+    return path
+
+
+def read_sales(days: int = 35) -> list[dict]:
+    since = (date.today() - timedelta(days=days)).isoformat()
+    rows = []
+    for path in sorted((DATA / "sales").glob("*.csv")):
+        with open(path, newline="", encoding="utf-8") as fh:
+            rows += [r for r in csv.DictReader(fh) if r["date"] >= since]
+    return rows
 
 
 def read_stock(days: int = 35) -> list[dict]:
