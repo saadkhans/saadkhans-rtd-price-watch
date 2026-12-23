@@ -1,8 +1,35 @@
-# RTD Price Watch KSA
+# RTD Shelf Watch KSA
 
-A daily scraper that records the best-selling ready-to-drink competitor
-products in Saudi Arabia and the lowest price each one sells for online,
-plus a demo site that lists them.
+A scraper that runs twice a day and records which ready-to-drink competitor
+products are running short in Saudi stores, and the lowest price each one
+sells for online, plus a site that shows both.
+
+## Spotting shortages
+
+Two chains publish stock store by store:
+
+- **Danube**: in stock or not, at each of the ~70 to 96 stores that carry an item
+- **Tamimi**: units on hand at each of its ~36 stores
+
+Every run records both (`data/stock/YYYY-MM.csv`). From those readings
+`scraper/shortage.py` works out, per product:
+
+| Measure | How |
+|---|---|
+| Availability | share of stores that carry it and have stock now |
+| Week-on-week change | the same share 7 days ago |
+| Sell-down | how fast Tamimi units fall, counting falls only (a restock isn't negative sales) |
+| Days left | Tamimi units now divided by sell-down per day |
+
+Status: **out** (no store has any), **short** (under half the stores),
+**falling** (availability down 15+ points in a week, or under 7 days of
+Tamimi stock left), **watch** (under three quarters, or under 14 days).
+
+What it can't see: distributors, other chains, small groceries, and stock
+that sells out and is restocked between two runs. Sell-down needs two
+readings 10+ hours apart; the weekly trend needs 7 days of readings.
+Some Tamimi store codes report exactly the same stock as another code; the
+scraper detects those pairs and counts them once.
 
 **Live site:** https://saadkhans.github.io/saadkhans-rtd-price-watch/
 
@@ -19,7 +46,7 @@ logged as blocked and skipped. Othaim, Farm and Nana have no web shop; Al Dawaa 
 
 ## How it runs
 
-`.github/workflows/scrape.yml` runs every day at 06:17 Riyadh time, after
+`.github/workflows/scrape.yml` runs at 06:17 and 21:17 Riyadh time, after
 every change to the scraper or its config, and on demand (Actions tab,
 "Scrape prices", Run workflow). Each run:
 
@@ -38,10 +65,13 @@ every change to the scraper or its config, and on demand (Actions tab,
 | File | What it holds |
 |---|---|
 | `data/latest_offers.json` | every tracked listing with its newest price |
-| `data/history/YYYY-MM.csv` | one row per listing per day, the price history |
+| `data/history/YYYY-MM.csv` | one row per listing per run, the price history |
+| `data/stock/YYYY-MM.csv` | one row per Danube or Tamimi listing per run: stores carrying it, stores with stock, Tamimi units |
+| `data/stock/latest_stores.json` | Tamimi units per store, newest run |
 | `data/catalog.json` | product ids and which listing belongs to which product |
 | `data/runs/latest.json` | per retailer: status, requests, items found, errors |
 | `docs/latest.csv` | today's prices as a spreadsheet (also linked from the site) |
+| `docs/stock.csv` | today's shortage status per product, with the reasons |
 
 If a retailer blocks a run, its last good listings stay on the site for up
 to 7 days, marked with the time they were checked.

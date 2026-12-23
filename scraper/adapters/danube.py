@@ -29,6 +29,7 @@ def parse_search(data: dict, source: str, offset: int = 0) -> tuple[list[Offer],
             continue
         orig = h.get("original_price")
         image = h.get("image") or None
+        stores = h.get("inventory_modifiers") or {}
         bc = _BARCODE_IN_IMAGE.search(image or "")
         offers.append(Offer(
             retailer="danube",
@@ -41,6 +42,8 @@ def parse_search(data: dict, source: str, offset: int = 0) -> tuple[list[Offer],
             brand_raw=h.get("brand_en"),
             in_stock=bool(h.get("in_stock", True)),
             sales_7d=h.get("purchases_last_7_days"),
+            stores_total=len(stores) or None,
+            stores_in_stock=sum(1 for v in stores.values() if v.get("in_stock")) if stores else None,
             barcode=bc.group(1) if bc else None,
             source=source,
             rank=offset + i,

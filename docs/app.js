@@ -1,6 +1,9 @@
 (() => {
   const $ = (id) => document.getElementById(id);
-  const state = { data: null, seg: null, q: "", retailer: "", sort: "rank" };
+  const STOCK = "running-short";
+  const state = { data: null, seg: null, q: "", retailer: "", sort: "rank", ssort: "risk", show: "attention" };
+  const STATUS_TEXT = { out: "Out everywhere", short: "Short", falling: "Falling", watch: "Watch", ok: "In stock" };
+  const ATTENTION = ["out", "short", "falling"];
 
   const sar = (n) => (n == null ? "" : Number(n).toFixed(2));
   const when = (iso) => {
@@ -69,6 +72,13 @@
     if (p.pack > 1) unit.push(`SAR ${sar(p.best.price / p.pack)} per unit`);
     node.querySelector(".ticket__unit").textContent = unit.join(", ");
 
+    if (p.stock) {
+      const st = node.querySelector(".ticket__stock");
+      st.hidden = false;
+      st.dataset.status = p.stock.status;
+      st.textContent = p.stock.by_retailer.map((r) => `${r.in} of ${r.total} ${r.name} stores have it`).join(", ");
+    }
+
     const trend = node.querySelector(".ticket__trend");
     const svg = sparkline(p.history);
     if (svg) {
@@ -105,8 +115,135 @@
     return node;
   }
 
+
+  function facings(inStock, total) {
+    // one mark per store: filled where the store has stock
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    const w = total * 4;
+    svg.setAttribute("viewBox", `0 0 ${w} 16`);
+    svg.setAttribute("preserveAspectRatio", "none");
+    svg.setAttribute("aria-hidden", "true");
+    let marks = "";
+    for (let i = 0; i < total; i++) marks += `<rect x="${i * 4}" y="0" width="3" height="16" class="${i < inStock ? "f-in" : "f-out"}"/>`;
+    svg.innerHTML = marks;
+    return svg;
+  }
+
+  function stockRow(p, tpl) {
+    const st = p.stock;
+    const node = tpl.content.firstElementChild.cloneNode(true);
+    node.dataset.status = st.status;
+    node.style.setProperty("--seg", `var(--seg-${p.segment})`);
+    if (p.own) node.classList.add("srow--own");
+    node.querySelector(".srow__status").textContent = STATUS_TEXT[st.status];
+
+    const img = node.querySelector(".srow__img img");
+    const noImage = () => img.closest(".srow__img").remove();
+    if (p.image) { img.src = p.image; img.onerror = noImage; } else noImage();
+    node.querySelector(".srow__brand").textContent = p.own ? `${p.brand}, our product` : p.brand;
+    node.querySelector(".srow__title").textContent = p.title;
+    const meta = node.querySelector(".srow__meta");
+    const seg = state.data.segments.find((s) => s.id === p.segment);
+    const a = document.createElement("a");
+    a.href = p.best.url; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = `SAR ${sar(p.best.price)} at ${p.best.retailer_name}`;
+    meta.append(`${sizeText(p)}, ${seg ? seg.label : p.segment}. Lowest `, a);
+
+    const stores = node.querySelector(".srow__stores");
+    for (const r of st.by_retailer) {
+      const row = document.createElement("div");
+      row.className = "facings";
+      const name = document.createElement("span");
+      name.className = "facings__name"; name.textContent = r.name;
+      const bar = document.createElement("span");
+      bar.className = "facings__bar"; bar.append(facings(r.in, r.total));
+      bar.setAttribute("role", "img");
+      bar.setAttribute("aria-label", `${r.in} of ${r.total} ${r.name} stores have it`);
+      const n = document.createElement("span");
+      n.className = "facings__n";
+      n.textContent = `${r.in} of ${r.total}` + (r.units != null ? `, ${r.units.toLocaleString("en")} units` : "");
+      row.append(name, bar, n);
+      stores.append(row);
+    }
+
+    node.querySelector(".srow__pct").textContent = `${Math.round((st.availability || 0) * 100)}%`;
+    const days = node.querySelector(".srow__days");
+    if (st.days_left != null) days.textContent = `About ${st.days_left < 10 ? st.days_left.toFixed(1) : Math.round(st.days_left)} days of Tamimi stock`;
+    else if (st.change_7d != null && Math.abs(st.change_7d) >= 0.01) {
+      days.textContent = `${st.change_7d < 0 ? "Down" : "Up"} ${Math.round(Math.abs(st.change_7d) * 100)} points`;
+      days.className += st.change_7d < 0 ? " up" : " down";
+    }
+    const svg = sparkline(st.history);
+    if (svg) node.querySelector(".srow__run").append(svg);
+
+    const why = node.querySelector(".srow__why");
+    for (const r of st.reasons.slice(st.by_retailer.length)) {
+      const li = document.createElement("li"); li.textContent = r; why.append(li);
+    }
+    if (!why.children.length) why.remove();
+    return node;
+  }
+
+  function renderStock() {
+    const { data } = state;
+    const meta = data.stock || { tracked: 0, counts: {} };
+    $("segblurb").textContent = "Share of each chain's stores that have the drink right now. Danube reports in stock or not for each store; Tamimi reports units on hand. Drinks sold only at other stores aren't covered.";
+
+    const note = $("historynote");
+    if (meta.readings && meta.days < 7) {
+      note.hidden = false;
+      const runs = meta.readings === 1 ? "1 reading" : `${meta.readings} readings`;
+      note.textContent = `Stock tracking started ${when(meta.first_reading)} (${runs} so far). Sell-down and days-left figures appear once two readings are 10 hours apart; week-on-week changes need 7 days.`;
+    } else note.hidden = true;
+
+    const q = state.q.trim().toLowerCase();
+    let list = data.products.filter((p) => p.stock);
+    const keep = { attention: ATTENTION, watch: [...ATTENTION, "watch"], all: null }[state.show];
+    if (keep) list = list.filter((p) => keep.includes(p.stock.status));
+    if (state.retailer) list = list.filter((p) => p.stock.by_retailer.some((r) => r.retailer === state.retailer));
+    if (q) list = list.filter((p) => `${p.brand} ${p.title}`.toLowerCase().includes(q));
+    const by = {
+      risk: (a, b) => b.stock.risk - a.stock.risk,
+      avail: (a, b) => a.stock.availability - b.stock.availability || b.stock.risk - a.stock.risk,
+      days: (a, b) => (a.stock.days_left ?? 1e9) - (b.stock.days_left ?? 1e9) || b.stock.risk - a.stock.risk,
+      drop: (a, b) => (a.stock.change_7d ?? 0) - (b.stock.change_7d ?? 0) || b.stock.risk - a.stock.risk,
+    }[state.ssort];
+    list = [...list].sort(by);
+
+    const tpl = $("srow-tpl");
+    $("stocklist").replaceChildren(...list.map((p) => stockRow(p, tpl)));
+    const c = meta.counts || {};
+    $("count").textContent = meta.tracked
+      ? `${list.length} shown. Of ${meta.tracked} drinks tracked: ${c.out || 0} out everywhere, ${c.short || 0} short, ${c.falling || 0} falling, ${c.watch || 0} to watch.`
+      : "";
+    const empty = $("empty");
+    empty.hidden = list.length > 0;
+    empty.style.setProperty("--seg", "var(--ink)");
+    if (!list.length) {
+      const r = data.retailers.find((x) => x.id === state.retailer);
+      empty.innerHTML = !meta.tracked
+        ? "<h2>Stock readings start with the next run</h2><p>The scraper reads Danube and Tamimi stock twice a day, at 06:17 and 21:17 Riyadh time. The first readings show which drinks are thin on shelves now; trends follow after a week.</p>"
+        : r && !["danube", "tamimi"].includes(r.id)
+          ? `<h2>${r.name} doesn't publish stock</h2><p>Only Danube and Tamimi show stock store by store. Pick All retailers, Danube or Tamimi.</p>`
+          : q
+            ? "<h2>No matches</h2><p>Clear the search, or show everything tracked.</p>"
+            : "<h2>Nothing is running short</h2><p>Every tracked drink is in stock at three quarters of stores or more. Choose Everything tracked to see them all.</p>";
+    }
+  }
+
   function render() {
     const { data } = state;
+    const isStock = state.seg === STOCK;
+    document.querySelectorAll("[data-view]").forEach((el) => { el.hidden = el.dataset.view !== (isStock ? "stock" : "prices"); });
+    $("stocklist").hidden = !isStock;
+    $("shelf").hidden = isStock;
+    if (isStock) {
+      document.querySelectorAll(".segtab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.seg === STOCK)));
+      renderStock();
+      const url = new URL(location); url.hash = STOCK; history.replaceState(null, "", url);
+      return;
+    }
+    $("historynote").hidden = true;
     const tpl = $("ticket-tpl");
     const seg = data.segments.find((s) => s.id === state.seg);
     $("segblurb").textContent = seg ? seg.blurb : "";
@@ -147,6 +284,14 @@
   function setup(data) {
     state.data = data;
     const tabs = $("segtabs");
+    const meta = data.stock || { counts: {} };
+    const urgent = ATTENTION.reduce((n, k) => n + ((meta.counts || {})[k] || 0), 0);
+    const st = document.createElement("button");
+    st.className = "segtab segtab--stock"; st.type = "button"; st.role = "tab"; st.dataset.seg = STOCK;
+    st.style.setProperty("--tabc", "var(--ink)");
+    st.innerHTML = `Running short<span>${meta.tracked ? urgent : "new"}</span>`;
+    st.addEventListener("click", () => { state.seg = STOCK; render(); });
+    tabs.append(st);
     for (const s of data.segments) {
       const b = document.createElement("button");
       b.className = "segtab"; b.type = "button"; b.role = "tab"; b.dataset.seg = s.id;
@@ -156,7 +301,7 @@
       tabs.append(b);
     }
     const fromHash = location.hash.slice(1);
-    state.seg = data.segments.some((s) => s.id === fromHash) ? fromHash : (data.segments.find((s) => s.count) || data.segments[0]).id;
+    state.seg = data.segments.some((s) => s.id === fromHash) ? fromHash : STOCK;
 
     const sel = $("retailer");
     for (const r of data.retailers) {
@@ -165,6 +310,8 @@
     $("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
     sel.addEventListener("change", (e) => { state.retailer = e.target.value; render(); });
     $("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+    $("ssort").addEventListener("change", (e) => { state.ssort = e.target.value; render(); });
+    $("show").addEventListener("change", (e) => { state.show = e.target.value; render(); });
 
     const runbox = $("runbox");
     runbox.innerHTML = "";
@@ -189,6 +336,6 @@
       $("runbox").textContent = "No price run yet";
       const empty = $("empty");
       empty.hidden = false;
-      empty.innerHTML = "<h2>The first price run hasn't finished</h2><p>The scraper runs every morning at 06:17 Riyadh time and after each code change. Refresh this page a few minutes after it finishes.</p>";
+      empty.innerHTML = "<h2>The first run hasn't finished</h2><p>The scraper runs at 06:17 and 21:17 Riyadh time and after each code change. Refresh this page a few minutes after it finishes.</p>";
     });
 })();

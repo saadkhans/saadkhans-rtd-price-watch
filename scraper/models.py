@@ -23,6 +23,11 @@ class Offer:
     ready_to_drink: bool = False     # retailer says "ready to drink"
     sales_7d: int | None = None      # units sold in the last 7 days, where the retailer shows it
     barcode: str | None = None       # EAN/UPC, where the retailer shows it
+    # stock, where the retailer publishes it per store
+    stores_total: int | None = None      # stores that carry the item
+    stores_in_stock: int | None = None   # of those, stores with stock now
+    units: int | None = None             # units on hand across all stores (Tamimi)
+    store_units: dict | None = None      # units per store (Tamimi), kept out of history
     source: str = ""                 # query or category that found it
     rank: int = 0                    # position in that result list (0 = top)
     currency: str = "SAR"

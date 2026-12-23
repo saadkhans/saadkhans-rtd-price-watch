@@ -108,3 +108,37 @@ def test_panda():
     assert gator.name == "Gatorade Lemon Lime 495ml" and gator.in_stock is False
     assert gator.barcode == "0120000557820"
     assert classify(four.name, four.brand_raw) == "energy"
+
+
+# ---------- stock by store
+
+def test_danube_counts_stores_in_stock():
+    from scraper.adapters.danube import parse_search
+    offers, pages = parse_search(json.loads((FX / "danube_stock.json").read_text()), "search:red bull")
+    o = offers[0]
+    assert (o.stores_total, o.stores_in_stock) == (10, 8)
+    assert o.units is None
+
+
+def test_tamimi_units_at_every_store():
+    from scraper.adapters.tamimi import parse_search
+    offers, _ = parse_search(json.loads((FX / "tamimi_stock.json").read_text()), "search:red bull", "V152")
+    classic, vanilla = offers
+    assert classic.price == 12 and classic.in_stock
+    assert classic.stores_total == 38 and classic.stores_in_stock == 38
+    assert classic.store_units["V110"] == 2410
+    assert vanilla.stores_in_stock == 35 and vanilla.store_units["V115"] == 0
+    assert vanilla.units == sum(vanilla.store_units.values())
+
+
+def test_tamimi_duplicate_store_codes_count_once():
+    from scraper.adapters.tamimi import _set_stock, drop_mirror_stores
+    from scraper.models import Offer
+    offers = []
+    for i in range(25):
+        o = Offer(retailer="tamimi", product_id=str(i), name=f"Drink {i}", price=5.0, url="")
+        _set_stock(o, {"V101": i * 3, "V108": i * 3, "V110": i * 7 + 1, "V120": 40 - i})
+        offers.append(o)
+    assert drop_mirror_stores(offers) == ["V108"]
+    assert offers[5].stores_total == 3 and offers[5].units == 15 + 36 + 35
+    assert drop_mirror_stores(offers[:5]) == []     # too few items to tell

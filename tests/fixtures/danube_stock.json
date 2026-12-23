@@ -1,0 +1,14 @@
+{"nbPages":9,"hits":[
+{"master_id":986,"objectID":"986","name_en":"Energy Drink","full_name_en":"Red Bull Energy Drink 250ml","url_en":"/en/products/red-bull-energy-drink-250ml","price":11.99,"original_price":11.99,"image":"https://d1c124wpoew66.cloudfront.net/spree/images/attachments/000/126/125/product/90162602_1.jpg","brand_en":"Red Bull","in_stock":true,"purchases_last_7_days":0,"weighted":false,
+"inventory_modifiers":{
+"182_":{"price":"11.99","original_price":null,"on_sale":false,"available":true,"in_stock":true,"low_priority":false,"darkstore_in_range_sku":false},
+"121_":{"price":"11.99","original_price":null,"on_sale":false,"available":true,"in_stock":true,"low_priority":false,"darkstore_in_range_sku":true},
+"25_":{"price":"11.99","original_price":null,"on_sale":false,"available":true,"in_stock":true,"low_priority":false,"darkstore_in_range_sku":false},
+"378_":{"price":"11.99","original_price":null,"on_sale":false,"available":true,"in_stock":false,"low_priority":true,"darkstore_in_range_sku":false},
+"62_":{"price":"10.95","original_price":null,"on_sale":false,"available":true,"in_stock":true,"low_priority":false,"darkstore_in_range_sku":false},
+"122_":{"price":null,"original_price":null,"on_sale":false,"available":true,"in_stock":true,"low_priority":false,"darkstore_in_range_sku":false},
+"186_":{"price":"10.95","original_price":null,"on_sale":false,"available":true,"in_stock":false,"low_priority":true,"darkstore_in_range_sku":false},
+"64_":{"price":"10.95","original_price":null,"on_sale":false,"available":true,"in_stock":true,"low_priority":false,"darkstore_in_range_sku":false},
+"61_":{"price":"10.95","original_price":null,"on_sale":false,"available":true,"in_stock":true,"low_priority":false,"darkstore_in_range_sku":true},
+"65_":{"price":"10.95","original_price":null,"on_sale":false,"available":true,"in_stock":true,"low_priority":false,"darkstore_in_range_sku":false}}}
+]}

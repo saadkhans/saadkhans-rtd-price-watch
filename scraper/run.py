@@ -26,8 +26,8 @@ import yaml
 from scraper.adapters import ADAPTERS
 from scraper.adapters.base import RunStats
 from scraper.browser import Blocked, BrowserSession
-from scraper.pipeline import (DATA, Catalog, append_history, dedupe, enrich, merge_with_previous,
-                              now_utc)
+from scraper.pipeline import (DATA, Catalog, append_history, append_stock, dedupe, enrich,
+                              merge_with_previous, now_utc)
 
 ROOT = Path(__file__).resolve().parent.parent
 log = logging.getLogger("scraper")
@@ -126,9 +126,13 @@ def record(results: dict, stats: dict) -> dict:
             o["cluster_id"] = catalog.assign(o, today)
 
     DATA.mkdir(parents=True, exist_ok=True)
+    fresh_rows = [o for rid in fresh for o in fresh[rid]]
+    append_stock(fresh_rows, scraped_at)
+    for o in merged:
+        o.pop("store_units", None)      # kept in data/stock/latest_stores.json instead
     (DATA / "latest_offers.json").write_text(json.dumps(merged, indent=1, ensure_ascii=False), encoding="utf-8")
     catalog.save()
-    append_history([o for rid in fresh for o in fresh[rid]], today)
+    append_history(fresh_rows, today)
 
     run = {
         "finished_at": now_utc(),

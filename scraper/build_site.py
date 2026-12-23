@@ -12,12 +12,15 @@ from pathlib import Path
 
 import yaml
 
-from scraper.pipeline import DATA, group_by_cluster, now_utc, read_history, score
+from scraper.pipeline import DATA, group_by_cluster, now_utc, read_history, read_stock, score
+from scraper.shortage import STATUS_ORDER, assess, listing_series
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 CSV_FIELDS = ["segment", "rank", "brand", "title", "retailer", "price", "was_price", "pack",
               "unit_ml", "per_100ml", "in_stock", "seller", "url", "scraped_at"]
+STOCK_CSV_FIELDS = ["status", "segment", "brand", "title", "pack", "unit_ml", "stores_in_stock", "stores_total",
+                    "availability", "change_7d", "tamimi_units", "units_per_day", "days_left", "readings", "why"]
 
 
 def _offer_view(o: dict, names: dict) -> dict:
@@ -64,6 +67,9 @@ def build() -> dict:
         cur = series[r["cluster_id"]].get(r["date"])
         series[r["cluster_id"]][r["date"]] = p if cur is None else min(cur, p)
 
+    stock_rows = read_stock(35)
+    stock_series = listing_series(stock_rows)
+
     week_ago = (date.today() - timedelta(days=7)).isoformat()
     products = []
     for cid, group in group_by_cluster(offers).items():
@@ -94,6 +100,7 @@ def build() -> dict:
             "offers": [_offer_view(o, names) for o in sorted(group, key=lambda o: (not o.get("in_stock", True), o["price"]))],
             "history": [[d, p] for d, p in hist],
             "change_7d": round(best["price"] - older[-1], 2) if older else None,
+            "stock": assess([o for o in group if not o.get("stale")], stock_series),
         })
 
     # rank inside each segment by best-seller score
@@ -106,10 +113,21 @@ def build() -> dict:
             p["rank"] = i
 
     segments = [{"id": sid, **s, "count": len(by_seg.get(sid, []))} for sid, s in landscape["segments"].items()]
+    tracked = [p for p in products if p["stock"]]
+    counts = {k: sum(1 for p in tracked if p["stock"]["status"] == k) for k in STATUS_ORDER}
+    stamps = sorted({r["ts"] for r in stock_rows})
+    stock_meta = {
+        "tracked": len(tracked),
+        "counts": counts,
+        "first_reading": stamps[0] if stamps else None,
+        "readings": len(stamps),
+        "days": len({t[:10] for t in stamps}),
+    }
     site = {
         "generated_at": now_utc(),
         "run": run,
         "segments": segments,
+        "stock": stock_meta,
         "retailers": [{"id": rid, "name": names[rid],
                        "status": (run.get("retailers", {}).get(rid) or {}).get("status", "not run"),
                        "listings": sum(1 for o in offers if o["retailer"] == rid)}
@@ -129,9 +147,21 @@ def build() -> dict:
                             "pack": p["pack"], "unit_ml": p["unit_ml"], "per_100ml": o["per_100ml"],
                             "in_stock": o["in_stock"], "seller": o["seller"], "url": o["url"],
                             "scraped_at": o["scraped_at"]})
+
+    with open(DOCS / "stock.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=STOCK_CSV_FIELDS)
+        w.writeheader()
+        for p in sorted(tracked, key=lambda p: (STATUS_ORDER[p["stock"]["status"]], -p["stock"]["risk"])):
+            st = p["stock"]
+            w.writerow({"status": st["status"], "segment": p["segment"], "brand": p["brand"], "title": p["title"],
+                        "pack": p["pack"], "unit_ml": p["unit_ml"], "stores_in_stock": st["stores_in_stock"],
+                        "stores_total": st["stores_total"], "availability": st["availability"],
+                        "change_7d": st["change_7d"], "tamimi_units": st["units"], "units_per_day": st["per_day"],
+                        "days_left": st["days_left"], "readings": st["readings"], "why": "; ".join(st["reasons"])})
     return site
 
 
 if __name__ == "__main__":
     s = build()
-    print(f"site data: {len(s['products'])} products in {len(s['segments'])} segments")
+    print(f"site data: {len(s['products'])} products in {len(s['segments'])} segments; "
+          f"stock tracked for {s['stock']['tracked']}: {s['stock']['counts']}")

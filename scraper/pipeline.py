@@ -22,6 +22,7 @@ from scraper.textparse import (brand_name, classify, detect_brand, grams_protein
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
+STOCK_FIELDS = ["ts", "date", "retailer", "product_id", "cluster_id", "stores_total", "stores_in_stock", "units"]
 HISTORY_FIELDS = ["date", "retailer", "product_id", "cluster_id", "segment", "brand", "title",
                   "price", "was_price", "per_100ml", "in_stock", "url"]
 
@@ -194,6 +195,37 @@ def append_history(offers: list[dict], day: str) -> Path:
                 continue  # a second run on the same day keeps the first price
             w.writerow({k: o.get(k) for k in HISTORY_FIELDS} | {"date": day})
     return path
+
+
+def append_stock(offers: list[dict], ts: str) -> Path | None:
+    """One row per listing per run, for listings whose retailer publishes
+    stock by store (Danube, Tamimi). This is what the shortage view reads."""
+    rows = [o for o in offers if o.get("stores_total")]
+    if not rows:
+        return None
+    path = DATA / "stock" / f"{ts[:7]}.csv"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    new = not path.exists()
+    with open(path, "a", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=STOCK_FIELDS)
+        if new:
+            w.writeheader()
+        for o in rows:
+            w.writerow({k: o.get(k) for k in STOCK_FIELDS} | {"ts": ts, "date": ts[:10]})
+    # per-store units, latest run only (Tamimi)
+    stores = {o["key"]: o["store_units"] for o in offers if o.get("store_units")}
+    if stores:
+        (DATA / "stock" / "latest_stores.json").write_text(json.dumps(stores, sort_keys=True), encoding="utf-8")
+    return path
+
+
+def read_stock(days: int = 35) -> list[dict]:
+    since = (date.today() - timedelta(days=days)).isoformat()
+    rows = []
+    for path in sorted((DATA / "stock").glob("*.csv")):
+        with open(path, newline="", encoding="utf-8") as fh:
+            rows += [r for r in csv.DictReader(fh) if r["date"] >= since]
+    return rows
 
 
 def read_history(days: int = 120) -> list[dict]:

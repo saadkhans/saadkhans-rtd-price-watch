@@ -1,9 +1,10 @@
 name: Scrape prices
-# Runs daily, on demand (Actions tab > Scrape prices > Run workflow), and when the scraper or its config changes.
+# Runs twice a day, on demand (Actions tab > Scrape prices > Run workflow), and when the scraper or its config changes.
 
 on:
   schedule:
-    - cron: "17 3 * * *"        # 06:17 Riyadh, every day
+    - cron: "17 3 * * *"        # 06:17 Riyadh
+    - cron: "17 18 * * *"       # 21:17 Riyadh: two stock readings a day
   workflow_dispatch: {}
   push:
     branches: [main]

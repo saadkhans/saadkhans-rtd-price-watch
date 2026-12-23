@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RTD Price Watch KSA</title>
-<meta name="description" content="Lowest prices found today for best-selling ready-to-drink protein, hydration and energy drinks across Saudi online grocery and pharmacy stores.">
+<title>RTD Shelf Watch KSA</title>
+<meta name="description" content="Which ready-to-drink protein, hydration and energy drinks are running short in Saudi stores, and the lowest price for each, checked twice a day.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,14 +14,14 @@
 <header class="masthead">
   <div class="wrap masthead__inner">
     <div>
-      <h1 class="brandline">RTD Price Watch <span class="brandline__market">KSA</span></h1>
-      <p class="lede">The lowest price we found for each best-selling ready-to-drink competitor, checked daily across Saudi online stores.</p>
+      <h1 class="brandline">RTD Shelf Watch <span class="brandline__market">KSA</span></h1>
+      <p class="lede">Which ready-to-drink competitors are running short in Saudi stores, and the lowest price for each. Checked twice a day.</p>
     </div>
     <div class="runbox" id="runbox" aria-live="polite">Loading prices…</div>
   </div>
 </header>
 
-<nav class="wrap segtabs" id="segtabs" role="tablist" aria-label="Drink segments"></nav>
+<nav class="wrap segtabs" id="segtabs" role="tablist" aria-label="Views"></nav>
 
 <main class="wrap">
   <section class="toolbar" aria-label="Filter and sort">
@@ -35,7 +35,24 @@
         <span>Retailer</span>
         <select id="retailer"><option value="">All retailers</option></select>
       </label>
-      <label class="field">
+      <label class="field" data-view="stock">
+        <span>Show</span>
+        <select id="show">
+          <option value="attention">Out, short or falling</option>
+          <option value="watch">Include watch list</option>
+          <option value="all">Everything tracked</option>
+        </select>
+      </label>
+      <label class="field" data-view="stock">
+        <span>Sort by</span>
+        <select id="ssort">
+          <option value="risk">Most at risk</option>
+          <option value="avail">Fewest stores with stock</option>
+          <option value="days">Fewest days of stock left</option>
+          <option value="drop">Biggest drop this week</option>
+        </select>
+      </label>
+      <label class="field" data-view="prices">
         <span>Sort by</span>
         <select id="sort">
           <option value="rank">Best sellers</option>
@@ -47,19 +64,28 @@
     </div>
   </section>
 
+  <p class="history-note" id="historynote" hidden></p>
   <p class="count" id="count"></p>
+  <ol class="stocklist" id="stocklist" hidden></ol>
   <ol class="shelf" id="shelf"></ol>
   <div class="empty" id="empty" hidden></div>
 </main>
 
 <footer class="wrap foot">
   <div>
-    <h2>How this works</h2>
-    <p>A scraper runs every morning on GitHub Actions. It searches each retailer for protein water, protein shakes, electrolyte, sports and energy drinks, keeps only ready-to-drink items, and matches the same drink across stores by brand, flavour, volume and pack size.</p>
+    <h2>How shortages are spotted</h2>
+    <p>Two chains publish stock store by store. Danube shows whether each of its stores has an item; Tamimi shows how many units each store holds. Every run records both, so the site can show how many stores have a drink now, how that compares with a week ago, and, for Tamimi, how fast stock is selling down and roughly how many days it will last.</p>
+    <p>Out: no store that carries it has any. Short: under half the stores have it. Falling: availability down 15 points or more in a week, or under 7 days of Tamimi stock left at the current pace. Watch: under three quarters of stores, or under 14 days left.</p>
+    <p><a href="stock.csv" download>Download today's stock readings (CSV)</a></p>
+  </div>
+  <div>
+    <h2>How prices work</h2>
+    <p>A scraper runs twice a day on GitHub Actions. It searches each retailer for protein water, protein shakes, electrolyte, sports and energy drinks, keeps only ready-to-drink items, and matches the same drink across stores by brand, flavour, volume and pack size.</p>
     <p>Best-seller order combines each product's position in the retailer's own ranking, how many retailers stock it, best-seller badges and review counts. Barcodes link the same drink across stores where they're shown.</p>
   </div>
   <div>
     <h2>Read before you rely on it</h2>
+    <p>Stock covers Danube and Tamimi only, as their websites report it. It says nothing about distributors, other chains or small shops, and a restock between runs can hide a fast sell-down. Trends need a week of readings before they mean much.</p>
     <p>Prices are what each store showed online at the time of the run, VAT included, for its default delivery area. Store prices, app-only deals and coupons can differ. Not affiliated with any retailer or brand shown.</p>
     <p><a href="latest.csv" download>Download today's prices (CSV)</a></p>
   </div>
@@ -86,11 +112,33 @@
     </div>
     <p class="ticket__where"></p>
     <p class="ticket__unit"></p>
+    <p class="ticket__stock" hidden></p>
     <div class="ticket__trend"></div>
     <details class="ticket__offers">
       <summary></summary>
       <ul></ul>
     </details>
+  </li>
+</template>
+
+<template id="srow-tpl">
+  <li class="srow">
+    <span class="srow__status"></span>
+    <div class="srow__id">
+      <div class="srow__img"><img alt="" loading="lazy" referrerpolicy="no-referrer"></div>
+      <div>
+        <p class="srow__brand"></p>
+        <h3 class="srow__title"></h3>
+        <p class="srow__meta"></p>
+      </div>
+    </div>
+    <div class="srow__stores"></div>
+    <div class="srow__run">
+      <span class="srow__pct"></span>
+      <span class="srow__pctlabel">of stores have it</span>
+      <span class="srow__days"></span>
+    </div>
+    <ul class="srow__why"></ul>
   </li>
 </template>
 
