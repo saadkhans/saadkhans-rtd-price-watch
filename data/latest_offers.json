@@ -39,7 +39,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -87,7 +87,7 @@
    "berry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -135,7 +135,7 @@
    "green"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -184,7 +184,7 @@
    "max"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -231,7 +231,7 @@
    "max"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -279,7 +279,7 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -327,7 +327,7 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -375,7 +375,7 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -386,7 +386,7 @@
   "retailer": "nahdi",
   "product_id": "103577064",
   "name": "Vitalix Aqua Protein 25 Mojito 473 Ml X 12 Pcs",
-  "price": 75.0,
+  "price": 162.0,
   "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-mojito-473-ml-x-12-pcs/pdp/103577064",
   "was_price": 180.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577064_a332b950169a67204_88703.png",
@@ -416,11 +416,11 @@
   "segment": "protein_shake",
   "unit_ml": 473.0,
   "pack": 12,
-  "per_unit": 6.25,
-  "per_100ml": 1.32,
+  "per_unit": 13.5,
+  "per_100ml": 2.85,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -432,7 +432,7 @@
   "retailer": "nahdi",
   "product_id": "103577072",
   "name": "Vitalix Aqua Protein 25 Mango Passion Fruit 473 Ml X 12 Pcs",
-  "price": 75.0,
+  "price": 162.0,
   "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-mango-passion-fruit-473-ml-x-12-pcs/pdp/103577072",
   "was_price": 180.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577072_a012d918b0331c6aa_17651.png",
@@ -462,14 +462,14 @@
   "segment": "protein_shake",
   "unit_ml": 473.0,
   "pack": 12,
-  "per_unit": 6.25,
-  "per_100ml": 1.32,
+  "per_unit": 13.5,
+  "per_100ml": 2.85,
   "variant": [
    "mango",
    "passionfruit"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -481,7 +481,7 @@
   "retailer": "nahdi",
   "product_id": "103576934",
   "name": "Vitalix Lean Mass Protein Mango 500 Ml X 12 Pcs",
-  "price": 80.0,
+  "price": 194.4,
   "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-mango-500-ml-x-12-pcs/pdp/103576934",
   "was_price": 216.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576934_a4c91d36456f65e0c_90674.png",
@@ -511,13 +511,13 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
   "variant": [
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -529,7 +529,7 @@
   "retailer": "nahdi",
   "product_id": "103577101",
   "name": "Vitalix Aqua Protein 25 Sour Cherry 473 Ml X 12 Pcs",
-  "price": 75.0,
+  "price": 162.0,
   "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-sour-cherry-473-ml-x-12-pcs/pdp/103577101",
   "was_price": 180.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577101_a01429ffe2489d271_62101.png",
@@ -559,13 +559,13 @@
   "segment": "protein_shake",
   "unit_ml": 473.0,
   "pack": 12,
-  "per_unit": 6.25,
-  "per_100ml": 1.32,
+  "per_unit": 13.5,
+  "per_100ml": 2.85,
   "variant": [
    "cherry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -577,7 +577,7 @@
   "retailer": "nahdi",
   "product_id": "103577110",
   "name": "Vitalix Aqua Protein 25 Strawberry & Kiwi 473 Ml X 12 Pcs",
-  "price": 75.0,
+  "price": 162.0,
   "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-strawberry-kiwi-473-ml-x-12-pcs/pdp/103577110",
   "was_price": 180.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577110_a2ce5a0fa93193071_43771.png",
@@ -593,7 +593,7 @@
   "stores_total": null,
   "stores_in_stock": null,
   "units": null,
-  "source": "search:protein drink",
+  "source": "search:aquatein",
   "rank": 19,
   "currency": "SAR",
   "extra": {
@@ -607,14 +607,14 @@
   "segment": "protein_shake",
   "unit_ml": 473.0,
   "pack": 12,
-  "per_unit": 6.25,
-  "per_100ml": 1.32,
+  "per_unit": 13.5,
+  "per_100ml": 2.85,
   "variant": [
    "kiwi",
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -626,7 +626,7 @@
   "retailer": "nahdi",
   "product_id": "103577056",
   "name": "Vitalix Aqua Protein 25 Forest Berry 473 Ml X 12 Pcs",
-  "price": 75.0,
+  "price": 162.0,
   "url": "https://www.nahdionline.com/en-sa/vitalix-aqua-protein-forest-berry-473-ml-x-12-pcs/pdp/103577056",
   "was_price": 180.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103577056_a03c1e7a189acc507_16458.png",
@@ -643,7 +643,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein drink",
-  "rank": 28,
+  "rank": 30,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -656,13 +656,13 @@
   "segment": "protein_shake",
   "unit_ml": 473.0,
   "pack": 12,
-  "per_unit": 6.25,
-  "per_100ml": 1.32,
+  "per_unit": 13.5,
+  "per_100ml": 2.85,
   "variant": [
    "berry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -674,7 +674,7 @@
   "retailer": "nahdi",
   "product_id": "103576993",
   "name": "Vitalix Lean Mass Protein Sour Cherry 500 Ml X 12 Pcs",
-  "price": 80.0,
+  "price": 194.4,
   "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-sour-cherry-500-ml-x-12-pcs/pdp/103576993",
   "was_price": 216.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576993_ae9aba59d1558fe6e_67999.png",
@@ -704,13 +704,13 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
   "variant": [
    "cherry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -721,7 +721,7 @@
   "retailer": "nahdi",
   "product_id": "103576985",
   "name": "Vitalix Lean Mass Protein Strawberry & Kiwi 500ml X 12pcs",
-  "price": 80.0,
+  "price": 194.4,
   "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-strawberry-kiwi-500ml-x-12pcs/pdp/103576985",
   "was_price": 216.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576985_ae883ecdd6ddec0a6_1377.png",
@@ -738,7 +738,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein drink",
-  "rank": 21,
+  "rank": 19,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -751,14 +751,14 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
   "variant": [
    "kiwi",
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -770,57 +770,10 @@
   "retailer": "nahdi",
   "product_id": "103576900",
   "name": "Vitalix Lean Mass Protein Blue Raspberry 500 Ml X 12 Pcs",
-  "price": 80.0,
+  "price": 194.4,
   "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-blue-raspberry-500-ml-x-12-pcs/pdp/103576900",
   "was_price": 216.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576900_a3618ab43632dd2c7_42058.png",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "sales_7d": null,
-  "barcode": null,
-  "stores_total": null,
-  "stores_in_stock": null,
-  "units": null,
-  "source": "search:protein drink",
-  "rank": 16,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103576900",
-  "title": "Vitalix Lean Mass Protein Blue Raspberry 500 Ml X 12 Pcs",
-  "brand": "Vitalix",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 500.0,
-  "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
-  "variant": [
-   "blueraspberry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein water",
-   "search:protein drink"
-  ],
-  "cluster_id": "peff17d74cf"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103576918",
-  "name": "Vitalix Lean Mass Protein Forest Berry 500 Ml X 12 Pcs",
-  "price": 80.0,
-  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-forest-berry-500-ml-x-12-pcs/pdp/103576918",
-  "was_price": 216.0,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576918_aa220660f82abb451_20676.png",
   "brand_raw": null,
   "in_stock": true,
   "seller": null,
@@ -840,6 +793,53 @@
    "class": "RTD PROTEIN",
    "fulfilment": "UAE DC"
   },
+  "key": "nahdi:103576900",
+  "title": "Vitalix Lean Mass Protein Blue Raspberry 500 Ml X 12 Pcs",
+  "brand": "Vitalix",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 500.0,
+  "pack": 12,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
+  "variant": [
+   "blueraspberry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein water",
+   "search:protein drink"
+  ],
+  "cluster_id": "peff17d74cf"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103576918",
+  "name": "Vitalix Lean Mass Protein Forest Berry 500 Ml X 12 Pcs",
+  "price": 194.4,
+  "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-forest-berry-500-ml-x-12-pcs/pdp/103576918",
+  "was_price": 216.0,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576918_aa220660f82abb451_20676.png",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "sales_7d": null,
+  "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein drink",
+  "rank": 16,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
   "key": "nahdi:103576918",
   "title": "Vitalix Lean Mass Protein Forest Berry 500 Ml X 12 Pcs",
   "brand": "Vitalix",
@@ -847,13 +847,13 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
   "variant": [
    "berry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -901,7 +901,7 @@
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -913,7 +913,7 @@
   "retailer": "nahdi",
   "product_id": "103576969",
   "name": "Vitalix Lean Mass Protein Pink Lemonade 500 Ml X 12 Pcs",
-  "price": 80.0,
+  "price": 194.4,
   "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-pink-lemonade-500-ml-x-12-pcs/pdp/103576969",
   "was_price": 216.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576969_af15f986b0b70f36f_53670.png",
@@ -930,7 +930,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein drink",
-  "rank": 31,
+  "rank": 29,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -943,14 +943,14 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
   "variant": [
    "lemonade",
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -962,7 +962,7 @@
   "retailer": "nahdi",
   "product_id": "103576977",
   "name": "Vitalix Lean Mass Protein Vemtos 500 Ml X 12 Pcs",
-  "price": 80.0,
+  "price": 194.4,
   "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-vemtos-500-ml-x-12-pcs/pdp/103576977",
   "was_price": 216.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576977_a60e7a47c3d29d0cd_20496.png",
@@ -992,11 +992,11 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -1007,7 +1007,7 @@
   "retailer": "nahdi",
   "product_id": "103576926",
   "name": "Vitalix Lean Mass Protein Mojito 500 Ml X 12 Pcs",
-  "price": 80.0,
+  "price": 194.4,
   "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-mojito-500-ml-x-12-pcs/pdp/103576926",
   "was_price": 216.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576926_aad6bd63953eacd6a_23308.png",
@@ -1024,7 +1024,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein drink",
-  "rank": 33,
+  "rank": 32,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -1037,11 +1037,11 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -1052,7 +1052,7 @@
   "retailer": "nahdi",
   "product_id": "103576942",
   "name": "Vitalix Lean Mass Protein Pina Colada 500 Ml X 12 Pcs",
-  "price": 80.0,
+  "price": 194.4,
   "url": "https://www.nahdionline.com/en-sa/vitalix-lean-mass-protein-pina-colada-500-ml-x-12-pcs/pdp/103576942",
   "was_price": 216.0,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103576942_aef61c95a99ecaccb_49191.png",
@@ -1082,11 +1082,11 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 12,
-  "per_unit": 6.67,
-  "per_100ml": 1.33,
+  "per_unit": 16.2,
+  "per_100ml": 3.24,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -1133,7 +1133,7 @@
    "mixedberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1182,7 +1182,7 @@
    "cherryslushie"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1231,7 +1231,7 @@
    "pineapple"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1280,7 +1280,7 @@
    "millionscola"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1327,7 +1327,7 @@
   "per_100ml": 4.08,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1375,7 +1375,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink"
   ],
@@ -1421,7 +1421,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink"
   ],
@@ -1465,7 +1465,7 @@
   "per_100ml": 4.06,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1512,7 +1512,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1559,7 +1559,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1587,7 +1587,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein shake",
-  "rank": 6,
+  "rank": 7,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -1604,7 +1604,7 @@
   "per_100ml": 5.83,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1651,7 +1651,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1698,7 +1698,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1745,7 +1745,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1756,7 +1756,7 @@
   "retailer": "nahdi",
   "product_id": "103773874",
   "name": "Atkins Rtd Strong Strawberry Protein Shake - 30 g - 4 pk",
-  "price": 53.96,
+  "price": 53.95,
   "url": "https://www.nahdionline.com/en-sa/atkins-rtd-strong-strawberry-protein-shake-30-g-4-pk/pdp/103773874",
   "was_price": 59.95,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103773874_a4183766ad16592cf_28044.jpg",
@@ -1792,7 +1792,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1837,10 +1837,9 @@
   "per_100ml": 2.85,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
-   "search:hydration drink",
    "search:aquatein"
   ],
   "cluster_id": "p4266bdedbe"
@@ -1885,7 +1884,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1930,7 +1929,7 @@
   "per_100ml": 4.9,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1977,7 +1976,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:aquatein"
@@ -2024,7 +2023,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2071,7 +2070,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2116,7 +2115,7 @@
   "per_100ml": 4.09,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2164,7 +2163,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2211,7 +2210,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake",
@@ -2259,7 +2258,7 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2270,7 +2269,7 @@
   "retailer": "nahdi",
   "product_id": "103881365",
   "name": "Applied Nutrition Protein Shake Vanilla Ice Cream - 8 x 500 ml",
-  "price": 65.0,
+  "price": 107.06,
   "url": "https://www.nahdionline.com/en-sa/applied-nutrition-protein-shake-vanilla-ice-cream-8-x-500-ml/pdp/103881365",
   "was_price": 133.22,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103881365_a54552ff493236b3b_28381.jpg",
@@ -2287,7 +2286,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein shake",
-  "rank": 7,
+  "rank": 6,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2300,13 +2299,13 @@
   "segment": "protein_shake",
   "unit_ml": 500.0,
   "pack": 8,
-  "per_unit": 8.12,
-  "per_100ml": 1.62,
+  "per_unit": 13.38,
+  "per_100ml": 2.68,
   "variant": [
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2353,7 +2352,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2400,7 +2399,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2447,7 +2446,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2494,59 +2493,12 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
   ],
   "cluster_id": "pbabc269e87"
- },
- {
-  "retailer": "nahdi",
-  "product_id": "103881349",
-  "name": "Applied Nutrition Protein Shake Double Chocolate - 8 x 500 ml",
-  "price": 65.0,
-  "url": "https://www.nahdionline.com/en-sa/applied-nutrition-protein-shake-double-chocolate-8-500-ml/pdp/103881349",
-  "was_price": 133.22,
-  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103881349_ac65d7702ed371de7_12770.jpg",
-  "brand_raw": null,
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": true,
-  "sales_7d": null,
-  "barcode": null,
-  "stores_total": null,
-  "stores_in_stock": null,
-  "units": null,
-  "source": "search:protein shake",
-  "rank": 4,
-  "currency": "SAR",
-  "extra": {
-   "class": "RTD PROTEIN",
-   "fulfilment": "UAE DC"
-  },
-  "key": "nahdi:103881349",
-  "title": "Applied Nutrition Protein Shake Double Chocolate - 8 x 500 ml",
-  "brand": "Applied Nutrition",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 500.0,
-  "pack": 8,
-  "per_unit": 8.12,
-  "per_100ml": 1.62,
-  "variant": [
-   "chocolate"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein drink",
-   "search:protein shake"
-  ],
-  "cluster_id": "p2a4d434d0c"
  },
  {
   "retailer": "nahdi",
@@ -2586,12 +2538,59 @@
   "per_100ml": 2.68,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
   ],
   "cluster_id": "pc994ecaffe"
+ },
+ {
+  "retailer": "nahdi",
+  "product_id": "103881349",
+  "name": "Applied Nutrition Protein Shake Double Chocolate - 8 x 500 ml",
+  "price": 107.06,
+  "url": "https://www.nahdionline.com/en-sa/applied-nutrition-protein-shake-double-chocolate-8-500-ml/pdp/103881349",
+  "was_price": 133.22,
+  "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103881349_ac65d7702ed371de7_12770.jpg",
+  "brand_raw": null,
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": true,
+  "sales_7d": null,
+  "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein shake",
+  "rank": 5,
+  "currency": "SAR",
+  "extra": {
+   "class": "RTD PROTEIN",
+   "fulfilment": "UAE DC"
+  },
+  "key": "nahdi:103881349",
+  "title": "Applied Nutrition Protein Shake Double Chocolate - 8 x 500 ml",
+  "brand": "Applied Nutrition",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 500.0,
+  "pack": 8,
+  "per_unit": 13.38,
+  "per_100ml": 2.68,
+  "variant": [
+   "chocolate"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein drink",
+   "search:protein shake"
+  ],
+  "cluster_id": "p2a4d434d0c"
  },
  {
   "retailer": "nahdi",
@@ -2614,7 +2613,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein shake",
-  "rank": 5,
+  "rank": 4,
   "currency": "SAR",
   "extra": {
    "class": "RTD PROTEIN",
@@ -2633,7 +2632,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2679,7 +2678,7 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2726,7 +2725,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2772,7 +2771,7 @@
    "cookiescream"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2816,7 +2815,7 @@
   "per_100ml": 3.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2860,7 +2859,7 @@
   "per_100ml": 4.9,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2907,7 +2906,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2917,7 +2916,7 @@
   "retailer": "nahdi",
   "product_id": "103773920",
   "name": "Atkins Ready to Drink Protein Shake Creamy Chocolate Coconut - 4pk",
-  "price": 49.46,
+  "price": 49.45,
   "url": "https://www.nahdionline.com/en-sa/atkins-ready-to-drink-protein-shake-creamy-chocolate-coconut-4pk/pdp/103773920",
   "was_price": 54.95,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103773920_abd35df9f7bfce1c9_6909.jpg",
@@ -2947,14 +2946,14 @@
   "segment": "protein_shake",
   "unit_ml": null,
   "pack": 4,
-  "per_unit": 12.37,
+  "per_unit": 12.36,
   "per_100ml": null,
   "variant": [
    "chocolate",
    "coconut"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2964,7 +2963,7 @@
   "retailer": "nahdi",
   "product_id": "103773911",
   "name": "Atkins Ready to Drink Protein Shake Creamy Cinnamon Swirl - 4pk",
-  "price": 49.46,
+  "price": 49.45,
   "url": "https://www.nahdionline.com/en-sa/atkins-ready-to-drink-protein-shake-creamy-cinnamon-swirl-4pk/pdp/103773911",
   "was_price": 54.95,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103773911_a849822139dc2bb7b_83498.jpg",
@@ -2994,11 +2993,11 @@
   "segment": "protein_shake",
   "unit_ml": null,
   "pack": 4,
-  "per_unit": 12.37,
+  "per_unit": 12.36,
   "per_100ml": null,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -3008,7 +3007,7 @@
   "retailer": "nahdi",
   "product_id": "103773866",
   "name": "Atkins Rtd Strong Chocolate Peanut Butter Protein Shake - 30 g - 4 pk",
-  "price": 53.96,
+  "price": 53.95,
   "url": "https://www.nahdionline.com/en-sa/atkins-rtd-strong-chocolate-peanut-butter-protein-shake-30-g-4-pk/pdp/103773866",
   "was_price": 59.95,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103773866_a13e02e6b4311b04f_16411.jpg",
@@ -3045,7 +3044,7 @@
    "peanutbutter"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -3055,7 +3054,7 @@
   "retailer": "nahdi",
   "product_id": "103773858",
   "name": "Atkins Rtd Strong Cafe Latte Protein Shake - 4 pk - 30 g",
-  "price": 53.96,
+  "price": 53.95,
   "url": "https://www.nahdionline.com/en-sa/atkins-rtd-strong-cafe-latte-protein-shake-4-pk-30-g/pdp/103773858",
   "was_price": 59.95,
   "image": "https://ecombe.nahdionline.com/media/catalog/product/1/0/103773858_a84338a9281112796_39655.jpg",
@@ -3091,7 +3090,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -3137,7 +3136,7 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -3183,7 +3182,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -3229,7 +3228,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -3256,7 +3255,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:pedialyte",
-  "rank": 0,
+  "rank": 1,
   "currency": "SAR",
   "extra": {
    "class": "DIGESTIVE CARE",
@@ -3275,7 +3274,7 @@
    "apple"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte",
    "search:pedialyte"
@@ -3322,7 +3321,7 @@
    "raspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte",
    "search:hydration drink",
@@ -3370,9 +3369,10 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte",
+   "search:hydration drink",
    "search:aquatein"
   ],
   "cluster_id": "pc1d312ef00"
@@ -3417,7 +3417,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3464,7 +3464,7 @@
    "lychee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3511,7 +3511,7 @@
    "guava"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3558,7 +3558,7 @@
    "lemon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3605,7 +3605,7 @@
    "tropical"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3651,7 +3651,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3695,7 +3695,7 @@
   "per_100ml": 2.5,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3741,7 +3741,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3788,7 +3788,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3832,7 +3832,7 @@
   "per_100ml": 2.5,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3876,7 +3876,7 @@
   "per_100ml": 6.39,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:pedialyte"
   ],
@@ -3901,7 +3901,7 @@
   "barcode": "858379004514",
   "stores_total": 37,
   "stores_in_stock": 13,
-  "units": 1135,
+  "units": 1132,
   "source": "search:protein water",
   "rank": 0,
   "currency": "SAR",
@@ -3920,7 +3920,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:clear protein",
@@ -3951,7 +3951,7 @@
   "barcode": "858379004019",
   "stores_total": 37,
   "stores_in_stock": 13,
-  "units": 503,
+  "units": 500,
   "source": "search:protein water",
   "rank": 1,
   "currency": "SAR",
@@ -3967,7 +3967,7 @@
   "per_100ml": 3.4,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:clear protein",
@@ -4018,7 +4018,7 @@
    "pineapple"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:protein shake",
@@ -4066,7 +4066,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein water",
    "search:clear protein",
@@ -4093,7 +4093,7 @@
   "barcode": "5060811386545",
   "stores_total": 37,
   "stores_in_stock": 29,
-  "units": 226,
+  "units": 225,
   "source": "search:clear protein",
   "rank": 3,
   "currency": "SAR",
@@ -4111,9 +4111,10 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
+   "search:protein2o",
    "search:protein shake",
    "search:protein drink"
   ],
@@ -4138,7 +4139,7 @@
   "barcode": "5411188133476",
   "stores_total": 37,
   "stores_in_stock": 30,
-  "units": 688,
+  "units": 687,
   "source": "search:protein2o",
   "rank": 0,
   "currency": "SAR",
@@ -4156,7 +4157,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein2o",
@@ -4203,7 +4204,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink"
@@ -4229,7 +4230,7 @@
   "barcode": "5411188133490",
   "stores_total": 37,
   "stores_in_stock": 28,
-  "units": 649,
+  "units": 647,
   "source": "search:clear protein",
   "rank": 14,
   "currency": "SAR",
@@ -4248,7 +4249,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk",
@@ -4275,7 +4276,7 @@
   "barcode": "5060811386521",
   "stores_total": 37,
   "stores_in_stock": 34,
-  "units": 275,
+  "units": 273,
   "source": "search:protein shake",
   "rank": 6,
   "currency": "SAR",
@@ -4293,9 +4294,10 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
+   "search:protein2o",
    "search:protein shake",
    "search:protein drink"
   ],
@@ -4320,9 +4322,9 @@
   "barcode": "6281018154846",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 1232,
+  "units": 1161,
   "source": "search:protein milk",
-  "rank": 6,
+  "rank": 7,
   "currency": "SAR",
   "extra": {},
   "key": "tamimi:360609EA",
@@ -4338,7 +4340,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein2o",
@@ -4346,275 +4348,6 @@
    "search:muscle milk"
   ],
   "cluster_id": "p891bf71866"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "434374EA",
-  "name": "Almarai Protein Muscle plain milk 400ml",
-  "price": 8.5,
-  "url": "https://www.tamimimarkets.com/products/protein-muscle-plain-milk-434374",
-  "was_price": null,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/434374EA_1.png",
-  "brand_raw": "Almarai",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281007075213",
-  "stores_total": 37,
-  "stores_in_stock": 18,
-  "units": 276,
-  "source": "search:protein milk",
-  "rank": 0,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:434374EA",
-  "title": "Almarai Protein Muscle plain milk 400ml",
-  "brand": "Almarai",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 400.0,
-  "pack": 1,
-  "per_unit": 8.5,
-  "per_100ml": 2.12,
-  "variant": [
-   "muscle",
-   "plain"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk",
-   "search:muscle milk"
-  ],
-  "cluster_id": "pba2faa5970"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "416857EA",
-  "name": "Arla Protein Chocolate Shake 250ml",
-  "price": 7.95,
-  "url": "https://www.tamimimarkets.com/products/protein-chocolate-shake-416857",
-  "was_price": null,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/416857EA_1.png",
-  "brand_raw": "Arla",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "5711953185755",
-  "stores_total": 37,
-  "stores_in_stock": 37,
-  "units": 964,
-  "source": "search:protein shake",
-  "rank": 0,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:416857EA",
-  "title": "Arla Protein Chocolate Shake 250ml",
-  "brand": "Arla",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 250.0,
-  "pack": 1,
-  "per_unit": 7.95,
-  "per_100ml": 3.18,
-  "variant": [
-   "chocolate"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk",
-   "search:protein shake"
-  ],
-  "cluster_id": "p887896a741"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "416183EA",
-  "name": "Yopro High Protein Vanilla Milk 300ml",
-  "price": 5.99,
-  "url": "https://www.tamimimarkets.com/products/high-protein-vanilla-milk-416183",
-  "was_price": 8.0,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/416183EA_1.png",
-  "brand_raw": "Yopro",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281022134056",
-  "stores_total": 37,
-  "stores_in_stock": 35,
-  "units": 1275,
-  "source": "search:protein2o",
-  "rank": 3,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:416183EA",
-  "title": "Yopro High Protein Vanilla Milk 300ml",
-  "brand": "Yopro",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 300.0,
-  "pack": 1,
-  "per_unit": 5.99,
-  "per_100ml": 2.0,
-  "variant": [
-   "vanilla"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk"
-  ],
-  "cluster_id": "p3e4ec12f13"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "360611EA",
-  "name": "Nada Milk Protein Chocolate Drink 320ml",
-  "price": 5.25,
-  "url": "https://www.tamimimarkets.com/products/milk-protein-chocolate-drink-360611",
-  "was_price": 5.95,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/360611EA_1.png",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018154549",
-  "stores_total": 37,
-  "stores_in_stock": 36,
-  "units": 2370,
-  "source": "search:protein drink",
-  "rank": 0,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:360611EA",
-  "title": "Nada Milk Protein Chocolate Drink 320ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 320.0,
-  "pack": 1,
-  "per_unit": 5.25,
-  "per_100ml": 1.64,
-  "variant": [
-   "chocolate"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk",
-   "search:protein drink",
-   "search:muscle milk"
-  ],
-  "cluster_id": "p170293737c"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "416168EA",
-  "name": "Yopro High Protein Chocolate Milk 300ml",
-  "price": 5.99,
-  "url": "https://www.tamimimarkets.com/products/high-protein-chocolate-milk-416168",
-  "was_price": 8.0,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/416168EA_1.png",
-  "brand_raw": "Yopro",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281022134049",
-  "stores_total": 37,
-  "stores_in_stock": 37,
-  "units": 1357,
-  "source": "search:protein2o",
-  "rank": 5,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:416168EA",
-  "title": "Yopro High Protein Chocolate Milk 300ml",
-  "brand": "Yopro",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 300.0,
-  "pack": 1,
-  "per_unit": 5.99,
-  "per_100ml": 2.0,
-  "variant": [
-   "chocolate"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk"
-  ],
-  "cluster_id": "p557c6484a5"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "430024EA",
-  "name": "Nada Protein Milk Coffee 320ml",
-  "price": 5.25,
-  "url": "https://www.tamimimarkets.com/products/protein-milk-coffee-430024",
-  "was_price": 5.95,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/430024EA_1.png",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018278542",
-  "stores_total": 37,
-  "stores_in_stock": 34,
-  "units": 926,
-  "source": "search:protein2o",
-  "rank": 6,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:430024EA",
-  "title": "Nada Protein Milk Coffee 320ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 320.0,
-  "pack": 1,
-  "per_unit": 5.25,
-  "per_100ml": 1.64,
-  "variant": [
-   "coffee"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk"
-  ],
-  "cluster_id": "p43b48ff732"
  },
  {
   "retailer": "tamimi",
@@ -4635,8 +4368,8 @@
   "barcode": "6281007077705",
   "stores_total": 37,
   "stores_in_stock": 36,
-  "units": 2635,
-  "source": "search:muscle milk",
+  "units": 2423,
+  "source": "search:protein2o",
   "rank": 1,
   "currency": "SAR",
   "extra": {},
@@ -4654,7 +4387,7 @@
    "muscle"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -4664,12 +4397,102 @@
  },
  {
   "retailer": "tamimi",
-  "product_id": "426311EA",
-  "name": "Nada Power Milk Vanilla Protein 425ml",
-  "price": 7.95,
-  "url": "https://www.tamimimarkets.com/products/power-milk-vanilla-protein-426311",
+  "product_id": "434374EA",
+  "name": "Almarai Protein Muscle plain milk 400ml",
+  "price": 8.5,
+  "url": "https://www.tamimimarkets.com/products/protein-muscle-plain-milk-434374",
   "was_price": null,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/426311EA_1.png",
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/434374EA_1.png",
+  "brand_raw": "Almarai",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281007075213",
+  "stores_total": 37,
+  "stores_in_stock": 18,
+  "units": 255,
+  "source": "search:protein milk",
+  "rank": 0,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:434374EA",
+  "title": "Almarai Protein Muscle plain milk 400ml",
+  "brand": "Almarai",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 400.0,
+  "pack": 1,
+  "per_unit": 8.5,
+  "per_100ml": 2.12,
+  "variant": [
+   "muscle",
+   "plain"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk",
+   "search:muscle milk"
+  ],
+  "cluster_id": "pba2faa5970"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "416168EA",
+  "name": "Yopro High Protein Chocolate Milk 300ml",
+  "price": 5.99,
+  "url": "https://www.tamimimarkets.com/products/high-protein-chocolate-milk-416168",
+  "was_price": 8.0,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/416168EA_1.png",
+  "brand_raw": "Yopro",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281022134049",
+  "stores_total": 37,
+  "stores_in_stock": 37,
+  "units": 1332,
+  "source": "search:protein2o",
+  "rank": 3,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:416168EA",
+  "title": "Yopro High Protein Chocolate Milk 300ml",
+  "brand": "Yopro",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 300.0,
+  "pack": 1,
+  "per_unit": 5.99,
+  "per_100ml": 2.0,
+  "variant": [
+   "chocolate"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk"
+  ],
+  "cluster_id": "p557c6484a5"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "360611EA",
+  "name": "Nada Milk Protein Chocolate Drink 320ml",
+  "price": 5.25,
+  "url": "https://www.tamimimarkets.com/products/milk-protein-chocolate-drink-360611",
+  "was_price": 5.95,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/360611EA_1.png",
   "brand_raw": "Nada",
   "in_stock": true,
   "seller": null,
@@ -4678,16 +4501,150 @@
   "is_bestseller": false,
   "ready_to_drink": false,
   "sales_7d": null,
-  "barcode": "6281018320975",
+  "barcode": "6281018154549",
   "stores_total": 37,
-  "stores_in_stock": 37,
-  "units": 1221,
-  "source": "search:protein milk",
-  "rank": 2,
+  "stores_in_stock": 36,
+  "units": 2284,
+  "source": "search:protein drink",
+  "rank": 0,
   "currency": "SAR",
   "extra": {},
-  "key": "tamimi:426311EA",
-  "title": "Nada Power Milk Vanilla Protein 425ml",
+  "key": "tamimi:360611EA",
+  "title": "Nada Milk Protein Chocolate Drink 320ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 320.0,
+  "pack": 1,
+  "per_unit": 5.25,
+  "per_100ml": 1.64,
+  "variant": [
+   "chocolate"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk",
+   "search:protein drink",
+   "search:muscle milk"
+  ],
+  "cluster_id": "p170293737c"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "416183EA",
+  "name": "Yopro High Protein Vanilla Milk 300ml",
+  "price": 5.99,
+  "url": "https://www.tamimimarkets.com/products/high-protein-vanilla-milk-416183",
+  "was_price": 8.0,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/416183EA_1.png",
+  "brand_raw": "Yopro",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281022134056",
+  "stores_total": 37,
+  "stores_in_stock": 35,
+  "units": 1242,
+  "source": "search:protein2o",
+  "rank": 5,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:416183EA",
+  "title": "Yopro High Protein Vanilla Milk 300ml",
+  "brand": "Yopro",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 300.0,
+  "pack": 1,
+  "per_unit": 5.99,
+  "per_100ml": 2.0,
+  "variant": [
+   "vanilla"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk"
+  ],
+  "cluster_id": "p3e4ec12f13"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "430024EA",
+  "name": "Nada Protein Milk Coffee 320ml",
+  "price": 5.25,
+  "url": "https://www.tamimimarkets.com/products/protein-milk-coffee-430024",
+  "was_price": 5.95,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/430024EA_1.png",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018278542",
+  "stores_total": 37,
+  "stores_in_stock": 34,
+  "units": 832,
+  "source": "search:protein2o",
+  "rank": 6,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:430024EA",
+  "title": "Nada Protein Milk Coffee 320ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 320.0,
+  "pack": 1,
+  "per_unit": 5.25,
+  "per_100ml": 1.64,
+  "variant": [
+   "coffee"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk"
+  ],
+  "cluster_id": "p43b48ff732"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "426312EA",
+  "name": "Nada Power Milk Chocolate Protein 425ml",
+  "price": 7.95,
+  "url": "https://www.tamimimarkets.com/products/power-milk-chocolate-protein-426312",
+  "was_price": null,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/426312EA_1.png",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018320876",
+  "stores_total": 37,
+  "stores_in_stock": 35,
+  "units": 1855,
+  "source": "search:protein milk",
+  "rank": 4,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:426312EA",
+  "title": "Nada Power Milk Chocolate Protein 425ml",
   "brand": "Nada",
   "own": false,
   "segment": "protein_shake",
@@ -4696,16 +4653,16 @@
   "per_unit": 7.95,
   "per_100ml": 1.87,
   "variant": [
-   "power",
-   "vanilla"
+   "chocolate",
+   "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
   ],
-  "cluster_id": "p7c421d05f0"
+  "cluster_id": "p43443c92a4"
  },
  {
   "retailer": "tamimi",
@@ -4726,9 +4683,9 @@
   "barcode": "6281018127048",
   "stores_total": 37,
   "stores_in_stock": 35,
-  "units": 895,
+  "units": 860,
   "source": "search:protein2o",
-  "rank": 10,
+  "rank": 9,
   "currency": "SAR",
   "extra": {},
   "key": "tamimi:370589EA",
@@ -4744,7 +4701,7 @@
    "date"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4770,7 +4727,7 @@
   "barcode": "6281007073127",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 2168,
+  "units": 2105,
   "source": "search:protein milk",
   "rank": 8,
   "currency": "SAR",
@@ -4788,7 +4745,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4797,12 +4754,57 @@
  },
  {
   "retailer": "tamimi",
-  "product_id": "426312EA",
-  "name": "Nada Power Milk Chocolate Protein 425ml",
+  "product_id": "416857EA",
+  "name": "Arla Protein Chocolate Shake 250ml",
   "price": 7.95,
-  "url": "https://www.tamimimarkets.com/products/power-milk-chocolate-protein-426312",
+  "url": "https://www.tamimimarkets.com/products/protein-chocolate-shake-416857",
   "was_price": null,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/426312EA_1.png",
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/416857EA_1.png",
+  "brand_raw": "Arla",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "5711953208225",
+  "stores_total": 37,
+  "stores_in_stock": 37,
+  "units": 956,
+  "source": "search:protein shake",
+  "rank": 0,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:416857EA",
+  "title": "Arla Protein Chocolate Shake 250ml",
+  "brand": "Arla",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 250.0,
+  "pack": 1,
+  "per_unit": 7.95,
+  "per_100ml": 3.18,
+  "variant": [
+   "chocolate"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk",
+   "search:protein shake"
+  ],
+  "cluster_id": "p887896a741"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "426311EA",
+  "name": "Nada Power Milk Vanilla Protein 425ml",
+  "price": 7.95,
+  "url": "https://www.tamimimarkets.com/products/power-milk-vanilla-protein-426311",
+  "was_price": null,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/426311EA_1.png",
   "brand_raw": "Nada",
   "in_stock": true,
   "seller": null,
@@ -4811,16 +4813,16 @@
   "is_bestseller": false,
   "ready_to_drink": false,
   "sales_7d": null,
-  "barcode": "6281018320876",
+  "barcode": "6281018320975",
   "stores_total": 37,
   "stores_in_stock": 35,
-  "units": 1845,
+  "units": 1121,
   "source": "search:protein milk",
-  "rank": 4,
+  "rank": 2,
   "currency": "SAR",
   "extra": {},
-  "key": "tamimi:426312EA",
-  "title": "Nada Power Milk Chocolate Protein 425ml",
+  "key": "tamimi:426311EA",
+  "title": "Nada Power Milk Vanilla Protein 425ml",
   "brand": "Nada",
   "own": false,
   "segment": "protein_shake",
@@ -4829,16 +4831,16 @@
   "per_unit": 7.95,
   "per_100ml": 1.87,
   "variant": [
-   "chocolate",
-   "power"
+   "power",
+   "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
   ],
-  "cluster_id": "p43443c92a4"
+  "cluster_id": "p7c421d05f0"
  },
  {
   "retailer": "tamimi",
@@ -4859,9 +4861,9 @@
   "barcode": "6281022134117",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 1277,
-  "source": "search:protein2o",
-  "rank": 13,
+  "units": 1243,
+  "source": "search:protein milk",
+  "rank": 15,
   "currency": "SAR",
   "extra": {},
   "key": "tamimi:416170EA",
@@ -4877,57 +4879,12 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
   ],
   "cluster_id": "p5544d1065c"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "418233EA",
-  "name": "Almarai Protein Milk Strawberry & Banana 400ml",
-  "price": 6.5,
-  "url": "https://www.tamimimarkets.com/products/protein-milk-strawberry-banana-418233",
-  "was_price": 7.5,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/418233EA_1.png",
-  "brand_raw": "Almarai",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281007073134",
-  "stores_total": 37,
-  "stores_in_stock": 37,
-  "units": 1672,
-  "source": "search:protein milk",
-  "rank": 12,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:418233EA",
-  "title": "Almarai Protein Milk Strawberry & Banana 400ml",
-  "brand": "Almarai",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 400.0,
-  "pack": 1,
-  "per_unit": 6.5,
-  "per_100ml": 1.62,
-  "variant": [
-   "banana",
-   "strawberry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk"
-  ],
-  "cluster_id": "p9e02238862"
  },
  {
   "retailer": "tamimi",
@@ -4948,7 +4905,7 @@
   "barcode": "6281018154648",
   "stores_total": 37,
   "stores_in_stock": 36,
-  "units": 830,
+  "units": 802,
   "source": "search:protein milk",
   "rank": 16,
   "currency": "SAR",
@@ -4966,146 +4923,12 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
   ],
   "cluster_id": "pa0cb67de3e"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "366980EA",
-  "name": "Nada Protein Milk With Vanilla 320ml",
-  "price": 5.25,
-  "url": "https://www.tamimimarkets.com/products/protein-milk-with-vanilla-366980",
-  "was_price": 5.95,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/366980EA_1.png",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018154747",
-  "stores_total": 37,
-  "stores_in_stock": 36,
-  "units": 1471,
-  "source": "search:protein milk",
-  "rank": 9,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:366980EA",
-  "title": "Nada Protein Milk With Vanilla 320ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 320.0,
-  "pack": 1,
-  "per_unit": 5.25,
-  "per_100ml": 1.64,
-  "variant": [
-   "vanilla"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk",
-   "search:muscle milk"
-  ],
-  "cluster_id": "p3f91612274"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "418235EA",
-  "name": "Almarai Protein Milk Chocolate 400ml",
-  "price": 6.5,
-  "url": "https://www.tamimimarkets.com/products/protein-milk-chocolate-418235",
-  "was_price": 7.95,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/418235EA_1.png",
-  "brand_raw": "Almarai",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281007073110",
-  "stores_total": 37,
-  "stores_in_stock": 32,
-  "units": 1214,
-  "source": "search:protein milk",
-  "rank": 1,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:418235EA",
-  "title": "Almarai Protein Milk Chocolate 400ml",
-  "brand": "Almarai",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 400.0,
-  "pack": 1,
-  "per_unit": 6.5,
-  "per_100ml": 1.62,
-  "variant": [
-   "chocolate"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk"
-  ],
-  "cluster_id": "pe8ecfcaeb7"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "426310EA",
-  "name": "Nada Power Milk Strawberry Protein 425ml",
-  "price": 7.95,
-  "url": "https://www.tamimimarkets.com/products/power-milk-strawberry-protein-426310",
-  "was_price": null,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/426310EA_1.png",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018320074",
-  "stores_total": 37,
-  "stores_in_stock": 35,
-  "units": 939,
-  "source": "search:protein milk",
-  "rank": 7,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:426310EA",
-  "title": "Nada Power Milk Strawberry Protein 425ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 425.0,
-  "pack": 1,
-  "per_unit": 7.95,
-  "per_100ml": 1.87,
-  "variant": [
-   "power",
-   "strawberry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein2o",
-   "search:protein milk"
-  ],
-  "cluster_id": "p954f8c18cb"
  },
  {
   "retailer": "tamimi",
@@ -5142,13 +4965,192 @@
   "per_100ml": 8.78,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein shake",
    "search:protein drink"
   ],
   "cluster_id": "p000bf6379d"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "366980EA",
+  "name": "Nada Protein Milk With Vanilla 320ml",
+  "price": 5.25,
+  "url": "https://www.tamimimarkets.com/products/protein-milk-with-vanilla-366980",
+  "was_price": 5.95,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/366980EA_1.png",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018154747",
+  "stores_total": 37,
+  "stores_in_stock": 36,
+  "units": 1416,
+  "source": "search:protein milk",
+  "rank": 9,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:366980EA",
+  "title": "Nada Protein Milk With Vanilla 320ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 320.0,
+  "pack": 1,
+  "per_unit": 5.25,
+  "per_100ml": 1.64,
+  "variant": [
+   "vanilla"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk",
+   "search:muscle milk"
+  ],
+  "cluster_id": "p3f91612274"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "418233EA",
+  "name": "Almarai Protein Milk Strawberry & Banana 400ml",
+  "price": 6.5,
+  "url": "https://www.tamimimarkets.com/products/protein-milk-strawberry-banana-418233",
+  "was_price": 7.5,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/418233EA_1.png",
+  "brand_raw": "Almarai",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281007073134",
+  "stores_total": 37,
+  "stores_in_stock": 37,
+  "units": 1622,
+  "source": "search:protein milk",
+  "rank": 12,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:418233EA",
+  "title": "Almarai Protein Milk Strawberry & Banana 400ml",
+  "brand": "Almarai",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 400.0,
+  "pack": 1,
+  "per_unit": 6.5,
+  "per_100ml": 1.62,
+  "variant": [
+   "banana",
+   "strawberry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk"
+  ],
+  "cluster_id": "p9e02238862"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "418235EA",
+  "name": "Almarai Protein Milk Chocolate 400ml",
+  "price": 6.5,
+  "url": "https://www.tamimimarkets.com/products/protein-milk-chocolate-418235",
+  "was_price": 7.95,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/418235EA_1.png",
+  "brand_raw": "Almarai",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281007073110",
+  "stores_total": 37,
+  "stores_in_stock": 32,
+  "units": 1168,
+  "source": "search:protein milk",
+  "rank": 1,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:418235EA",
+  "title": "Almarai Protein Milk Chocolate 400ml",
+  "brand": "Almarai",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 400.0,
+  "pack": 1,
+  "per_unit": 6.5,
+  "per_100ml": 1.62,
+  "variant": [
+   "chocolate"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk"
+  ],
+  "cluster_id": "pe8ecfcaeb7"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "426310EA",
+  "name": "Nada Power Milk Strawberry Protein 425ml",
+  "price": 7.95,
+  "url": "https://www.tamimimarkets.com/products/power-milk-strawberry-protein-426310",
+  "was_price": null,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/426310EA_1.png",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018320074",
+  "stores_total": 37,
+  "stores_in_stock": 35,
+  "units": 916,
+  "source": "search:protein milk",
+  "rank": 6,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:426310EA",
+  "title": "Nada Power Milk Strawberry Protein 425ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 425.0,
+  "pack": 1,
+  "per_unit": 7.95,
+  "per_100ml": 1.87,
+  "variant": [
+   "power",
+   "strawberry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein milk"
+  ],
+  "cluster_id": "p954f8c18cb"
  },
  {
   "retailer": "tamimi",
@@ -5169,7 +5171,7 @@
   "barcode": "1001520",
   "stores_total": 37,
   "stores_in_stock": 29,
-  "units": 491,
+  "units": 489,
   "source": "search:muscle milk",
   "rank": 2,
   "currency": "SAR",
@@ -5187,7 +5189,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -5215,7 +5217,7 @@
   "barcode": "5060751995364",
   "stores_total": 37,
   "stores_in_stock": 23,
-  "units": 203,
+  "units": 201,
   "source": "search:protein shake",
   "rank": 3,
   "currency": "SAR",
@@ -5233,7 +5235,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein shake",
@@ -5260,7 +5262,7 @@
   "barcode": "5060751995388",
   "stores_total": 37,
   "stores_in_stock": 27,
-  "units": 233,
+  "units": 232,
   "source": "search:protein shake",
   "rank": 4,
   "currency": "SAR",
@@ -5278,13 +5280,148 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein shake",
    "search:protein drink"
   ],
   "cluster_id": "p1c94dd8b51"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "412791EA",
+  "name": "Iconic Café Latte Protein Drink 330ml",
+  "price": 28.99,
+  "url": "https://www.tamimimarkets.com/products/caf-latte-protein-drink-412791",
+  "was_price": 32.95,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/412791EA_1.png",
+  "brand_raw": "Iconic",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "853650004160",
+  "stores_total": 37,
+  "stores_in_stock": 13,
+  "units": 158,
+  "source": "search:protein drink",
+  "rank": 3,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:412791EA",
+  "title": "Iconic Café Latte Protein Drink 330ml",
+  "brand": "Iconic",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 330.0,
+  "pack": 1,
+  "per_unit": 28.99,
+  "per_100ml": 8.78,
+  "variant": [
+   "latte"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein shake",
+   "search:protein drink"
+  ],
+  "cluster_id": "p8397023290"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "440022EA",
+  "name": "Optimum Nutrition Protein Shake Strawberry 330ml",
+  "price": 24.95,
+  "url": "https://www.tamimimarkets.com/products/protein-shake-strawberry-440022",
+  "was_price": null,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/440022EA_1.png",
+  "brand_raw": "Optimum Nutrition",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "5060751995371",
+  "stores_total": 37,
+  "stores_in_stock": 27,
+  "units": 250,
+  "source": "search:protein drink",
+  "rank": 12,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:440022EA",
+  "title": "Optimum Nutrition Protein Shake Strawberry 330ml",
+  "brand": "Optimum Nutrition",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 330.0,
+  "pack": 1,
+  "per_unit": 24.95,
+  "per_100ml": 7.56,
+  "variant": [
+   "strawberry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein shake",
+   "search:protein drink"
+  ],
+  "cluster_id": "pa20d766e71"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "412770EA",
+  "name": "Iconic Chocolate Truffle Protein Drink 330ml",
+  "price": 28.99,
+  "url": "https://www.tamimimarkets.com/products/chocolate-truffle-protein-drink-412770",
+  "was_price": 32.95,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/412770EA_1.png",
+  "brand_raw": "Iconic",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "853650004153",
+  "stores_total": 37,
+  "stores_in_stock": 15,
+  "units": 210,
+  "source": "search:protein drink",
+  "rank": 11,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:412770EA",
+  "title": "Iconic Chocolate Truffle Protein Drink 330ml",
+  "brand": "Iconic",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 330.0,
+  "pack": 1,
+  "per_unit": 28.99,
+  "per_100ml": 8.78,
+  "variant": [
+   "chocolate"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:protein2o",
+   "search:protein shake",
+   "search:protein drink"
+  ],
+  "cluster_id": "p11ae4fdda1"
  },
  {
   "retailer": "tamimi",
@@ -5302,7 +5439,7 @@
   "is_bestseller": false,
   "ready_to_drink": false,
   "sales_7d": null,
-  "barcode": "8000215204844",
+  "barcode": "2800004372671",
   "stores_total": 37,
   "stores_in_stock": 27,
   "units": 321,
@@ -5323,7 +5460,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink",
@@ -5366,7 +5503,7 @@
   "per_100ml": 2.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -5391,7 +5528,7 @@
   "barcode": "8428532230245",
   "stores_total": 37,
   "stores_in_stock": 26,
-  "units": 201,
+  "units": 198,
   "source": "search:protein milk",
   "rank": 27,
   "currency": "SAR",
@@ -5409,7 +5546,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -5435,7 +5572,7 @@
   "barcode": "643843714507",
   "stores_total": 37,
   "stores_in_stock": 12,
-  "units": 281,
+  "units": 280,
   "source": "search:protein shake",
   "rank": 1,
   "currency": "SAR",
@@ -5453,7 +5590,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink",
@@ -5498,57 +5635,13 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink",
    "search:prime hydration"
   ],
   "cluster_id": "p9c950d6831"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "440022EA",
-  "name": "Optimum Nutrition Protein Shake Strawberry 330ml",
-  "price": 24.95,
-  "url": "https://www.tamimimarkets.com/products/protein-shake-strawberry-440022",
-  "was_price": null,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/440022EA_1.png",
-  "brand_raw": "Optimum Nutrition",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "5060751995371",
-  "stores_total": 37,
-  "stores_in_stock": 27,
-  "units": 252,
-  "source": "search:protein drink",
-  "rank": 12,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:440022EA",
-  "title": "Optimum Nutrition Protein Shake Strawberry 330ml",
-  "brand": "Optimum Nutrition",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 330.0,
-  "pack": 1,
-  "per_unit": 24.95,
-  "per_100ml": 7.56,
-  "variant": [
-   "strawberry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein shake",
-   "search:protein drink"
-  ],
-  "cluster_id": "pa20d766e71"
  },
  {
   "retailer": "tamimi",
@@ -5569,9 +5662,9 @@
   "barcode": "853650004177",
   "stores_total": 37,
   "stores_in_stock": 23,
-  "units": 250,
+  "units": 251,
   "source": "search:protein drink",
-  "rank": 4,
+  "rank": 5,
   "currency": "SAR",
   "extra": {},
   "key": "tamimi:412792EA",
@@ -5587,100 +5680,12 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink"
   ],
   "cluster_id": "p676b43fd30"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "412791EA",
-  "name": "Iconic Café Latte Protein Drink 330ml",
-  "price": 28.99,
-  "url": "https://www.tamimimarkets.com/products/caf-latte-protein-drink-412791",
-  "was_price": 32.95,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/412791EA_1.png",
-  "brand_raw": "Iconic",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "853650004160",
-  "stores_total": 37,
-  "stores_in_stock": 13,
-  "units": 158,
-  "source": "search:protein drink",
-  "rank": 3,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:412791EA",
-  "title": "Iconic Café Latte Protein Drink 330ml",
-  "brand": "Iconic",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 330.0,
-  "pack": 1,
-  "per_unit": 28.99,
-  "per_100ml": 8.78,
-  "variant": [
-   "latte"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein shake",
-   "search:protein drink"
-  ],
-  "cluster_id": "p8397023290"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "412770EA",
-  "name": "Iconic Chocolate Truffle Protein Drink 330ml",
-  "price": 28.99,
-  "url": "https://www.tamimimarkets.com/products/chocolate-truffle-protein-drink-412770",
-  "was_price": 32.95,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/412770EA_1.png",
-  "brand_raw": "Iconic",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "853650004153",
-  "stores_total": 37,
-  "stores_in_stock": 15,
-  "units": 210,
-  "source": "search:protein drink",
-  "rank": 11,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:412770EA",
-  "title": "Iconic Chocolate Truffle Protein Drink 330ml",
-  "brand": "Iconic",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 330.0,
-  "pack": 1,
-  "per_unit": 28.99,
-  "per_100ml": 8.78,
-  "variant": [
-   "chocolate"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:protein shake",
-   "search:protein drink"
-  ],
-  "cluster_id": "p11ae4fdda1"
  },
  {
   "retailer": "tamimi",
@@ -5701,7 +5706,7 @@
   "barcode": "5060811386569",
   "stores_total": 37,
   "stores_in_stock": 26,
-  "units": 175,
+  "units": 174,
   "source": "search:protein shake",
   "rank": 27,
   "currency": "SAR",
@@ -5719,7 +5724,7 @@
    "cookiescream"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink"
@@ -5742,10 +5747,10 @@
   "is_bestseller": false,
   "ready_to_drink": false,
   "sales_7d": null,
-  "barcode": "12000055751",
+  "barcode": "12000055799",
   "stores_total": 37,
   "stores_in_stock": 35,
-  "units": 1945,
+  "units": 1929,
   "source": "search:sports drink",
   "rank": 0,
   "currency": "SAR",
@@ -5763,7 +5768,7 @@
    "fruitpunch"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5810,7 +5815,7 @@
    "glacierfreeze"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5857,7 +5862,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5886,7 +5891,7 @@
   "barcode": "52000102413",
   "stores_total": 37,
   "stores_in_stock": 31,
-  "units": 459,
+  "units": 455,
   "source": "search:sports drink",
   "rank": 3,
   "currency": "SAR",
@@ -5904,7 +5909,7 @@
    "cherry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5913,54 +5918,6 @@
    "search:energy drink"
   ],
   "cluster_id": "p279afa5bf2"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "370375EA",
-  "name": "Gatorade Blue Raspberry 495ml",
-  "price": 4.5,
-  "url": "https://www.tamimimarkets.com/products/blue-raspberry-370375",
-  "was_price": 5.0,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/370375EA_1.png",
-  "brand_raw": "Gatorade",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "12000055115",
-  "stores_total": 37,
-  "stores_in_stock": 33,
-  "units": 2001,
-  "source": "search:electrolyte drink",
-  "rank": 0,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:370375EA",
-  "title": "Gatorade Blue Raspberry 495ml",
-  "brand": "Gatorade",
-  "own": false,
-  "segment": "hydration",
-  "unit_ml": 495.0,
-  "pack": 1,
-  "per_unit": 4.5,
-  "per_100ml": 0.91,
-  "variant": [
-   "blueraspberry"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:sports drink",
-   "search:electrolyte drink",
-   "search:hydration drink",
-   "search:gatorade",
-   "search:pedialyte",
-   "search:energy drink"
-  ],
-  "cluster_id": "pea6ddcb920"
  },
  {
   "retailer": "tamimi",
@@ -5983,7 +5940,7 @@
   "stores_in_stock": 32,
   "units": 258,
   "source": "search:sports drink",
-  "rank": 5,
+  "rank": 4,
   "currency": "SAR",
   "extra": {},
   "key": "tamimi:388518EA",
@@ -5999,7 +5956,7 @@
    "fruitpunch"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -6007,6 +5964,54 @@
    "search:energy drink"
   ],
   "cluster_id": "p7cabeb1e2f"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "370375EA",
+  "name": "Gatorade Blue Raspberry 495ml",
+  "price": 4.5,
+  "url": "https://www.tamimimarkets.com/products/blue-raspberry-370375",
+  "was_price": 5.0,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/370375EA_1.png",
+  "brand_raw": "Gatorade",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "12000055775",
+  "stores_total": 37,
+  "stores_in_stock": 33,
+  "units": 1955,
+  "source": "search:electrolyte drink",
+  "rank": 0,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:370375EA",
+  "title": "Gatorade Blue Raspberry 495ml",
+  "brand": "Gatorade",
+  "own": false,
+  "segment": "hydration",
+  "unit_ml": 495.0,
+  "pack": 1,
+  "per_unit": 4.5,
+  "per_100ml": 0.91,
+  "variant": [
+   "blueraspberry"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:sports drink",
+   "search:electrolyte drink",
+   "search:hydration drink",
+   "search:gatorade",
+   "search:pedialyte",
+   "search:energy drink"
+  ],
+  "cluster_id": "pea6ddcb920"
  },
  {
   "retailer": "tamimi",
@@ -6027,7 +6032,7 @@
   "barcode": "12000055744",
   "stores_total": 37,
   "stores_in_stock": 26,
-  "units": 1493,
+  "units": 1474,
   "source": "search:gatorade",
   "rank": 3,
   "currency": "SAR",
@@ -6045,7 +6050,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -6092,7 +6097,7 @@
    "lime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -6122,7 +6127,7 @@
   "barcode": "12000055782",
   "stores_total": 37,
   "stores_in_stock": 34,
-  "units": 1783,
+  "units": 1758,
   "source": "search:gatorade",
   "rank": 1,
   "currency": "SAR",
@@ -6140,7 +6145,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -6169,7 +6174,7 @@
   "barcode": "52000208719",
   "stores_total": 37,
   "stores_in_stock": 11,
-  "units": 263,
+  "units": 262,
   "source": "search:electrolyte drink",
   "rank": 5,
   "currency": "SAR",
@@ -6187,7 +6192,7 @@
    "grape"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -6216,7 +6221,7 @@
   "barcode": "889392010190",
   "stores_total": 37,
   "stores_in_stock": 35,
-  "units": 779,
+  "units": 746,
   "source": "search:electrolyte drink",
   "rank": 2,
   "currency": "SAR",
@@ -6235,7 +6240,7 @@
    "sparkling"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:hydration drink",
@@ -6264,7 +6269,7 @@
   "barcode": "889392000313",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 960,
+  "units": 942,
   "source": "search:red bull",
   "rank": 8,
   "currency": "SAR",
@@ -6283,7 +6288,7 @@
    "sparkling"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:hydration drink",
@@ -6312,7 +6317,7 @@
   "barcode": "889392010176",
   "stores_total": 37,
   "stores_in_stock": 22,
-  "units": 665,
+  "units": 660,
   "source": "search:energy drink",
   "rank": 8,
   "currency": "SAR",
@@ -6332,7 +6337,7 @@
    "sparkling"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:hydration drink",
@@ -6359,7 +6364,7 @@
   "barcode": "889392021394",
   "stores_total": 37,
   "stores_in_stock": 28,
-  "units": 729,
+  "units": 747,
   "source": "search:hydration drink",
   "rank": 6,
   "currency": "SAR",
@@ -6378,7 +6383,7 @@
    "tropical"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -6403,7 +6408,7 @@
   "barcode": "889392001549",
   "stores_total": 37,
   "stores_in_stock": 19,
-  "units": 452,
+  "units": 445,
   "source": "search:hydration drink",
   "rank": 7,
   "currency": "SAR",
@@ -6423,7 +6428,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -6448,7 +6453,7 @@
   "barcode": "889392003628",
   "stores_total": 37,
   "stores_in_stock": 34,
-  "units": 874,
+  "units": 852,
   "source": "search:monster energy",
   "rank": 8,
   "currency": "SAR",
@@ -6467,59 +6472,13 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink",
    "search:energy drink",
    "search:monster energy"
   ],
   "cluster_id": "p5224d9b695"
- },
- {
-  "retailer": "tamimi",
-  "product_id": "439006EA",
-  "name": "Code Red Energy Drink Zero 240ml",
-  "price": 5.5,
-  "url": "https://www.tamimimarkets.com/products/energy-drink-zero-439006",
-  "was_price": null,
-  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/439006EA_1.png",
-  "brand_raw": "Code Red",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281058147471",
-  "stores_total": 37,
-  "stores_in_stock": 36,
-  "units": 1931,
-  "source": "search:energy drink",
-  "rank": 0,
-  "currency": "SAR",
-  "extra": {},
-  "key": "tamimi:439006EA",
-  "title": "Code Red Energy Drink Zero 240ml",
-  "brand": "Code Red",
-  "own": false,
-  "segment": "energy",
-  "unit_ml": 240.0,
-  "pack": 1,
-  "per_unit": 5.5,
-  "per_100ml": 2.29,
-  "variant": [
-   "zero"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:energy drink",
-   "search:red bull",
-   "search:monster energy",
-   "search:code red"
-  ],
-  "cluster_id": "p317edda1cb"
  },
  {
   "retailer": "tamimi",
@@ -6540,8 +6499,8 @@
   "barcode": "5061013945684",
   "stores_total": 37,
   "stores_in_stock": 36,
-  "units": 1421,
-  "source": "search:monster energy",
+  "units": 1379,
+  "source": "search:energy drink",
   "rank": 0,
   "currency": "SAR",
   "extra": {},
@@ -6558,7 +6517,7 @@
    "mangoloco"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6566,6 +6525,52 @@
    "search:power horse"
   ],
   "cluster_id": "pd975147080"
+ },
+ {
+  "retailer": "tamimi",
+  "product_id": "439006EA",
+  "name": "Code Red Energy Drink Zero 240ml",
+  "price": 5.5,
+  "url": "https://www.tamimimarkets.com/products/energy-drink-zero-439006",
+  "was_price": null,
+  "image": "https://ecommedia.tamimimarkets.com/ecom-prod/productimages/439006EA_1.png",
+  "brand_raw": "Code Red",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281058147471",
+  "stores_total": 37,
+  "stores_in_stock": 36,
+  "units": 1902,
+  "source": "search:code red",
+  "rank": 0,
+  "currency": "SAR",
+  "extra": {},
+  "key": "tamimi:439006EA",
+  "title": "Code Red Energy Drink Zero 240ml",
+  "brand": "Code Red",
+  "own": false,
+  "segment": "energy",
+  "unit_ml": 240.0,
+  "pack": 1,
+  "per_unit": 5.5,
+  "per_100ml": 2.29,
+  "variant": [
+   "zero"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:energy drink",
+   "search:red bull",
+   "search:monster energy",
+   "search:code red"
+  ],
+  "cluster_id": "p317edda1cb"
  },
  {
   "retailer": "tamimi",
@@ -6586,7 +6591,7 @@
   "barcode": "5061013945653",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 1872,
+  "units": 1852,
   "source": "search:monster energy",
   "rank": 1,
   "currency": "SAR",
@@ -6604,7 +6609,7 @@
    "green"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -6630,7 +6635,7 @@
   "barcode": "6281058179830",
   "stores_total": 37,
   "stores_in_stock": 36,
-  "units": 1580,
+  "units": 1571,
   "source": "search:code red",
   "rank": 2,
   "currency": "SAR",
@@ -6648,7 +6653,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6676,7 +6681,7 @@
   "barcode": "5061013944113",
   "stores_total": 37,
   "stores_in_stock": 35,
-  "units": 1308,
+  "units": 1271,
   "source": "search:monster energy",
   "rank": 2,
   "currency": "SAR",
@@ -6696,7 +6701,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6723,7 +6728,7 @@
   "barcode": "90457425",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 6473,
+  "units": 6451,
   "source": "search:red bull",
   "rank": 4,
   "currency": "SAR",
@@ -6742,7 +6747,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6769,7 +6774,7 @@
   "barcode": "90162602",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 15308,
+  "units": 15118,
   "source": "search:red bull",
   "rank": 0,
   "currency": "SAR",
@@ -6785,7 +6790,7 @@
   "per_100ml": 4.8,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6812,7 +6817,7 @@
   "barcode": "6281058003609",
   "stores_total": 37,
   "stores_in_stock": 34,
-  "units": 1956,
+  "units": 1910,
   "source": "search:code red",
   "rank": 1,
   "currency": "SAR",
@@ -6828,7 +6833,7 @@
   "per_100ml": 2.29,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6856,7 +6861,7 @@
   "barcode": "90486272",
   "stores_total": 37,
   "stores_in_stock": 34,
-  "units": 6130,
+  "units": 6096,
   "source": "search:red bull",
   "rank": 5,
   "currency": "SAR",
@@ -6874,7 +6879,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6901,7 +6906,7 @@
   "barcode": "90496677",
   "stores_total": 37,
   "stores_in_stock": 34,
-  "units": 3718,
+  "units": 3573,
   "source": "search:red bull",
   "rank": 1,
   "currency": "SAR",
@@ -6920,7 +6925,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6948,7 +6953,7 @@
   "barcode": "90457043",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 7204,
+  "units": 7125,
   "source": "search:red bull",
   "rank": 2,
   "currency": "SAR",
@@ -6966,7 +6971,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6994,7 +6999,7 @@
   "barcode": "90162800",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 7348,
+  "units": 7278,
   "source": "search:red bull",
   "rank": 3,
   "currency": "SAR",
@@ -7012,7 +7017,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -7039,7 +7044,7 @@
   "barcode": "90456497",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 7080,
+  "units": 7020,
   "source": "search:red bull",
   "rank": 6,
   "currency": "SAR",
@@ -7057,7 +7062,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -7083,7 +7088,7 @@
   "barcode": "12000069253",
   "stores_total": 37,
   "stores_in_stock": 36,
-  "units": 6226,
+  "units": 6222,
   "source": "search:monster energy",
   "rank": 3,
   "currency": "SAR",
@@ -7101,7 +7106,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -7129,7 +7134,7 @@
   "barcode": "12000069277",
   "stores_total": 37,
   "stores_in_stock": 37,
-  "units": 2972,
+  "units": 2957,
   "source": "search:monster energy",
   "rank": 4,
   "currency": "SAR",
@@ -7147,7 +7152,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -7175,7 +7180,7 @@
   "barcode": "6281058107987",
   "stores_total": 37,
   "stores_in_stock": 36,
-  "units": 1645,
+  "units": 1634,
   "source": "search:code red",
   "rank": 4,
   "currency": "SAR",
@@ -7193,7 +7198,7 @@
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:code red"
@@ -7216,10 +7221,10 @@
   "is_bestseller": false,
   "ready_to_drink": false,
   "sales_7d": null,
-  "barcode": "12000069260",
+  "barcode": "12000068232",
   "stores_total": 37,
   "stores_in_stock": 34,
-  "units": 2791,
+  "units": 2784,
   "source": "search:monster energy",
   "rank": 5,
   "currency": "SAR",
@@ -7237,7 +7242,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -7263,7 +7268,7 @@
   "barcode": "6281058066291",
   "stores_total": 37,
   "stores_in_stock": 35,
-  "units": 321,
+  "units": 319,
   "source": "search:code red",
   "rank": 3,
   "currency": "SAR",
@@ -7279,7 +7284,7 @@
   "per_100ml": 2.29,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -7327,7 +7332,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7371,7 +7376,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7414,7 +7419,7 @@
   "per_100ml": 1.66,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7459,7 +7464,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein shake"
@@ -7501,7 +7506,7 @@
   "per_100ml": 1.49,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7543,7 +7548,7 @@
   "per_100ml": 1.49,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7587,7 +7592,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7631,7 +7636,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7675,7 +7680,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7720,7 +7725,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7765,7 +7770,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7810,7 +7815,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7855,7 +7860,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein drink"
@@ -7899,7 +7904,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein drink"
@@ -7943,7 +7948,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7988,7 +7993,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -8033,7 +8038,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -8077,7 +8082,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o"
   ],
@@ -8121,7 +8126,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -8166,7 +8171,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -8191,7 +8196,7 @@
   "sales_7d": 0,
   "barcode": "628100707521",
   "stores_total": 80,
-  "stores_in_stock": 56,
+  "stores_in_stock": 54,
   "units": null,
   "source": "search:muscle milk",
   "rank": 0,
@@ -8211,7 +8216,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -8257,7 +8262,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -8301,7 +8306,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8312,7 +8317,7 @@
   "product_id": "20447",
   "name": "Nada Plain Protein Milk 320ml",
   "price": 5.95,
-  "url": "https://danube.sa/en/products/plain-protien-milk",
+  "url": "https://danube.sa/en/products/nada_plain_protein_milk_320ml",
   "was_price": null,
   "image": "https://d1c124wpoew66.cloudfront.net/spree/images/attachments/000/080/782/product/628101815484.png",
   "brand_raw": "Nada",
@@ -8325,7 +8330,7 @@
   "sales_7d": 0,
   "barcode": "628101815484",
   "stores_total": 96,
-  "stores_in_stock": 87,
+  "stores_in_stock": 86,
   "units": null,
   "source": "search:protein drink",
   "rank": 10,
@@ -8344,7 +8349,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -8388,7 +8393,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -8432,7 +8437,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8475,7 +8480,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8518,7 +8523,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8561,7 +8566,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8604,7 +8609,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8647,7 +8652,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -8691,7 +8696,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8735,7 +8740,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -8780,7 +8785,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8824,7 +8829,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8868,7 +8873,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8912,7 +8917,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -8956,7 +8961,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8999,7 +9004,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -9042,7 +9047,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -9083,7 +9088,7 @@
   "per_100ml": 1.21,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:gatorade"
@@ -9127,7 +9132,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:gatorade"
@@ -9171,7 +9176,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:gatorade"
@@ -9215,7 +9220,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:gatorade"
@@ -9260,7 +9265,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:energy drink",
@@ -9303,7 +9308,7 @@
   "per_100ml": 2.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:energy drink",
@@ -9346,7 +9351,7 @@
   "per_100ml": 3.7,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink",
    "search:prime hydration"
@@ -9388,7 +9393,7 @@
   "per_100ml": 3.3,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:hydration drink",
    "search:prime hydration"
@@ -9432,7 +9437,7 @@
    "lemon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9475,7 +9480,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9518,7 +9523,7 @@
    "original"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9561,7 +9566,7 @@
    "original"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9602,7 +9607,7 @@
   "per_100ml": 3.6,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -9644,7 +9649,7 @@
   "per_100ml": 1.9,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9687,7 +9692,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9729,7 +9734,7 @@
   "per_100ml": 4.8,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9771,7 +9776,7 @@
   "per_100ml": 3.24,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -9813,7 +9818,7 @@
   "per_100ml": 2.5,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:code red"
@@ -9855,7 +9860,7 @@
   "per_100ml": 4.67,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9897,7 +9902,7 @@
   "per_100ml": 4.29,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9941,7 +9946,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -9985,7 +9990,7 @@
    "original"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -10028,7 +10033,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -10070,7 +10075,7 @@
   "per_100ml": 3.98,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:code red"
@@ -10114,7 +10119,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10158,7 +10163,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10200,7 +10205,7 @@
   "per_100ml": 3.58,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -10244,7 +10249,7 @@
    "mixedberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -10287,7 +10292,7 @@
    "tropical"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -10311,7 +10316,7 @@
   "sales_7d": 0,
   "barcode": "628105817983",
   "stores_total": 88,
-  "stores_in_stock": 80,
+  "stores_in_stock": 79,
   "units": null,
   "source": "search:code red",
   "rank": 1,
@@ -10328,7 +10333,7 @@
   "per_100ml": 3.33,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:code red"
@@ -10372,7 +10377,7 @@
    "mixedberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -10416,7 +10421,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -10461,7 +10466,7 @@
    "coconut"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -10504,7 +10509,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10548,7 +10553,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10592,7 +10597,7 @@
    "redrush"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -10636,7 +10641,7 @@
    "redrush"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -10680,7 +10685,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10705,7 +10710,7 @@
   "sales_7d": 0,
   "barcode": "90457043",
   "stores_total": 88,
-  "stores_in_stock": 79,
+  "stores_in_stock": 78,
   "units": null,
   "source": "search:energy drink",
   "rank": 32,
@@ -10724,7 +10729,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10768,7 +10773,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10812,7 +10817,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10856,7 +10861,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10900,7 +10905,7 @@
    "yellow"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10944,7 +10949,7 @@
    "green"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10988,7 +10993,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -11032,58 +11037,12 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
   ],
   "cluster_id": "p7a010fc555"
- },
- {
-  "retailer": "panda",
-  "product_id": "164067",
-  "name": "Nada Protein Milk Coffee 320ml",
-  "price": 5.0,
-  "url": "https://www.panda.sa/en/p/nada-protein-milk-coffee-320ml-164067",
-  "was_price": 5.99,
-  "image": "https://images.todoorstep.com/product/213202407/Ar_small.jpg",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018278540",
-  "stores_total": null,
-  "stores_in_stock": null,
-  "units": null,
-  "source": "search:protein milk",
-  "rank": 1,
-  "currency": "SAR",
-  "extra": {
-   "category": "Dairy & Eggs"
-  },
-  "key": "panda:164067",
-  "title": "Nada Protein Milk Coffee 320ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 320.0,
-  "pack": 1,
-  "per_unit": 5.0,
-  "per_100ml": 1.56,
-  "variant": [
-   "coffee"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:clear protein",
-   "search:protein milk"
-  ],
-  "cluster_id": "p43b48ff732"
  },
  {
   "retailer": "panda",
@@ -11124,12 +11083,58 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
   ],
   "cluster_id": "p887896a741"
+ },
+ {
+  "retailer": "panda",
+  "product_id": "164067",
+  "name": "Nada Protein Milk Coffee 320ml",
+  "price": 5.0,
+  "url": "https://www.panda.sa/en/p/nada-protein-milk-coffee-320ml-164067",
+  "was_price": 5.99,
+  "image": "https://images.todoorstep.com/product/213202407/Ar_small.jpg",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018278540",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein milk",
+  "rank": 1,
+  "currency": "SAR",
+  "extra": {
+   "category": "Dairy & Eggs"
+  },
+  "key": "panda:164067",
+  "title": "Nada Protein Milk Coffee 320ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 320.0,
+  "pack": 1,
+  "per_unit": 5.0,
+  "per_100ml": 1.56,
+  "variant": [
+   "coffee"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:clear protein",
+   "search:protein milk"
+  ],
+  "cluster_id": "p43b48ff732"
  },
  {
   "retailer": "panda",
@@ -11170,7 +11175,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -11217,7 +11222,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -11264,7 +11269,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk",
@@ -11311,7 +11316,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk",
@@ -11359,7 +11364,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -11406,7 +11411,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -11453,7 +11458,7 @@
    "vanilla"
   ],
   "protein_g": 40,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk",
@@ -11501,61 +11506,13 @@
    "power"
   ],
   "protein_g": 40,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk",
    "search:power horse"
   ],
   "cluster_id": "p43443c92a4"
- },
- {
-  "retailer": "panda",
-  "product_id": "162374",
-  "name": "Nada Power Milk Strawberry 40g Protein 425ml",
-  "price": 7.75,
-  "url": "https://www.panda.sa/en/p/nada-power-milk-strawberry-40g-protein-425ml-162374",
-  "was_price": null,
-  "image": "https://images.todoorstep.com/product/211101979/Ar_small.jpg",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018320070",
-  "stores_total": null,
-  "stores_in_stock": null,
-  "units": null,
-  "source": "search:protein milk",
-  "rank": 12,
-  "currency": "SAR",
-  "extra": {
-   "category": "Dairy & Eggs"
-  },
-  "key": "panda:162374",
-  "title": "Nada Power Milk Strawberry 40g Protein 425ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 425.0,
-  "pack": 1,
-  "per_unit": 7.75,
-  "per_100ml": 1.82,
-  "variant": [
-   "power",
-   "strawberry"
-  ],
-  "protein_g": 40,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
-  "sources": [
-   "search:clear protein",
-   "search:protein milk",
-   "search:power horse"
-  ],
-  "cluster_id": "p954f8c18cb"
  },
  {
   "retailer": "panda",
@@ -11578,7 +11535,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein milk",
-  "rank": 13,
+  "rank": 12,
   "currency": "SAR",
   "extra": {
    "category": "Dairy & Eggs"
@@ -11596,7 +11553,7 @@
    "vanilla"
   ],
   "protein_g": 30,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -11624,7 +11581,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein milk",
-  "rank": 14,
+  "rank": 13,
   "currency": "SAR",
   "extra": {
    "category": "Dairy & Eggs"
@@ -11642,7 +11599,7 @@
    "strawberry"
   ],
   "protein_g": 30,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -11670,7 +11627,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:protein milk",
-  "rank": 15,
+  "rank": 14,
   "currency": "SAR",
   "extra": {
    "category": "Dairy & Eggs"
@@ -11688,12 +11645,60 @@
    "chocolate"
   ],
   "protein_g": 30,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
   ],
   "cluster_id": "p557c6484a5"
+ },
+ {
+  "retailer": "panda",
+  "product_id": "162374",
+  "name": "Nada Power Milk Strawberry 40g Protein 425ml",
+  "price": 7.75,
+  "url": "https://www.panda.sa/en/p/nada-power-milk-strawberry-40g-protein-425ml-162374",
+  "was_price": null,
+  "image": "https://images.todoorstep.com/product/211101979/Ar_small.jpg",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018320070",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein milk",
+  "rank": 15,
+  "currency": "SAR",
+  "extra": {
+   "category": "Dairy & Eggs"
+  },
+  "key": "panda:162374",
+  "title": "Nada Power Milk Strawberry 40g Protein 425ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 425.0,
+  "pack": 1,
+  "per_unit": 7.75,
+  "per_100ml": 1.82,
+  "variant": [
+   "power",
+   "strawberry"
+  ],
+  "protein_g": 40,
+  "scraped_at": "2026-12-23T22:55:55+00:00",
+  "sources": [
+   "search:clear protein",
+   "search:protein milk",
+   "search:power horse"
+  ],
+  "cluster_id": "p954f8c18cb"
  },
  {
   "retailer": "panda",
@@ -11716,7 +11721,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:clear protein",
-  "rank": 55,
+  "rank": 56,
   "currency": "SAR",
   "extra": {
    "category": "Coffee"
@@ -11734,7 +11739,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein"
   ],
@@ -11761,7 +11766,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:clear protein",
-  "rank": 56,
+  "rank": 57,
   "currency": "SAR",
   "extra": {
    "category": "Coffee"
@@ -11780,7 +11785,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:clear protein"
   ],
@@ -11825,7 +11830,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -11870,7 +11875,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -11915,7 +11920,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -11960,7 +11965,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -12005,7 +12010,7 @@
    "date"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -12048,7 +12053,7 @@
   "per_100ml": 2.1,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:hydration drink",
@@ -12094,7 +12099,7 @@
   "per_100ml": 1.7,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -12141,7 +12146,7 @@
   "per_100ml": 2.08,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:energy drink",
@@ -12186,7 +12191,7 @@
   "per_100ml": 3.7,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:energy drink",
@@ -12232,7 +12237,7 @@
   "per_100ml": 0.8,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:energy drink",
@@ -12279,7 +12284,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -12324,7 +12329,7 @@
    "fruitpunch"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -12369,7 +12374,7 @@
    "fruitpunch"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -12414,7 +12419,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -12459,7 +12464,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -12504,7 +12509,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -12549,7 +12554,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -12597,7 +12602,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -12642,7 +12647,7 @@
   "per_100ml": 1.6,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -12688,7 +12693,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -12735,7 +12740,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -12782,7 +12787,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -12827,7 +12832,7 @@
   "per_100ml": 3.11,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -12875,7 +12880,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -12921,7 +12926,7 @@
    "mangoloco"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -12965,7 +12970,7 @@
   "per_100ml": 5.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -13012,7 +13017,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -13059,7 +13064,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -13106,7 +13111,7 @@
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -13151,7 +13156,7 @@
   "per_100ml": 3.6,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -13196,7 +13201,7 @@
   "per_100ml": 3.6,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -13241,7 +13246,7 @@
   "per_100ml": 1.2,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -13287,7 +13292,7 @@
    "blueberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:red bull"
   ],
@@ -13332,7 +13337,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:red bull"
   ],
@@ -13379,7 +13384,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:red bull"
   ],
@@ -13406,7 +13411,7 @@
   "stores_in_stock": null,
   "units": null,
   "source": "search:code red",
-  "rank": 46,
+  "rank": 47,
   "currency": "SAR",
   "extra": {
    "category": "Carbonated Drinks"
@@ -13424,7 +13429,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:red bull",
    "search:code red"
@@ -13470,7 +13475,7 @@
    "redrush"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:power horse"
   ],
@@ -13515,7 +13520,7 @@
    "redrush"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T10:14:06+00:00",
+  "scraped_at": "2026-12-23T22:55:55+00:00",
   "sources": [
    "search:power horse"
   ],
