@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-23T06:02:56+00:00",
+ "finished_at": "2026-12-23T07:42:13+00:00",
  "date": "2026-12-23",
  "retailers": {
   "noon": {
@@ -21,7 +21,7 @@
     "site refused the connection (Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.carrefourksa.com/mafsau/en/)"
    ],
    "sources": {},
-   "seconds": 21,
+   "seconds": 20,
    "tracked": 0
   },
   "nahdi": {
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 49,
+   "seconds": 48,
    "tracked": 83
   },
   "lulu": {
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 77,
+   "seconds": 74,
    "tracked": 86
   },
   "tamimi": {
@@ -118,7 +118,7 @@
   "panda": {
    "status": "ok",
    "requests": 34,
-   "offers": 778,
+   "offers": 775,
    "errors": [],
    "sources": {
     "search:protein water": 60,
@@ -128,9 +128,9 @@
     "search:protein shake": 0,
     "search:protein drink": 59,
     "search:muscle milk": 60,
-    "search:sports drink": 59,
-    "search:electrolyte drink": 59,
-    "search:hydration drink": 59,
+    "search:sports drink": 58,
+    "search:electrolyte drink": 58,
+    "search:hydration drink": 58,
     "search:gatorade": 6,
     "search:powerade": 0,
     "search:prime hydration": 27,
@@ -143,7 +143,7 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 102,
+   "seconds": 104,
    "tracked": 54
   }
  },

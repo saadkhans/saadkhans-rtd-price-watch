@@ -16,6 +16,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein water",
   "rank": 0,
   "currency": "SAR",
@@ -36,7 +39,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -61,6 +64,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein water",
   "rank": 1,
   "currency": "SAR",
@@ -81,7 +87,7 @@
    "berry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -105,6 +111,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein water",
   "rank": 2,
   "currency": "SAR",
@@ -126,7 +135,7 @@
    "green"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -151,6 +160,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein water",
   "rank": 3,
   "currency": "SAR",
@@ -172,7 +184,7 @@
    "max"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -196,6 +208,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein water",
   "rank": 4,
   "currency": "SAR",
@@ -216,7 +231,7 @@
    "max"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -240,6 +255,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 4,
   "currency": "SAR",
@@ -261,7 +279,7 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -285,6 +303,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein water",
   "rank": 6,
   "currency": "SAR",
@@ -306,7 +327,7 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -330,6 +351,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein water",
   "rank": 7,
   "currency": "SAR",
@@ -351,7 +375,7 @@
    "pro"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:aquatein"
@@ -375,6 +399,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein water",
   "rank": 15,
   "currency": "SAR",
@@ -393,7 +420,7 @@
   "per_100ml": 1.32,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -418,6 +445,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 18,
   "currency": "SAR",
@@ -439,7 +469,7 @@
    "passionfruit"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -464,6 +494,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 5,
   "currency": "SAR",
@@ -484,7 +517,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -509,6 +542,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 16,
   "currency": "SAR",
@@ -529,7 +565,7 @@
    "cherry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -554,6 +590,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 19,
   "currency": "SAR",
@@ -575,7 +614,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -600,6 +639,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 28,
   "currency": "SAR",
@@ -620,7 +662,7 @@
    "berry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -645,6 +687,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 14,
   "currency": "SAR",
@@ -665,7 +710,7 @@
    "cherry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -689,6 +734,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 21,
   "currency": "SAR",
@@ -710,7 +758,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -735,6 +783,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 16,
   "currency": "SAR",
@@ -755,7 +806,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -779,6 +830,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 17,
   "currency": "SAR",
@@ -799,7 +853,7 @@
    "berry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -823,6 +877,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 13,
   "currency": "SAR",
@@ -844,7 +901,7 @@
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -869,6 +926,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 31,
   "currency": "SAR",
@@ -890,7 +950,7 @@
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink",
@@ -915,6 +975,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 38,
   "currency": "SAR",
@@ -933,7 +996,7 @@
   "per_100ml": 1.33,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -957,6 +1020,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 33,
   "currency": "SAR",
@@ -975,7 +1041,7 @@
   "per_100ml": 1.33,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -999,6 +1065,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 44,
   "currency": "SAR",
@@ -1017,7 +1086,7 @@
   "per_100ml": 1.33,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein drink"
@@ -1041,6 +1110,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:clear protein",
   "rank": 0,
   "currency": "SAR",
@@ -1061,7 +1133,7 @@
    "mixedberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1087,6 +1159,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:clear protein",
   "rank": 1,
   "currency": "SAR",
@@ -1107,7 +1182,7 @@
    "cherryslushie"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1133,6 +1208,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 2,
   "currency": "SAR",
@@ -1153,7 +1231,7 @@
    "pineapple"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1179,6 +1257,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 3,
   "currency": "SAR",
@@ -1199,7 +1280,7 @@
    "millionscola"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1225,6 +1306,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 7,
   "currency": "SAR",
@@ -1243,7 +1327,7 @@
   "per_100ml": 4.08,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink",
@@ -1268,6 +1352,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 4,
   "currency": "SAR",
@@ -1288,7 +1375,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink"
   ],
@@ -1311,6 +1398,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein drink",
   "rank": 6,
   "currency": "SAR",
@@ -1331,7 +1421,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink"
   ],
@@ -1354,6 +1444,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 3,
   "currency": "SAR",
@@ -1372,7 +1465,7 @@
   "per_100ml": 4.06,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1396,6 +1489,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 2,
   "currency": "SAR",
@@ -1416,7 +1512,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1440,6 +1536,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 1,
   "currency": "SAR",
@@ -1460,7 +1559,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1484,6 +1583,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 6,
   "currency": "SAR",
@@ -1502,7 +1604,7 @@
   "per_100ml": 5.83,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1526,6 +1628,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 10,
   "currency": "SAR",
@@ -1546,7 +1651,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1570,6 +1675,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 11,
   "currency": "SAR",
@@ -1590,7 +1698,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1614,6 +1722,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 12,
   "currency": "SAR",
@@ -1634,7 +1745,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1658,6 +1769,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 15,
   "currency": "SAR",
@@ -1678,7 +1792,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1702,6 +1816,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 24,
   "currency": "SAR",
@@ -1720,7 +1837,7 @@
   "per_100ml": 2.85,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:aquatein"
@@ -1744,6 +1861,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 19,
   "currency": "SAR",
@@ -1764,7 +1884,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1788,6 +1908,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 20,
   "currency": "SAR",
@@ -1806,7 +1929,7 @@
   "per_100ml": 4.9,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1830,6 +1953,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 38,
   "currency": "SAR",
@@ -1850,7 +1976,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:aquatein"
@@ -1874,6 +2000,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 31,
   "currency": "SAR",
@@ -1894,7 +2023,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1918,6 +2047,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 33,
   "currency": "SAR",
@@ -1938,7 +2070,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -1962,6 +2094,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 35,
   "currency": "SAR",
@@ -1980,7 +2115,7 @@
   "per_100ml": 4.09,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2004,6 +2139,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 36,
   "currency": "SAR",
@@ -2025,7 +2163,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2049,6 +2187,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 37,
   "currency": "SAR",
@@ -2069,7 +2210,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake",
@@ -2094,6 +2235,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 38,
   "currency": "SAR",
@@ -2114,7 +2258,7 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2138,6 +2282,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 7,
   "currency": "SAR",
@@ -2158,7 +2305,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2182,6 +2329,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 39,
   "currency": "SAR",
@@ -2202,7 +2352,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2226,6 +2376,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 40,
   "currency": "SAR",
@@ -2246,7 +2399,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2270,6 +2423,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 41,
   "currency": "SAR",
@@ -2290,7 +2446,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2314,6 +2470,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 42,
   "currency": "SAR",
@@ -2334,7 +2493,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2358,6 +2517,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 4,
   "currency": "SAR",
@@ -2378,7 +2540,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2402,6 +2564,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 8,
   "currency": "SAR",
@@ -2420,7 +2585,7 @@
   "per_100ml": 2.68,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein drink",
    "search:protein shake"
@@ -2444,6 +2609,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 5,
   "currency": "SAR",
@@ -2464,7 +2632,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2487,6 +2655,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 9,
   "currency": "SAR",
@@ -2507,7 +2678,7 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2530,6 +2701,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 13,
   "currency": "SAR",
@@ -2551,7 +2725,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2574,6 +2748,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 21,
   "currency": "SAR",
@@ -2594,7 +2771,7 @@
    "cookiescream"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2617,6 +2794,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 22,
   "currency": "SAR",
@@ -2635,7 +2815,7 @@
   "per_100ml": 3.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2658,6 +2838,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 23,
   "currency": "SAR",
@@ -2676,7 +2859,7 @@
   "per_100ml": 4.9,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2699,6 +2882,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 25,
   "currency": "SAR",
@@ -2720,7 +2906,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2743,6 +2929,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 26,
   "currency": "SAR",
@@ -2764,7 +2953,7 @@
    "coconut"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2787,6 +2976,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 27,
   "currency": "SAR",
@@ -2805,7 +2997,7 @@
   "per_100ml": null,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2828,6 +3020,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 28,
   "currency": "SAR",
@@ -2849,7 +3044,7 @@
    "peanutbutter"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2872,6 +3067,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 29,
   "currency": "SAR",
@@ -2892,7 +3090,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2915,6 +3113,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 30,
   "currency": "SAR",
@@ -2935,7 +3136,7 @@
    "banana"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -2958,6 +3159,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 32,
   "currency": "SAR",
@@ -2978,7 +3182,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -3001,6 +3205,9 @@
   "ready_to_drink": true,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein shake",
   "rank": 44,
   "currency": "SAR",
@@ -3021,7 +3228,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake"
   ],
@@ -3044,6 +3251,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:pedialyte",
   "rank": 0,
   "currency": "SAR",
@@ -3064,7 +3274,7 @@
    "apple"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte",
    "search:pedialyte"
@@ -3088,6 +3298,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 33,
   "currency": "SAR",
@@ -3108,7 +3321,7 @@
    "raspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte",
    "search:hydration drink",
@@ -3133,6 +3346,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 8,
   "currency": "SAR",
@@ -3153,7 +3369,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte",
    "search:hydration drink",
@@ -3178,6 +3394,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 5,
   "currency": "SAR",
@@ -3198,7 +3417,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3222,6 +3441,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 6,
   "currency": "SAR",
@@ -3242,7 +3464,7 @@
    "lychee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3266,6 +3488,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 10,
   "currency": "SAR",
@@ -3286,7 +3511,7 @@
    "guava"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3310,6 +3535,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:aquatein",
   "rank": 1,
   "currency": "SAR",
@@ -3330,7 +3558,7 @@
    "lemon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte",
    "search:aquatein"
@@ -3354,6 +3582,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 0,
   "currency": "SAR",
@@ -3374,7 +3605,7 @@
    "tropical"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3397,6 +3628,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 1,
   "currency": "SAR",
@@ -3417,7 +3651,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3440,6 +3674,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 2,
   "currency": "SAR",
@@ -3458,7 +3695,7 @@
   "per_100ml": 2.5,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3481,6 +3718,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 3,
   "currency": "SAR",
@@ -3501,7 +3741,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3524,6 +3764,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 4,
   "currency": "SAR",
@@ -3545,7 +3788,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3568,6 +3811,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 7,
   "currency": "SAR",
@@ -3586,7 +3832,7 @@
   "per_100ml": 2.5,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -3609,6 +3855,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": null,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:pedialyte",
   "rank": 6,
   "currency": "SAR",
@@ -3627,7 +3876,7 @@
   "per_100ml": 6.39,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:pedialyte"
   ],
@@ -3650,6 +3899,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "858379004514",
+  "stores_total": 38,
+  "stores_in_stock": 13,
+  "units": 1135,
   "source": "search:protein water",
   "rank": 0,
   "currency": "SAR",
@@ -3668,7 +3920,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:clear protein",
@@ -3697,6 +3949,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "858379004019",
+  "stores_total": 38,
+  "stores_in_stock": 13,
+  "units": 503,
   "source": "search:hydration drink",
   "rank": 0,
   "currency": "SAR",
@@ -3712,7 +3967,7 @@
   "per_100ml": 3.4,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:clear protein",
@@ -3742,6 +3997,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5060925291568",
+  "stores_total": 38,
+  "stores_in_stock": 13,
+  "units": 156,
   "source": "search:protein water",
   "rank": 2,
   "currency": "SAR",
@@ -3760,7 +4018,7 @@
    "pineapple"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:protein shake",
@@ -3788,6 +4046,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281020174887",
+  "stores_total": 38,
+  "stores_in_stock": 24,
+  "units": 461,
   "source": "search:protein water",
   "rank": 5,
   "currency": "SAR",
@@ -3805,7 +4066,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein water",
    "search:clear protein",
@@ -3830,6 +4091,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5060811386545",
+  "stores_total": 38,
+  "stores_in_stock": 29,
+  "units": 226,
   "source": "search:clear protein",
   "rank": 3,
   "currency": "SAR",
@@ -3847,7 +4111,7 @@
    "saltedcaramel"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein shake",
@@ -3872,6 +4136,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5411188133476",
+  "stores_total": 38,
+  "stores_in_stock": 30,
+  "units": 690,
   "source": "search:protein2o",
   "rank": 0,
   "currency": "SAR",
@@ -3889,7 +4156,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein2o",
@@ -3915,6 +4182,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281020174900",
+  "stores_total": 38,
+  "stores_in_stock": 23,
+  "units": 405,
   "source": "search:clear protein",
   "rank": 11,
   "currency": "SAR",
@@ -3933,7 +4203,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein drink"
@@ -3957,6 +4227,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5411188133490",
+  "stores_total": 38,
+  "stores_in_stock": 28,
+  "units": 649,
   "source": "search:clear protein",
   "rank": 14,
   "currency": "SAR",
@@ -3975,7 +4248,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk",
@@ -4000,6 +4273,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5060811386521",
+  "stores_total": 38,
+  "stores_in_stock": 34,
+  "units": 275,
   "source": "search:protein shake",
   "rank": 6,
   "currency": "SAR",
@@ -4017,7 +4293,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein shake",
@@ -4042,6 +4318,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018154846",
+  "stores_total": 38,
+  "stores_in_stock": 37,
+  "units": 1300,
   "source": "search:protein milk",
   "rank": 6,
   "currency": "SAR",
@@ -4059,7 +4338,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein2o",
@@ -4085,6 +4364,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281007075213",
+  "stores_total": 38,
+  "stores_in_stock": 18,
+  "units": 276,
   "source": "search:protein milk",
   "rank": 0,
   "currency": "SAR",
@@ -4103,7 +4385,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -4128,6 +4410,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5711953185755",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 1016,
   "source": "search:protein shake",
   "rank": 0,
   "currency": "SAR",
@@ -4145,7 +4430,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -4170,6 +4455,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281022134056",
+  "stores_total": 38,
+  "stores_in_stock": 35,
+  "units": 1285,
   "source": "search:protein2o",
   "rank": 3,
   "currency": "SAR",
@@ -4187,7 +4475,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4211,6 +4499,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018154549",
+  "stores_total": 38,
+  "stores_in_stock": 37,
+  "units": 2637,
   "source": "search:protein drink",
   "rank": 0,
   "currency": "SAR",
@@ -4228,7 +4519,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -4254,6 +4545,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281022134049",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 1428,
   "source": "search:protein2o",
   "rank": 5,
   "currency": "SAR",
@@ -4271,7 +4565,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4295,6 +4589,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018278542",
+  "stores_total": 38,
+  "stores_in_stock": 35,
+  "units": 981,
   "source": "search:protein2o",
   "rank": 6,
   "currency": "SAR",
@@ -4312,7 +4609,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4336,6 +4633,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018127048",
+  "stores_total": 38,
+  "stores_in_stock": 36,
+  "units": 926,
   "source": "search:protein2o",
   "rank": 10,
   "currency": "SAR",
@@ -4353,7 +4653,7 @@
    "date"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4377,6 +4677,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018320975",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 1269,
   "source": "search:protein milk",
   "rank": 2,
   "currency": "SAR",
@@ -4395,7 +4698,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4419,6 +4722,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281007073127",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 2214,
   "source": "search:protein milk",
   "rank": 8,
   "currency": "SAR",
@@ -4436,7 +4742,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4460,6 +4766,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281007077705",
+  "stores_total": 38,
+  "stores_in_stock": 37,
+  "units": 2634,
   "source": "search:muscle milk",
   "rank": 1,
   "currency": "SAR",
@@ -4478,7 +4787,7 @@
    "muscle"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -4503,6 +4812,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281022134117",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 1350,
   "source": "search:protein milk",
   "rank": 15,
   "currency": "SAR",
@@ -4520,7 +4832,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4544,6 +4856,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "853650004757",
+  "stores_total": 38,
+  "stores_in_stock": 30,
+  "units": 364,
   "source": "search:protein drink",
   "rank": 1,
   "currency": "SAR",
@@ -4559,7 +4874,7 @@
   "per_100ml": 8.78,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein shake",
@@ -4584,6 +4899,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018320876",
+  "stores_total": 38,
+  "stores_in_stock": 36,
+  "units": 1995,
   "source": "search:protein milk",
   "rank": 4,
   "currency": "SAR",
@@ -4602,7 +4920,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4626,6 +4944,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281007073134",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 1714,
   "source": "search:protein milk",
   "rank": 12,
   "currency": "SAR",
@@ -4644,7 +4965,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4668,6 +4989,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018154648",
+  "stores_total": 38,
+  "stores_in_stock": 37,
+  "units": 881,
   "source": "search:protein milk",
   "rank": 16,
   "currency": "SAR",
@@ -4685,7 +5009,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4709,6 +5033,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018154747",
+  "stores_total": 38,
+  "stores_in_stock": 37,
+  "units": 1530,
   "source": "search:protein milk",
   "rank": 9,
   "currency": "SAR",
@@ -4726,7 +5053,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -4751,6 +5078,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018320074",
+  "stores_total": 38,
+  "stores_in_stock": 36,
+  "units": 1015,
   "source": "search:protein milk",
   "rank": 7,
   "currency": "SAR",
@@ -4769,7 +5099,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4793,6 +5123,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281007073110",
+  "stores_total": 38,
+  "stores_in_stock": 33,
+  "units": 1260,
   "source": "search:protein milk",
   "rank": 1,
   "currency": "SAR",
@@ -4810,7 +5143,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -4834,6 +5167,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "1001520",
+  "stores_total": 38,
+  "stores_in_stock": 30,
+  "units": 452,
   "source": "search:muscle milk",
   "rank": 2,
   "currency": "SAR",
@@ -4851,7 +5187,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -4877,6 +5213,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5060751995364",
+  "stores_total": 38,
+  "stores_in_stock": 23,
+  "units": 203,
   "source": "search:protein shake",
   "rank": 3,
   "currency": "SAR",
@@ -4894,7 +5233,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein shake",
@@ -4919,6 +5258,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5060751995388",
+  "stores_total": 38,
+  "stores_in_stock": 27,
+  "units": 233,
   "source": "search:protein shake",
   "rank": 4,
   "currency": "SAR",
@@ -4936,7 +5278,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein shake",
@@ -4961,6 +5303,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "8000215204844",
+  "stores_total": 38,
+  "stores_in_stock": 27,
+  "units": 321,
   "source": "search:muscle milk",
   "rank": 13,
   "currency": "SAR",
@@ -4978,7 +5323,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink",
@@ -5003,6 +5348,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281022134063",
+  "stores_total": 38,
+  "stores_in_stock": 2,
+  "units": 70,
   "source": "search:protein milk",
   "rank": 26,
   "currency": "SAR",
@@ -5018,7 +5366,7 @@
   "per_100ml": 2.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -5041,6 +5389,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "8428532230245",
+  "stores_total": 38,
+  "stores_in_stock": 26,
+  "units": 189,
   "source": "search:protein milk",
   "rank": 27,
   "currency": "SAR",
@@ -5058,7 +5409,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -5082,6 +5433,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "643843714507",
+  "stores_total": 38,
+  "stores_in_stock": 12,
+  "units": 281,
   "source": "search:protein shake",
   "rank": 1,
   "currency": "SAR",
@@ -5099,7 +5453,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink",
@@ -5124,6 +5478,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "643843714477",
+  "stores_total": 38,
+  "stores_in_stock": 8,
+  "units": 131,
   "source": "search:prime hydration",
   "rank": 2,
   "currency": "SAR",
@@ -5141,7 +5498,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink",
@@ -5166,6 +5523,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5060751995371",
+  "stores_total": 38,
+  "stores_in_stock": 27,
+  "units": 252,
   "source": "search:protein drink",
   "rank": 12,
   "currency": "SAR",
@@ -5183,7 +5543,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink"
@@ -5207,6 +5567,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "853650004177",
+  "stores_total": 38,
+  "stores_in_stock": 23,
+  "units": 250,
   "source": "search:protein drink",
   "rank": 6,
   "currency": "SAR",
@@ -5224,7 +5587,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink"
@@ -5248,6 +5611,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "853650004160",
+  "stores_total": 38,
+  "stores_in_stock": 13,
+  "units": 158,
   "source": "search:protein drink",
   "rank": 3,
   "currency": "SAR",
@@ -5265,7 +5631,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink"
@@ -5289,6 +5655,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "853650004153",
+  "stores_total": 38,
+  "stores_in_stock": 15,
+  "units": 210,
   "source": "search:protein drink",
   "rank": 11,
   "currency": "SAR",
@@ -5306,7 +5675,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink"
@@ -5330,6 +5699,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5060811386569",
+  "stores_total": 38,
+  "stores_in_stock": 26,
+  "units": 175,
   "source": "search:protein shake",
   "rank": 27,
   "currency": "SAR",
@@ -5347,7 +5719,7 @@
    "cookiescream"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein shake",
    "search:protein drink"
@@ -5371,6 +5743,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "12000055751",
+  "stores_total": 38,
+  "stores_in_stock": 35,
+  "units": 1945,
   "source": "search:sports drink",
   "rank": 0,
   "currency": "SAR",
@@ -5388,7 +5763,7 @@
    "fruitpunch"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5415,6 +5790,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "52000135190",
+  "stores_total": 38,
+  "stores_in_stock": 28,
+  "units": 326,
   "source": "search:sports drink",
   "rank": 1,
   "currency": "SAR",
@@ -5432,7 +5810,7 @@
    "glacierfreeze"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5459,6 +5837,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "52000102413",
+  "stores_total": 38,
+  "stores_in_stock": 31,
+  "units": 459,
   "source": "search:sports drink",
   "rank": 2,
   "currency": "SAR",
@@ -5476,7 +5857,7 @@
    "cherry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5503,6 +5884,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "52000135145",
+  "stores_total": 38,
+  "stores_in_stock": 32,
+  "units": 256,
   "source": "search:sports drink",
   "rank": 3,
   "currency": "SAR",
@@ -5520,7 +5904,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5547,6 +5931,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "12000055115",
+  "stores_total": 38,
+  "stores_in_stock": 33,
+  "units": 2004,
   "source": "search:electrolyte drink",
   "rank": 0,
   "currency": "SAR",
@@ -5564,7 +5951,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5592,6 +5979,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "52000135138",
+  "stores_total": 38,
+  "stores_in_stock": 32,
+  "units": 258,
   "source": "search:sports drink",
   "rank": 5,
   "currency": "SAR",
@@ -5609,7 +5999,7 @@
    "fruitpunch"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5635,6 +6025,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "12000055744",
+  "stores_total": 38,
+  "stores_in_stock": 26,
+  "units": 1494,
   "source": "search:gatorade",
   "rank": 3,
   "currency": "SAR",
@@ -5652,7 +6045,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5679,6 +6072,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "52000135084",
+  "stores_total": 38,
+  "stores_in_stock": 10,
+  "units": 62,
   "source": "search:pedialyte",
   "rank": 0,
   "currency": "SAR",
@@ -5696,7 +6092,7 @@
    "lime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5724,6 +6120,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "12000055782",
+  "stores_total": 38,
+  "stores_in_stock": 34,
+  "units": 1783,
   "source": "search:gatorade",
   "rank": 1,
   "currency": "SAR",
@@ -5741,7 +6140,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5768,6 +6167,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "52000208719",
+  "stores_total": 38,
+  "stores_in_stock": 11,
+  "units": 269,
   "source": "search:electrolyte drink",
   "rank": 5,
   "currency": "SAR",
@@ -5785,7 +6187,7 @@
    "grape"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -5812,6 +6214,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "889392010190",
+  "stores_total": 38,
+  "stores_in_stock": 36,
+  "units": 817,
   "source": "search:electrolyte drink",
   "rank": 2,
   "currency": "SAR",
@@ -5830,7 +6235,7 @@
    "sparkling"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:hydration drink",
@@ -5857,6 +6262,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "889392000313",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 977,
   "source": "search:red bull",
   "rank": 8,
   "currency": "SAR",
@@ -5875,7 +6283,7 @@
    "sparkling"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:hydration drink",
@@ -5902,6 +6310,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "889392010176",
+  "stores_total": 38,
+  "stores_in_stock": 22,
+  "units": 673,
   "source": "search:energy drink",
   "rank": 8,
   "currency": "SAR",
@@ -5921,7 +6332,7 @@
    "sparkling"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:electrolyte drink",
    "search:hydration drink",
@@ -5946,6 +6357,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "889392021394",
+  "stores_total": 38,
+  "stores_in_stock": 28,
+  "units": 732,
   "source": "search:hydration drink",
   "rank": 6,
   "currency": "SAR",
@@ -5964,7 +6378,7 @@
    "tropical"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -5987,6 +6401,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "889392001549",
+  "stores_total": 38,
+  "stores_in_stock": 19,
+  "units": 453,
   "source": "search:hydration drink",
   "rank": 7,
   "currency": "SAR",
@@ -6006,7 +6423,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink"
   ],
@@ -6029,6 +6446,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "889392003628",
+  "stores_total": 38,
+  "stores_in_stock": 35,
+  "units": 940,
   "source": "search:monster energy",
   "rank": 8,
   "currency": "SAR",
@@ -6047,7 +6467,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink",
    "search:energy drink",
@@ -6072,6 +6492,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281058147471",
+  "stores_total": 38,
+  "stores_in_stock": 37,
+  "units": 1975,
   "source": "search:energy drink",
   "rank": 0,
   "currency": "SAR",
@@ -6089,7 +6512,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6115,6 +6538,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5061013945684",
+  "stores_total": 38,
+  "stores_in_stock": 37,
+  "units": 1490,
   "source": "search:monster energy",
   "rank": 0,
   "currency": "SAR",
@@ -6132,7 +6558,7 @@
    "mangoloco"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6158,6 +6584,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5061013945653",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 2124,
   "source": "search:monster energy",
   "rank": 1,
   "currency": "SAR",
@@ -6175,7 +6604,7 @@
    "green"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -6199,6 +6628,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281058179830",
+  "stores_total": 38,
+  "stores_in_stock": 36,
+  "units": 1581,
   "source": "search:code red",
   "rank": 2,
   "currency": "SAR",
@@ -6216,7 +6648,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6242,6 +6674,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5061013944113",
+  "stores_total": 38,
+  "stores_in_stock": 36,
+  "units": 1425,
   "source": "search:monster energy",
   "rank": 2,
   "currency": "SAR",
@@ -6261,7 +6696,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6286,6 +6721,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90457425",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 7562,
   "source": "search:red bull",
   "rank": 4,
   "currency": "SAR",
@@ -6304,7 +6742,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6329,6 +6767,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90162602",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 16365,
   "source": "search:red bull",
   "rank": 0,
   "currency": "SAR",
@@ -6344,7 +6785,7 @@
   "per_100ml": 4.8,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6369,6 +6810,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281058003609",
+  "stores_total": 38,
+  "stores_in_stock": 35,
+  "units": 2043,
   "source": "search:code red",
   "rank": 1,
   "currency": "SAR",
@@ -6384,7 +6828,7 @@
   "per_100ml": 2.29,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6410,6 +6854,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90486272",
+  "stores_total": 38,
+  "stores_in_stock": 35,
+  "units": 6727,
   "source": "search:red bull",
   "rank": 5,
   "currency": "SAR",
@@ -6427,7 +6874,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6452,6 +6899,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90496677",
+  "stores_total": 38,
+  "stores_in_stock": 35,
+  "units": 4744,
   "source": "search:red bull",
   "rank": 1,
   "currency": "SAR",
@@ -6470,7 +6920,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6496,6 +6946,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90457043",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 7934,
   "source": "search:red bull",
   "rank": 2,
   "currency": "SAR",
@@ -6513,7 +6966,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6539,6 +6992,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90162800",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 7583,
   "source": "search:red bull",
   "rank": 3,
   "currency": "SAR",
@@ -6556,7 +7012,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6581,6 +7037,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90456497",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 7277,
   "source": "search:red bull",
   "rank": 6,
   "currency": "SAR",
@@ -6598,7 +7057,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -6622,6 +7081,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "12000069253",
+  "stores_total": 38,
+  "stores_in_stock": 37,
+  "units": 6432,
   "source": "search:monster energy",
   "rank": 3,
   "currency": "SAR",
@@ -6639,7 +7101,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6665,6 +7127,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281058107987",
+  "stores_total": 38,
+  "stores_in_stock": 36,
+  "units": 1646,
   "source": "search:code red",
   "rank": 4,
   "currency": "SAR",
@@ -6682,7 +7147,7 @@
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:code red"
@@ -6706,6 +7171,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "12000069277",
+  "stores_total": 38,
+  "stores_in_stock": 38,
+  "units": 3049,
   "source": "search:monster energy",
   "rank": 4,
   "currency": "SAR",
@@ -6723,7 +7191,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6748,7 +7216,10 @@
   "is_bestseller": false,
   "ready_to_drink": false,
   "sales_7d": null,
-  "barcode": "12000068232",
+  "barcode": "12000069260",
+  "stores_total": 38,
+  "stores_in_stock": 34,
+  "units": 2791,
   "source": "search:monster energy",
   "rank": 5,
   "currency": "SAR",
@@ -6766,7 +7237,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -6790,6 +7261,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281058066291",
+  "stores_total": 38,
+  "stores_in_stock": 36,
+  "units": 344,
   "source": "search:code red",
   "rank": 3,
   "currency": "SAR",
@@ -6805,7 +7279,7 @@
   "per_100ml": 2.29,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -6831,6 +7305,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "571195320712",
+  "stores_total": 79,
+  "stores_in_stock": 73,
+  "units": null,
   "source": "search:protein2o",
   "rank": 14,
   "currency": "SAR",
@@ -6850,7 +7327,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -6874,6 +7351,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628102213431",
+  "stores_total": 79,
+  "stores_in_stock": 73,
+  "units": null,
   "source": "search:protein drink",
   "rank": 5,
   "currency": "SAR",
@@ -6891,7 +7371,7 @@
    "latte"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -6916,6 +7396,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101830598",
+  "stores_total": 80,
+  "stores_in_stock": 19,
+  "units": null,
   "source": "search:protein drink",
   "rank": 0,
   "currency": "SAR",
@@ -6931,7 +7414,7 @@
   "per_100ml": 1.66,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -6956,6 +7439,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 31,
+  "stores_in_stock": 8,
+  "units": null,
   "source": "search:protein shake",
   "rank": 0,
   "currency": "SAR",
@@ -6973,7 +7459,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein shake"
@@ -6997,6 +7483,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 31,
+  "stores_in_stock": 20,
+  "units": null,
   "source": "search:protein milk",
   "rank": 2,
   "currency": "SAR",
@@ -7012,7 +7501,7 @@
   "per_100ml": 1.49,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7036,6 +7525,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 27,
+  "stores_in_stock": 16,
+  "units": null,
   "source": "search:protein milk",
   "rank": 3,
   "currency": "SAR",
@@ -7051,7 +7543,7 @@
   "per_100ml": 1.49,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7075,6 +7567,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628102213405",
+  "stores_total": 86,
+  "stores_in_stock": 81,
+  "units": null,
   "source": "search:protein milk",
   "rank": 26,
   "currency": "SAR",
@@ -7092,7 +7587,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7116,6 +7611,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628102213411",
+  "stores_total": 86,
+  "stores_in_stock": 83,
+  "units": null,
   "source": "search:protein milk",
   "rank": 27,
   "currency": "SAR",
@@ -7133,7 +7631,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7157,6 +7655,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628102213404",
+  "stores_total": 86,
+  "stores_in_stock": 81,
+  "units": null,
   "source": "search:protein milk",
   "rank": 28,
   "currency": "SAR",
@@ -7174,7 +7675,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7198,6 +7699,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628100707313",
+  "stores_total": 90,
+  "stores_in_stock": 86,
+  "units": null,
   "source": "search:protein milk",
   "rank": 4,
   "currency": "SAR",
@@ -7216,7 +7720,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7241,6 +7745,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628100707312",
+  "stores_total": 90,
+  "stores_in_stock": 85,
+  "units": null,
   "source": "search:protein milk",
   "rank": 5,
   "currency": "SAR",
@@ -7258,7 +7765,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7283,6 +7790,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628100707311",
+  "stores_total": 90,
+  "stores_in_stock": 85,
+  "units": null,
   "source": "search:protein milk",
   "rank": 6,
   "currency": "SAR",
@@ -7300,7 +7810,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7325,6 +7835,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 4,
+  "stores_in_stock": 2,
+  "units": null,
   "source": "search:protein drink",
   "rank": 1,
   "currency": "SAR",
@@ -7342,7 +7855,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein drink"
@@ -7366,6 +7879,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 4,
+  "stores_in_stock": 2,
+  "units": null,
   "source": "search:protein drink",
   "rank": 2,
   "currency": "SAR",
@@ -7383,7 +7899,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein drink"
@@ -7407,6 +7923,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "10504675",
+  "stores_total": 88,
+  "stores_in_stock": 85,
+  "units": null,
   "source": "search:protein shake",
   "rank": 1,
   "currency": "SAR",
@@ -7424,7 +7943,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7449,6 +7968,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 36,
+  "stores_in_stock": 28,
+  "units": null,
   "source": "search:protein milk",
   "rank": 40,
   "currency": "SAR",
@@ -7466,7 +7988,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7490,6 +8012,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 36,
+  "stores_in_stock": 36,
+  "units": null,
   "source": "search:protein milk",
   "rank": 7,
   "currency": "SAR",
@@ -7508,7 +8033,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7532,6 +8057,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 5,
+  "stores_in_stock": 4,
+  "units": null,
   "source": "search:protein2o",
   "rank": 52,
   "currency": "SAR",
@@ -7549,7 +8077,7 @@
    "mango"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o"
   ],
@@ -7572,6 +8100,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 9,
+  "stores_in_stock": 9,
+  "units": null,
   "source": "search:protein milk",
   "rank": 8,
   "currency": "SAR",
@@ -7590,7 +8121,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7614,6 +8145,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101812704",
+  "stores_total": 92,
+  "stores_in_stock": 88,
+  "units": null,
   "source": "search:protein milk",
   "rank": 9,
   "currency": "SAR",
@@ -7632,7 +8166,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7656,6 +8190,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628100707521",
+  "stores_total": 80,
+  "stores_in_stock": 56,
+  "units": null,
   "source": "search:muscle milk",
   "rank": 0,
   "currency": "SAR",
@@ -7674,7 +8211,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk",
@@ -7700,6 +8237,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 36,
+  "stores_in_stock": 36,
+  "units": null,
   "source": "search:protein milk",
   "rank": 11,
   "currency": "SAR",
@@ -7717,7 +8257,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein2o",
    "search:protein milk"
@@ -7741,6 +8281,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 11,
+  "stores_in_stock": 11,
+  "units": null,
   "source": "search:protein milk",
   "rank": 12,
   "currency": "SAR",
@@ -7758,7 +8301,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -7781,6 +8324,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101815484",
+  "stores_total": 96,
+  "stores_in_stock": 87,
+  "units": null,
   "source": "search:protein drink",
   "rank": 10,
   "currency": "SAR",
@@ -7798,7 +8344,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -7822,6 +8368,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101827854",
+  "stores_total": 79,
+  "stores_in_stock": 70,
+  "units": null,
   "source": "search:protein drink",
   "rank": 13,
   "currency": "SAR",
@@ -7839,7 +8388,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -7863,6 +8412,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 36,
+  "stores_in_stock": 35,
+  "units": null,
   "source": "search:protein milk",
   "rank": 15,
   "currency": "SAR",
@@ -7880,7 +8432,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -7903,6 +8455,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 36,
+  "stores_in_stock": 36,
+  "units": null,
   "source": "search:protein milk",
   "rank": 16,
   "currency": "SAR",
@@ -7920,7 +8475,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -7943,6 +8498,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101815474",
+  "stores_total": 96,
+  "stores_in_stock": 89,
+  "units": null,
   "source": "search:protein milk",
   "rank": 17,
   "currency": "SAR",
@@ -7960,7 +8518,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -7983,6 +8541,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 11,
+  "stores_in_stock": 11,
+  "units": null,
   "source": "search:protein milk",
   "rank": 18,
   "currency": "SAR",
@@ -8000,7 +8561,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8023,6 +8584,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 12,
+  "stores_in_stock": 12,
+  "units": null,
   "source": "search:protein milk",
   "rank": 19,
   "currency": "SAR",
@@ -8040,7 +8604,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8063,6 +8627,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101815464",
+  "stores_total": 96,
+  "stores_in_stock": 91,
+  "units": null,
   "source": "search:protein drink",
   "rank": 14,
   "currency": "SAR",
@@ -8080,7 +8647,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -8104,6 +8671,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 5,
+  "stores_in_stock": 5,
+  "units": null,
   "source": "search:protein milk",
   "rank": 21,
   "currency": "SAR",
@@ -8121,7 +8691,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8144,6 +8714,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101815454",
+  "stores_total": 96,
+  "stores_in_stock": 91,
+  "units": null,
   "source": "search:protein drink",
   "rank": 15,
   "currency": "SAR",
@@ -8162,7 +8735,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -8186,6 +8759,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101832087",
+  "stores_total": 80,
+  "stores_in_stock": 76,
+  "units": null,
   "source": "search:protein milk",
   "rank": 23,
   "currency": "SAR",
@@ -8204,7 +8780,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8227,6 +8803,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101832097",
+  "stores_total": 80,
+  "stores_in_stock": 76,
+  "units": null,
   "source": "search:protein milk",
   "rank": 24,
   "currency": "SAR",
@@ -8245,7 +8824,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8268,6 +8847,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101832007",
+  "stores_total": 80,
+  "stores_in_stock": 71,
+  "units": null,
   "source": "search:protein milk",
   "rank": 25,
   "currency": "SAR",
@@ -8286,7 +8868,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8309,6 +8891,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628101827867",
+  "stores_total": 79,
+  "stores_in_stock": 73,
+  "units": null,
   "source": "search:protein drink",
   "rank": 12,
   "currency": "SAR",
@@ -8327,7 +8912,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk",
    "search:protein drink"
@@ -8351,6 +8936,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 5,
+  "stores_in_stock": 5,
+  "units": null,
   "source": "search:protein milk",
   "rank": 35,
   "currency": "SAR",
@@ -8368,7 +8956,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8391,6 +8979,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 5,
+  "stores_in_stock": 5,
+  "units": null,
   "source": "search:protein milk",
   "rank": 36,
   "currency": "SAR",
@@ -8408,7 +8999,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8431,6 +9022,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 5,
+  "stores_in_stock": 5,
+  "units": null,
   "source": "search:protein milk",
   "rank": 37,
   "currency": "SAR",
@@ -8448,7 +9042,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -8471,6 +9065,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "012000055799",
+  "stores_total": 92,
+  "stores_in_stock": 82,
+  "units": null,
   "source": "search:sports drink",
   "rank": 0,
   "currency": "SAR",
@@ -8486,7 +9083,7 @@
   "per_100ml": 1.21,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:gatorade"
@@ -8510,6 +9107,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "012000055782",
+  "stores_total": 88,
+  "stores_in_stock": 80,
+  "units": null,
   "source": "search:sports drink",
   "rank": 1,
   "currency": "SAR",
@@ -8527,7 +9127,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:gatorade"
@@ -8551,6 +9151,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "1200005577",
+  "stores_total": 96,
+  "stores_in_stock": 86,
+  "units": null,
   "source": "search:sports drink",
   "rank": 2,
   "currency": "SAR",
@@ -8568,7 +9171,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:gatorade"
@@ -8592,6 +9195,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "012000055744",
+  "stores_total": 94,
+  "stores_in_stock": 57,
+  "units": null,
   "source": "search:sports drink",
   "rank": 3,
   "currency": "SAR",
@@ -8609,7 +9215,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:gatorade"
@@ -8633,6 +9239,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "506101394411",
+  "stores_total": 88,
+  "stores_in_stock": 78,
+  "units": null,
   "source": "search:monster energy",
   "rank": 2,
   "currency": "SAR",
@@ -8651,7 +9260,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:energy drink",
@@ -8676,6 +9285,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "506101394565",
+  "stores_total": 88,
+  "stores_in_stock": 83,
+  "units": null,
   "source": "search:monster energy",
   "rank": 0,
   "currency": "SAR",
@@ -8691,7 +9303,7 @@
   "per_100ml": 2.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:energy drink",
@@ -8716,6 +9328,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "81011612645",
+  "stores_total": 82,
+  "stores_in_stock": 75,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 0,
   "currency": "SAR",
@@ -8731,7 +9346,7 @@
   "per_100ml": 3.7,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink",
    "search:prime hydration"
@@ -8755,6 +9370,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "85004042706",
+  "stores_total": 83,
+  "stores_in_stock": 29,
+  "units": null,
   "source": "search:hydration drink",
   "rank": 1,
   "currency": "SAR",
@@ -8770,7 +9388,7 @@
   "per_100ml": 3.3,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:hydration drink",
    "search:prime hydration"
@@ -8794,6 +9412,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 79,
+  "stores_in_stock": 64,
+  "units": null,
   "source": "search:energy drink",
   "rank": 0,
   "currency": "SAR",
@@ -8811,7 +9432,7 @@
    "lemon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -8834,6 +9455,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 76,
+  "stores_in_stock": 60,
+  "units": null,
   "source": "search:energy drink",
   "rank": 1,
   "currency": "SAR",
@@ -8851,7 +9475,7 @@
    "orange"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -8874,6 +9498,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 76,
+  "stores_in_stock": 59,
+  "units": null,
   "source": "search:energy drink",
   "rank": 2,
   "currency": "SAR",
@@ -8891,7 +9518,7 @@
    "original"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -8914,6 +9541,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "622400080528",
+  "stores_total": 87,
+  "stores_in_stock": 60,
+  "units": null,
   "source": "search:energy drink",
   "rank": 3,
   "currency": "SAR",
@@ -8931,7 +9561,7 @@
    "original"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -8954,6 +9584,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "506033750670",
+  "stores_total": 89,
+  "stores_in_stock": 42,
+  "units": null,
   "source": "search:monster energy",
   "rank": 1,
   "currency": "SAR",
@@ -8969,7 +9602,7 @@
   "per_100ml": 3.6,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -8993,6 +9626,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628106003011",
+  "stores_total": 95,
+  "stores_in_stock": 86,
+  "units": null,
   "source": "search:energy drink",
   "rank": 6,
   "currency": "SAR",
@@ -9008,7 +9644,7 @@
   "per_100ml": 1.9,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9031,6 +9667,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "90162800",
+  "stores_total": 96,
+  "stores_in_stock": 93,
+  "units": null,
   "source": "search:red bull",
   "rank": 0,
   "currency": "SAR",
@@ -9048,7 +9687,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9072,6 +9711,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "90162602",
+  "stores_total": 96,
+  "stores_in_stock": 90,
+  "units": null,
   "source": "search:red bull",
   "rank": 1,
   "currency": "SAR",
@@ -9087,7 +9729,7 @@
   "per_100ml": 4.8,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9111,6 +9753,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "900844200055",
+  "stores_total": 88,
+  "stores_in_stock": 71,
+  "units": null,
   "source": "search:power horse",
   "rank": 0,
   "currency": "SAR",
@@ -9126,7 +9771,7 @@
   "per_100ml": 3.24,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -9150,6 +9795,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628105800144",
+  "stores_total": 85,
+  "stores_in_stock": 10,
+  "units": null,
   "source": "search:code red",
   "rank": 0,
   "currency": "SAR",
@@ -9165,7 +9813,7 @@
   "per_100ml": 2.5,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:code red"
@@ -9189,6 +9837,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "9002490100094",
+  "stores_total": 91,
+  "stores_in_stock": 28,
+  "units": null,
   "source": "search:red bull",
   "rank": 8,
   "currency": "SAR",
@@ -9204,7 +9855,7 @@
   "per_100ml": 4.67,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9228,6 +9879,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "9002490206406",
+  "stores_total": 90,
+  "stores_in_stock": 77,
+  "units": null,
   "source": "search:red bull",
   "rank": 9,
   "currency": "SAR",
@@ -9243,7 +9897,7 @@
   "per_100ml": 4.29,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9267,6 +9921,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "900844200643",
+  "stores_total": 82,
+  "stores_in_stock": 16,
+  "units": null,
   "source": "search:power horse",
   "rank": 2,
   "currency": "SAR",
@@ -9284,7 +9941,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -9308,6 +9965,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "81809400697",
+  "stores_total": 88,
+  "stores_in_stock": 22,
+  "units": null,
   "source": "search:energy drink",
   "rank": 14,
   "currency": "SAR",
@@ -9325,7 +9985,7 @@
    "original"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9348,6 +10008,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "900844200008",
+  "stores_total": 87,
+  "stores_in_stock": 78,
+  "units": null,
   "source": "search:power horse",
   "rank": 4,
   "currency": "SAR",
@@ -9365,7 +10028,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -9389,6 +10052,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628105829237",
+  "stores_total": 88,
+  "stores_in_stock": 74,
+  "units": null,
   "source": "search:code red",
   "rank": 2,
   "currency": "SAR",
@@ -9404,7 +10070,7 @@
   "per_100ml": 3.98,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:code red"
@@ -9428,6 +10094,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 80,
+  "stores_in_stock": 18,
+  "units": null,
   "source": "search:energy drink",
   "rank": 17,
   "currency": "SAR",
@@ -9445,7 +10114,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9469,6 +10138,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "9002490200237",
+  "stores_total": 81,
+  "stores_in_stock": 14,
+  "units": null,
   "source": "search:energy drink",
   "rank": 18,
   "currency": "SAR",
@@ -9486,7 +10158,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9510,6 +10182,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "900137225123",
+  "stores_total": 95,
+  "stores_in_stock": 68,
+  "units": null,
   "source": "search:power horse",
   "rank": 5,
   "currency": "SAR",
@@ -9525,7 +10200,7 @@
   "per_100ml": 3.58,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -9549,6 +10224,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "1200006927",
+  "stores_total": 79,
+  "stores_in_stock": 75,
+  "units": null,
   "source": "search:energy drink",
   "rank": 20,
   "currency": "SAR",
@@ -9566,7 +10244,7 @@
    "mixedberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9589,6 +10267,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "622400080529",
+  "stores_total": 87,
+  "stores_in_stock": 74,
+  "units": null,
   "source": "search:energy drink",
   "rank": 21,
   "currency": "SAR",
@@ -9606,7 +10287,7 @@
    "tropical"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9629,6 +10310,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "628105817983",
+  "stores_total": 88,
+  "stores_in_stock": 80,
+  "units": null,
   "source": "search:code red",
   "rank": 1,
   "currency": "SAR",
@@ -9644,7 +10328,7 @@
   "per_100ml": 3.33,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:code red"
@@ -9668,6 +10352,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "1200004746",
+  "stores_total": 87,
+  "stores_in_stock": 31,
+  "units": null,
   "source": "search:energy drink",
   "rank": 24,
   "currency": "SAR",
@@ -9685,7 +10372,7 @@
    "mixedberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9708,6 +10395,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "506051788723",
+  "stores_total": 96,
+  "stores_in_stock": 59,
+  "units": null,
   "source": "search:monster energy",
   "rank": 3,
   "currency": "SAR",
@@ -9726,7 +10416,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -9750,6 +10440,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "622400331112",
+  "stores_total": 87,
+  "stores_in_stock": 58,
+  "units": null,
   "source": "search:energy drink",
   "rank": 26,
   "currency": "SAR",
@@ -9768,7 +10461,7 @@
    "coconut"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -9791,6 +10484,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "9002490275549",
+  "stores_total": 82,
+  "stores_in_stock": 19,
+  "units": null,
   "source": "search:red bull",
   "rank": 6,
   "currency": "SAR",
@@ -9808,7 +10504,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9832,6 +10528,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "90457425",
+  "stores_total": 88,
+  "stores_in_stock": 84,
+  "units": null,
   "source": "search:red bull",
   "rank": 7,
   "currency": "SAR",
@@ -9849,7 +10548,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9873,6 +10572,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "900844200642",
+  "stores_total": 81,
+  "stores_in_stock": 14,
+  "units": null,
   "source": "search:power horse",
   "rank": 1,
   "currency": "SAR",
@@ -9890,7 +10592,7 @@
    "redrush"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -9914,6 +10616,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "900844200045",
+  "stores_total": 85,
+  "stores_in_stock": 80,
+  "units": null,
   "source": "search:power horse",
   "rank": 3,
   "currency": "SAR",
@@ -9931,7 +10636,7 @@
    "redrush"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:power horse"
@@ -9955,6 +10660,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "9002490270360",
+  "stores_total": 80,
+  "stores_in_stock": 17,
+  "units": null,
   "source": "search:energy drink",
   "rank": 31,
   "currency": "SAR",
@@ -9972,7 +10680,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -9996,6 +10704,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "90457043",
+  "stores_total": 88,
+  "stores_in_stock": 79,
+  "units": null,
   "source": "search:energy drink",
   "rank": 32,
   "currency": "SAR",
@@ -10013,7 +10724,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10037,6 +10748,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "9002490270599",
+  "stores_total": 81,
+  "stores_in_stock": 15,
+  "units": null,
   "source": "search:energy drink",
   "rank": 33,
   "currency": "SAR",
@@ -10054,7 +10768,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10078,6 +10792,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "9002490270346",
+  "stores_total": 87,
+  "stores_in_stock": 69,
+  "units": null,
   "source": "search:energy drink",
   "rank": 34,
   "currency": "SAR",
@@ -10095,7 +10812,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10119,6 +10836,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "90456497",
+  "stores_total": 96,
+  "stores_in_stock": 81,
+  "units": null,
   "source": "search:energy drink",
   "rank": 35,
   "currency": "SAR",
@@ -10136,7 +10856,7 @@
    "blue"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10160,6 +10880,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 84,
+  "stores_in_stock": 51,
+  "units": null,
   "source": "search:red bull",
   "rank": 2,
   "currency": "SAR",
@@ -10177,7 +10900,7 @@
    "yellow"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10201,6 +10924,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 86,
+  "stores_in_stock": 63,
+  "units": null,
   "source": "search:red bull",
   "rank": 3,
   "currency": "SAR",
@@ -10218,7 +10944,7 @@
    "green"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10242,6 +10968,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": "900249028599",
+  "stores_total": 88,
+  "stores_in_stock": 25,
+  "units": null,
   "source": "search:red bull",
   "rank": 4,
   "currency": "SAR",
@@ -10259,7 +10988,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10283,6 +11012,9 @@
   "ready_to_drink": false,
   "sales_7d": 0,
   "barcode": null,
+  "stores_total": 87,
+  "stores_in_stock": 81,
+  "units": null,
   "source": "search:red bull",
   "rank": 5,
   "currency": "SAR",
@@ -10300,7 +11032,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull"
@@ -10324,6 +11056,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018278540",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 1,
   "currency": "SAR",
@@ -10343,7 +11078,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -10367,6 +11102,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5711953185750",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 7,
   "currency": "SAR",
@@ -10386,7 +11124,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -10410,6 +11148,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281007061260",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 0,
   "currency": "SAR",
@@ -10429,103 +11170,12 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
   ],
   "cluster_id": "pe8ecfcaeb7"
- },
- {
-  "retailer": "panda",
-  "product_id": "162861",
-  "name": "Alpro High Protein Chocolate Drink 250ml",
-  "price": 11.5,
-  "url": "https://www.panda.sa/en/p/alpro-high-protein-chocolate-drink-250ml-162861",
-  "was_price": null,
-  "image": "https://images.todoorstep.com/product/210252249/Ar_small.jpg",
-  "brand_raw": "Alpro",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "5411188133470",
-  "source": "search:protein drink",
-  "rank": 2,
-  "currency": "SAR",
-  "extra": {
-   "category": "Dairy & Eggs"
-  },
-  "key": "panda:162861",
-  "title": "Alpro High Protein Chocolate Drink 250ml",
-  "brand": "Alpro",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 250.0,
-  "pack": 1,
-  "per_unit": 11.5,
-  "per_100ml": 4.6,
-  "variant": [
-   "chocolate"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
-  "sources": [
-   "search:clear protein",
-   "search:protein milk",
-   "search:protein drink",
-   "search:electrolyte drink",
-   "search:energy drink"
-  ],
-  "cluster_id": "p3d4778d737"
- },
- {
-  "retailer": "panda",
-  "product_id": "162498",
-  "name": "Nada Protein Power Milk Coffee 425ml",
-  "price": 7.99,
-  "url": "https://www.panda.sa/en/p/nada-protein-power-milk-coffee-425ml-162498",
-  "was_price": null,
-  "image": "https://images.todoorstep.com/product/213202431/Ar_small.jpg",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018278670",
-  "source": "search:protein milk",
-  "rank": 9,
-  "currency": "SAR",
-  "extra": {
-   "category": "Dairy & Eggs"
-  },
-  "key": "panda:162498",
-  "title": "Nada Protein Power Milk Coffee 425ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 425.0,
-  "pack": 1,
-  "per_unit": 7.99,
-  "per_100ml": 1.88,
-  "variant": [
-   "coffee",
-   "power"
-  ],
-  "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
-  "sources": [
-   "search:clear protein",
-   "search:protein milk",
-   "search:power horse"
-  ],
-  "cluster_id": "pe834de8c34"
  },
  {
   "retailer": "panda",
@@ -10544,6 +11194,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5711953081350",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 8,
   "currency": "SAR",
@@ -10564,12 +11217,108 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
   ],
   "cluster_id": "peb030ee195"
+ },
+ {
+  "retailer": "panda",
+  "product_id": "162498",
+  "name": "Nada Protein Power Milk Coffee 425ml",
+  "price": 7.99,
+  "url": "https://www.panda.sa/en/p/nada-protein-power-milk-coffee-425ml-162498",
+  "was_price": null,
+  "image": "https://images.todoorstep.com/product/213202431/Ar_small.jpg",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018278670",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein milk",
+  "rank": 9,
+  "currency": "SAR",
+  "extra": {
+   "category": "Dairy & Eggs"
+  },
+  "key": "panda:162498",
+  "title": "Nada Protein Power Milk Coffee 425ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 425.0,
+  "pack": 1,
+  "per_unit": 7.99,
+  "per_100ml": 1.88,
+  "variant": [
+   "coffee",
+   "power"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T07:42:12+00:00",
+  "sources": [
+   "search:clear protein",
+   "search:protein milk",
+   "search:power horse"
+  ],
+  "cluster_id": "pe834de8c34"
+ },
+ {
+  "retailer": "panda",
+  "product_id": "162861",
+  "name": "Alpro High Protein Chocolate Drink 250ml",
+  "price": 11.5,
+  "url": "https://www.panda.sa/en/p/alpro-high-protein-chocolate-drink-250ml-162861",
+  "was_price": null,
+  "image": "https://images.todoorstep.com/product/210252249/Ar_small.jpg",
+  "brand_raw": "Alpro",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "5411188133470",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein drink",
+  "rank": 2,
+  "currency": "SAR",
+  "extra": {
+   "category": "Dairy & Eggs"
+  },
+  "key": "panda:162861",
+  "title": "Alpro High Protein Chocolate Drink 250ml",
+  "brand": "Alpro",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 250.0,
+  "pack": 1,
+  "per_unit": 11.5,
+  "per_100ml": 4.6,
+  "variant": [
+   "chocolate"
+  ],
+  "protein_g": null,
+  "scraped_at": "2026-12-23T07:42:12+00:00",
+  "sources": [
+   "search:clear protein",
+   "search:protein milk",
+   "search:protein drink",
+   "search:energy drink"
+  ],
+  "cluster_id": "p3d4778d737"
  },
  {
   "retailer": "panda",
@@ -10588,6 +11337,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281007061270",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 6,
   "currency": "SAR",
@@ -10607,7 +11359,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -10631,6 +11383,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281007062730",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 5,
   "currency": "SAR",
@@ -10651,12 +11406,156 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
   ],
   "cluster_id": "p9e02238862"
+ },
+ {
+  "retailer": "panda",
+  "product_id": "162372",
+  "name": "Nada Power Milk Vanilla 40g Protein 425ml",
+  "price": 7.75,
+  "url": "https://www.panda.sa/en/p/nada-power-milk-vanilla-40g-protein-425ml-162372",
+  "was_price": null,
+  "image": "https://images.todoorstep.com/product/211101944/Ar_small.jpg",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018320970",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein milk",
+  "rank": 10,
+  "currency": "SAR",
+  "extra": {
+   "category": "Dairy & Eggs"
+  },
+  "key": "panda:162372",
+  "title": "Nada Power Milk Vanilla 40g Protein 425ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 425.0,
+  "pack": 1,
+  "per_unit": 7.75,
+  "per_100ml": 1.82,
+  "variant": [
+   "power",
+   "vanilla"
+  ],
+  "protein_g": 40,
+  "scraped_at": "2026-12-23T07:42:12+00:00",
+  "sources": [
+   "search:clear protein",
+   "search:protein milk",
+   "search:power horse"
+  ],
+  "cluster_id": "p7c421d05f0"
+ },
+ {
+  "retailer": "panda",
+  "product_id": "162373",
+  "name": "Nada Power Milk Chocolate 40g Protein 425ml",
+  "price": 7.75,
+  "url": "https://www.panda.sa/en/p/nada-power-milk-chocolate-40g-protein-425ml-162373",
+  "was_price": null,
+  "image": "https://images.todoorstep.com/product/211101961/Ar_small.jpg",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018320870",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein milk",
+  "rank": 11,
+  "currency": "SAR",
+  "extra": {
+   "category": "Dairy & Eggs"
+  },
+  "key": "panda:162373",
+  "title": "Nada Power Milk Chocolate 40g Protein 425ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 425.0,
+  "pack": 1,
+  "per_unit": 7.75,
+  "per_100ml": 1.82,
+  "variant": [
+   "chocolate",
+   "power"
+  ],
+  "protein_g": 40,
+  "scraped_at": "2026-12-23T07:42:12+00:00",
+  "sources": [
+   "search:clear protein",
+   "search:protein milk",
+   "search:power horse"
+  ],
+  "cluster_id": "p43443c92a4"
+ },
+ {
+  "retailer": "panda",
+  "product_id": "162374",
+  "name": "Nada Power Milk Strawberry 40g Protein 425ml",
+  "price": 7.75,
+  "url": "https://www.panda.sa/en/p/nada-power-milk-strawberry-40g-protein-425ml-162374",
+  "was_price": null,
+  "image": "https://images.todoorstep.com/product/211101979/Ar_small.jpg",
+  "brand_raw": "Nada",
+  "in_stock": true,
+  "seller": null,
+  "rating": null,
+  "rating_count": null,
+  "is_bestseller": false,
+  "ready_to_drink": false,
+  "sales_7d": null,
+  "barcode": "6281018320070",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:protein milk",
+  "rank": 12,
+  "currency": "SAR",
+  "extra": {
+   "category": "Dairy & Eggs"
+  },
+  "key": "panda:162374",
+  "title": "Nada Power Milk Strawberry 40g Protein 425ml",
+  "brand": "Nada",
+  "own": false,
+  "segment": "protein_shake",
+  "unit_ml": 425.0,
+  "pack": 1,
+  "per_unit": 7.75,
+  "per_100ml": 1.82,
+  "variant": [
+   "power",
+   "strawberry"
+  ],
+  "protein_g": 40,
+  "scraped_at": "2026-12-23T07:42:12+00:00",
+  "sources": [
+   "search:clear protein",
+   "search:protein milk",
+   "search:power horse"
+  ],
+  "cluster_id": "p954f8c18cb"
  },
  {
   "retailer": "panda",
@@ -10675,8 +11574,11 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281022134050",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
-  "rank": 10,
+  "rank": 13,
   "currency": "SAR",
   "extra": {
    "category": "Dairy & Eggs"
@@ -10694,7 +11596,7 @@
    "vanilla"
   ],
   "protein_g": 30,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -10718,8 +11620,11 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281022134110",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
-  "rank": 11,
+  "rank": 14,
   "currency": "SAR",
   "extra": {
    "category": "Dairy & Eggs"
@@ -10737,7 +11642,7 @@
    "strawberry"
   ],
   "protein_g": 30,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
@@ -10761,8 +11666,11 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281022134040",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
-  "rank": 12,
+  "rank": 15,
   "currency": "SAR",
   "extra": {
    "category": "Dairy & Eggs"
@@ -10780,147 +11688,12 @@
    "chocolate"
   ],
   "protein_g": 30,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein",
    "search:protein milk"
   ],
   "cluster_id": "p557c6484a5"
- },
- {
-  "retailer": "panda",
-  "product_id": "162372",
-  "name": "Nada Power Milk Vanilla 40g Protein 425ml",
-  "price": 7.75,
-  "url": "https://www.panda.sa/en/p/nada-power-milk-vanilla-40g-protein-425ml-162372",
-  "was_price": null,
-  "image": "https://images.todoorstep.com/product/211101944/Ar_small.jpg",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018320970",
-  "source": "search:protein milk",
-  "rank": 13,
-  "currency": "SAR",
-  "extra": {
-   "category": "Dairy & Eggs"
-  },
-  "key": "panda:162372",
-  "title": "Nada Power Milk Vanilla 40g Protein 425ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 425.0,
-  "pack": 1,
-  "per_unit": 7.75,
-  "per_100ml": 1.82,
-  "variant": [
-   "power",
-   "vanilla"
-  ],
-  "protein_g": 40,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
-  "sources": [
-   "search:clear protein",
-   "search:protein milk",
-   "search:power horse"
-  ],
-  "cluster_id": "p7c421d05f0"
- },
- {
-  "retailer": "panda",
-  "product_id": "162374",
-  "name": "Nada Power Milk Strawberry 40g Protein 425ml",
-  "price": 7.75,
-  "url": "https://www.panda.sa/en/p/nada-power-milk-strawberry-40g-protein-425ml-162374",
-  "was_price": null,
-  "image": "https://images.todoorstep.com/product/211101979/Ar_small.jpg",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018320070",
-  "source": "search:protein milk",
-  "rank": 14,
-  "currency": "SAR",
-  "extra": {
-   "category": "Dairy & Eggs"
-  },
-  "key": "panda:162374",
-  "title": "Nada Power Milk Strawberry 40g Protein 425ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 425.0,
-  "pack": 1,
-  "per_unit": 7.75,
-  "per_100ml": 1.82,
-  "variant": [
-   "power",
-   "strawberry"
-  ],
-  "protein_g": 40,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
-  "sources": [
-   "search:clear protein",
-   "search:protein milk",
-   "search:power horse"
-  ],
-  "cluster_id": "p954f8c18cb"
- },
- {
-  "retailer": "panda",
-  "product_id": "162373",
-  "name": "Nada Power Milk Chocolate 40g Protein 425ml",
-  "price": 7.75,
-  "url": "https://www.panda.sa/en/p/nada-power-milk-chocolate-40g-protein-425ml-162373",
-  "was_price": null,
-  "image": "https://images.todoorstep.com/product/211101961/Ar_small.jpg",
-  "brand_raw": "Nada",
-  "in_stock": true,
-  "seller": null,
-  "rating": null,
-  "rating_count": null,
-  "is_bestseller": false,
-  "ready_to_drink": false,
-  "sales_7d": null,
-  "barcode": "6281018320870",
-  "source": "search:protein milk",
-  "rank": 15,
-  "currency": "SAR",
-  "extra": {
-   "category": "Dairy & Eggs"
-  },
-  "key": "panda:162373",
-  "title": "Nada Power Milk Chocolate 40g Protein 425ml",
-  "brand": "Nada",
-  "own": false,
-  "segment": "protein_shake",
-  "unit_ml": 425.0,
-  "pack": 1,
-  "per_unit": 7.75,
-  "per_100ml": 1.82,
-  "variant": [
-   "chocolate",
-   "power"
-  ],
-  "protein_g": 40,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
-  "sources": [
-   "search:clear protein",
-   "search:protein milk",
-   "search:power horse"
-  ],
-  "cluster_id": "p43443c92a4"
  },
  {
   "retailer": "panda",
@@ -10939,8 +11712,11 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281020174880",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:clear protein",
-  "rank": 56,
+  "rank": 55,
   "currency": "SAR",
   "extra": {
    "category": "Coffee"
@@ -10958,7 +11734,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein"
   ],
@@ -10981,8 +11757,11 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281020174900",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:clear protein",
-  "rank": 57,
+  "rank": 56,
   "currency": "SAR",
   "extra": {
    "category": "Coffee"
@@ -11001,7 +11780,7 @@
    "coffee"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:clear protein"
   ],
@@ -11024,6 +11803,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018154540",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 2,
   "currency": "SAR",
@@ -11043,7 +11825,7 @@
    "chocolate"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -11066,6 +11848,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018154740",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 3,
   "currency": "SAR",
@@ -11085,7 +11870,7 @@
    "vanilla"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -11108,6 +11893,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018154640",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 4,
   "currency": "SAR",
@@ -11127,7 +11915,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -11150,6 +11938,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018154840",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 16,
   "currency": "SAR",
@@ -11169,7 +11960,7 @@
    "plain"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -11192,6 +11983,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281018127040",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:protein milk",
   "rank": 17,
   "currency": "SAR",
@@ -11211,7 +12005,7 @@
    "date"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:protein milk"
   ],
@@ -11234,6 +12028,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5061013945650",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:monster energy",
   "rank": 0,
   "currency": "SAR",
@@ -11251,10 +12048,9 @@
   "per_100ml": 2.1,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
-   "search:electrolyte drink",
    "search:hydration drink",
    "search:energy drink",
    "search:monster energy"
@@ -11278,6 +12074,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281100517150",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:monster energy",
   "rank": 3,
   "currency": "SAR",
@@ -11295,7 +12094,7 @@
   "per_100ml": 1.7,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:sports drink",
    "search:electrolyte drink",
@@ -11322,6 +12121,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "012000069250",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:energy drink",
   "rank": 18,
   "currency": "SAR",
@@ -11339,11 +12141,9 @@
   "per_100ml": 2.08,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
-   "search:sports drink",
    "search:electrolyte drink",
-   "search:hydration drink",
    "search:energy drink",
    "search:monster energy"
   ],
@@ -11366,6 +12166,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9001372251320",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:energy drink",
   "rank": 2,
   "currency": "SAR",
@@ -11383,9 +12186,8 @@
   "per_100ml": 3.7,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
-   "search:sports drink",
    "search:electrolyte drink",
    "search:energy drink",
    "search:monster energy",
@@ -11410,6 +12212,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281103708190",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:monster energy",
   "rank": 5,
   "currency": "SAR",
@@ -11427,9 +12232,8 @@
   "per_100ml": 0.8,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
-   "search:sports drink",
    "search:electrolyte drink",
    "search:energy drink",
    "search:monster energy"
@@ -11453,6 +12257,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "0120000557820",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:gatorade",
   "rank": 0,
   "currency": "SAR",
@@ -11472,7 +12279,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -11495,6 +12302,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "012000055790",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:gatorade",
   "rank": 1,
   "currency": "SAR",
@@ -11514,7 +12324,7 @@
    "fruitpunch"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -11537,6 +12347,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "012000056120",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:gatorade",
   "rank": 2,
   "currency": "SAR",
@@ -11556,7 +12369,7 @@
    "fruitpunch"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -11579,6 +12392,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "120000561160",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:gatorade",
   "rank": 3,
   "currency": "SAR",
@@ -11598,7 +12414,7 @@
    "lemonlime"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -11621,6 +12437,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "0120000557750",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:gatorade",
   "rank": 4,
   "currency": "SAR",
@@ -11640,7 +12459,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -11663,6 +12482,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "120000561090",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:gatorade",
   "rank": 5,
   "currency": "SAR",
@@ -11682,7 +12504,7 @@
    "blueraspberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:gatorade"
   ],
@@ -11705,6 +12527,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9002490267040",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:energy drink",
   "rank": 0,
   "currency": "SAR",
@@ -11724,7 +12549,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -11749,8 +12574,11 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "900844200610",
-  "source": "search:energy drink",
-  "rank": 1,
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
+  "source": "search:power horse",
+  "rank": 0,
   "currency": "SAR",
   "extra": {
    "category": "Energy Drinks"
@@ -11769,7 +12597,7 @@
    "power"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -11794,6 +12622,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281103690100",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:energy drink",
   "rank": 3,
   "currency": "SAR",
@@ -11811,7 +12642,7 @@
   "per_100ml": 1.6,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -11835,6 +12666,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9008442000080",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:power horse",
   "rank": 3,
   "currency": "SAR",
@@ -11854,7 +12688,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -11879,6 +12713,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9002490200230",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:energy drink",
   "rank": 5,
   "currency": "SAR",
@@ -11898,7 +12735,7 @@
    "sugarfree"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -11923,6 +12760,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9008442006430",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:power horse",
   "rank": 4,
   "currency": "SAR",
@@ -11942,7 +12782,7 @@
    "zero"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -11967,6 +12807,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281058179830",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:code red",
   "rank": 1,
   "currency": "SAR",
@@ -11984,7 +12827,7 @@
   "per_100ml": 3.11,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -12009,6 +12852,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5061013944110",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:monster energy",
   "rank": 2,
   "currency": "SAR",
@@ -12029,7 +12875,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -12053,6 +12899,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "5061013945680",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:monster energy",
   "rank": 1,
   "currency": "SAR",
@@ -12072,7 +12921,7 @@
    "mangoloco"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy"
@@ -12096,6 +12945,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9002490206400",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:red bull",
   "rank": 0,
   "currency": "SAR",
@@ -12113,7 +12965,7 @@
   "per_100ml": 5.0,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -12138,6 +12990,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90457420",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:red bull",
   "rank": 4,
   "currency": "SAR",
@@ -12157,7 +13012,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -12182,6 +13037,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9002490275540",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:red bull",
   "rank": 8,
   "currency": "SAR",
@@ -12201,7 +13059,7 @@
    "watermelon"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -12226,6 +13084,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6281058107980",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:code red",
   "rank": 0,
   "currency": "SAR",
@@ -12245,7 +13106,7 @@
    "pink"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:monster energy",
@@ -12270,6 +13131,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90162600",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:red bull",
   "rank": 1,
   "currency": "SAR",
@@ -12287,7 +13151,7 @@
   "per_100ml": 3.6,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -12312,6 +13176,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "90162800",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:red bull",
   "rank": 3,
   "currency": "SAR",
@@ -12329,7 +13196,7 @@
   "per_100ml": 3.6,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink",
    "search:red bull",
@@ -12354,6 +13221,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "6287034100170",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:energy drink",
   "rank": 21,
   "currency": "SAR",
@@ -12371,7 +13241,7 @@
   "per_100ml": 1.2,
   "variant": [],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:energy drink"
   ],
@@ -12394,6 +13264,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9002490270340",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:red bull",
   "rank": 2,
   "currency": "SAR",
@@ -12414,7 +13287,7 @@
    "blueberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:red bull"
   ],
@@ -12437,6 +13310,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9002490285990",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:red bull",
   "rank": 5,
   "currency": "SAR",
@@ -12456,7 +13332,7 @@
    "strawberry"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:red bull"
   ],
@@ -12479,6 +13355,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9002490270360",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:red bull",
   "rank": 6,
   "currency": "SAR",
@@ -12500,7 +13379,7 @@
    "white"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:red bull"
   ],
@@ -12523,8 +13402,11 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "012000063640",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:code red",
-  "rank": 46,
+  "rank": 45,
   "currency": "SAR",
   "extra": {
    "category": "Carbonated Drinks"
@@ -12542,7 +13424,7 @@
    "red"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:red bull",
    "search:code red"
@@ -12566,8 +13448,11 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9008442000450",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:power horse",
-  "rank": 0,
+  "rank": 1,
   "currency": "SAR",
   "extra": {
    "category": "Energy Drinks"
@@ -12585,7 +13470,7 @@
    "redrush"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:power horse"
   ],
@@ -12608,6 +13493,9 @@
   "ready_to_drink": false,
   "sales_7d": null,
   "barcode": "9008442006420",
+  "stores_total": null,
+  "stores_in_stock": null,
+  "units": null,
   "source": "search:power horse",
   "rank": 2,
   "currency": "SAR",
@@ -12627,7 +13515,7 @@
    "redrush"
   ],
   "protein_g": null,
-  "scraped_at": "2026-12-23T06:02:56+00:00",
+  "scraped_at": "2026-12-23T07:42:12+00:00",
   "sources": [
    "search:power horse"
   ],
