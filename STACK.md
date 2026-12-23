@@ -28,7 +28,7 @@ product cards, not the visual markup:
 | Carrefour KSA | the product records Next.js streams into category and search pages |
 | Nahdi | the product search JSON behind Nahdi's search box |
 | LuLu KSA | the result cards on server-rendered search pages |
-| Danube | the Algolia product search behind danube.sa, incl. units sold in the last 7 days |
+| Danube | the Algolia product search behind danube.sa (it also has a 7-day purchases field; it read 0 for every drink on 23 Dec 2026, so it does not move the ranking yet) |
 | Tamimi Markets | the Constructor.io product search behind tamimimarkets.com, incl. barcodes |
 | Panda | the product records Next.js streams into panda.sa search pages, incl. barcodes |
 

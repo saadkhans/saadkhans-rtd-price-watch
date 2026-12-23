@@ -260,7 +260,7 @@ _PHRASES = [
     (r"lactose[- ]free", " lactosefree "),
     (r"lemon[- ]lime", " lemonlime "),
     (r"fruit punch", " fruitpunch "),
-    (r"blue raspberry|cool blue", " blueraspberry "),
+    (r"cool blue raspberry|blue raspberry|cool blue|blue razz", " blueraspberry "),
     (r"mixed berr(?:y|ies)|berry blast|very berry", " mixedberry "),
     (r"passion ?fruit", " passionfruit "),
     (r"peanut butter", " peanutbutter "),

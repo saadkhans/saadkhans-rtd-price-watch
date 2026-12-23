@@ -163,3 +163,8 @@ def test_star_packs(title, ml, pack):
 ])
 def test_live_supermarket_titles(title, brand, segment):
     assert classify(title, brand) == segment
+
+
+def test_blue_raspberry_names_match():
+    a = variant_key("Gatorade Sports Drink Cool Blue Raspberry 495ml")
+    assert a == variant_key("Gatorade Blue Raspberry 495ml") == variant_key("Gatorade Cool Blue 495ml") == ("blueraspberry",)
