@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-23T07:45:05+00:00",
+ "finished_at": "2026-12-23T08:03:28+00:00",
  "date": "2026-12-23",
  "retailers": {
   "noon": {
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 71,
+   "seconds": 73,
    "tracked": 86
   },
   "tamimi": {
@@ -112,7 +112,7 @@
     "search:aquatein": 13,
     "search:aqualytes": 20
    },
-   "seconds": 62,
+   "seconds": 63,
    "tracked": 75
   },
   "panda": {
@@ -143,7 +143,7 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 95,
+   "seconds": 113,
    "tracked": 54
   }
  },
