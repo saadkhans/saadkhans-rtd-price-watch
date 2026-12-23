@@ -1,0 +1,43 @@
+{
+ "at": "2026-12-23T05:42:56.216360+00:00",
+ "sites": {
+  "danube": {
+   "home": "https://danube.sa/en",
+   "home_status": 200,
+   "home_blocked": false,
+   "home_title": "Danube - Danube",
+   "data_status": 0,
+   "data_bytes": 26,
+   "data_has_products": false,
+   "data_blocked": false,
+   "data_head": "TypeError: Failed to fetch"
+  },
+  "tamimi": {
+   "home": "https://www.tamimimarkets.com/",
+   "home_status": 200,
+   "home_blocked": false,
+   "home_title": "Tamimi Markets Online \u2013 Supermarket Delivery , Click & Collect in KSA",
+   "data_status": 0,
+   "data_bytes": 26,
+   "data_has_products": false,
+   "data_blocked": false,
+   "data_head": "TypeError: Failed to fetch"
+  },
+  "panda": {
+   "home": "https://www.panda.sa/en",
+   "home_status": 200,
+   "home_blocked": false,
+   "home_title": "Panda KSA - Supermarket Deals & Online Shopping",
+   "data_status": 200,
+   "data_bytes": 206559,
+   "data_has_products": true,
+   "data_blocked": false
+  },
+  "aldawaa": {
+   "home": "https://www.al-dawaa.com/en/",
+   "home_status": 403,
+   "home_blocked": true,
+   "home_title": "Attention Required! | Cloudflare"
+  }
+ }
+}
