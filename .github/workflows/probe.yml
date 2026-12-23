@@ -1,0 +1,30 @@
+name: Probe retailers
+# Checks once whether new retailers can be reached from GitHub's servers.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["tools/probe.py", ".github/workflows/probe.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12", cache: pip}
+      - run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - run: python -m tools.probe
+      - name: Commit result
+        run: |
+          git config user.name "rtd-price-watch bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/probe
+          git diff --cached --quiet && exit 0
+          git commit -m "Probe retailers"
+          git pull --rebase --autostash
+          git push
