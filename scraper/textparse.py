@@ -233,6 +233,8 @@ def classify(title: str, retailer_brand: str | None = None, ready_to_drink: bool
     if _KW["protein"].search(t):
         if re.search(r"\bwater\b", t) and not re.search(r"\b(milk|shake|laban|latte|coffee)\b", t):
             return "protein_water"
+        if hint == "protein_water":
+            return "protein_water"   # "Protein2O Protein Isolate Hydration Drink"
         return "protein_shake"
     if _KW["energy"].search(t) or hint == "energy":
         if brand and brand.name == "Prime" and not re.search(r"\benergy\b", t):

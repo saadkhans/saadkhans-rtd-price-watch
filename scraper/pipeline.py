@@ -104,13 +104,36 @@ class Catalog:
         ml = int(round(o["unit_ml"])) if o.get("unit_ml") else 0
         return "|".join([slug(o["brand"]), o["segment"], str(ml), str(o["pack"]), "+".join(o["variant"])])
 
+    @staticmethod
+    def norm_barcode(code) -> str | None:
+        digits = re.sub(r"\D", "", str(code or "")).lstrip("0")
+        return digits if len(digits) >= 8 else None
+
+    @staticmethod
+    def _same_size(c: dict, o: dict) -> bool:
+        if c.get("pack") != o.get("pack"):
+            return False
+        a, b = c.get("unit_ml"), o.get("unit_ml")
+        return not a or not b or abs(a - b) <= 0.05 * max(a, b)
+
     def assign(self, o: dict, today: str) -> str:
+        """Same listing as before -> same product. Otherwise the same barcode
+        seen at another retailer -> that product. Otherwise brand, segment,
+        volume, pack and flavour decide."""
         listings, clusters = self.data["listings"], self.data["clusters"]
+        barcodes = self.data.setdefault("barcodes", {})
+        bc = self.norm_barcode(o.get("barcode"))
         cid = listings.get(o["key"])
         if cid is None or cid not in clusters:
-            sig = self.signature(o)
-            cid = "p" + hashlib.sha1(sig.encode()).hexdigest()[:10]
+            cid = barcodes.get(bc) if bc else None
+            if cid in clusters and not self._same_size(clusters[cid], o):
+                cid = None   # a multipack sold under the single bottle's barcode
+            if cid is None or cid not in clusters:
+                sig = self.signature(o)
+                cid = "p" + hashlib.sha1(sig.encode()).hexdigest()[:10]
             listings[o["key"]] = cid
+        if bc:
+            barcodes.setdefault(bc, cid)
         c = clusters.setdefault(cid, {
             "signature": self.signature(o), "brand": o["brand"], "segment": o["segment"],
             "unit_ml": o["unit_ml"], "pack": o["pack"], "variant": o["variant"],
@@ -134,7 +157,8 @@ def score(offers: list[dict]) -> float:
     position on each retailer's own ranking (top = 1.0, 40th or lower = 0)
     + 1 for every extra retailer that stocks it
     + 2 if a retailer badges it as a best seller
-    + 0.5 x log10(review count)"""
+    + 0.5 x log10(review count)
+    + 0.75 x log10(units sold in 7 days, where a retailer publishes it)"""
     per_retailer: dict[str, float] = {}
     for o in offers:
         s = max(0.0, 1.0 - o["rank"] / 40.0)
@@ -143,6 +167,8 @@ def score(offers: list[dict]) -> float:
     total = sum(per_retailer.values()) + 1.0 * (len(per_retailer) - 1)
     total += 2.0 if any(o.get("is_bestseller") for o in offers) else 0.0
     total += 0.5 * math.log10(1 + reviews)
+    sold = max((o.get("sales_7d") or 0) for o in offers)
+    total += 0.75 * math.log10(1 + sold)
     return round(total, 3)
 
 

@@ -87,3 +87,31 @@ retailers:
       - code red
       - power horse
       - aquatein
+
+  danube:
+    name: Danube
+    enabled: true
+    origin: https://danube.sa/en
+    # Danube's own search (Algolia). Its public search-only key is in the
+    # adapter; override app_id / api_key / index / tenant_id here if it changes.
+
+  tamimi:
+    name: Tamimi Markets
+    enabled: true
+    origin: https://www.tamimimarkets.com/
+    store: V152          # prices and stock of the store a guest sees
+
+  panda:
+    name: Panda
+    enabled: true
+    origin: https://www.panda.sa/en
+    max_pages: 2         # 30 results a page
+
+# Checked 23 Dec 2026 and left out:
+#   Al Dawaa      blocked by Cloudflare from GitHub's servers (like LuLu)
+#   Othaim        no web shop (weekly brochure images; sells online via Amazon.sa and its app)
+#   Farm          no web shop (FarmGO app only)
+#   Nana          no web shop (app only)
+#   BinDawood     site did not load
+#   Manuel        domain no longer in use
+#   Amazon.sa     not tracked

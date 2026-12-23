@@ -13,7 +13,9 @@ Segments tracked first (config/landscape.yml):
 - Electrolyte and sports drinks: against Aqualytes
 - Energy drinks: price context
 
-Retailers (config/retailers.yml): noon, Carrefour KSA, Nahdi, LuLu KSA.
+Retailers (config/retailers.yml): Nahdi, Danube, Tamimi Markets and Panda are read every day.
+noon, Carrefour KSA and LuLu KSA refuse automated visits from GitHub's servers, so they are
+logged as blocked and skipped. Othaim, Farm and Nana have no web shop; Al Dawaa blocks too.
 
 ## How it runs
 

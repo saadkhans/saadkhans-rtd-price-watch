@@ -19,6 +19,30 @@ class RunStats:
     sources: dict = field(default_factory=dict)   # source -> offers found
 
 
+def json_array_after(text: str, key: str):
+    """Decode the JSON array that follows `"key":[` in a larger text (used on
+    Next.js page payloads). Returns None if the key is not there."""
+    start = text.find(f'"{key}":[')
+    if start < 0:
+        return None
+    i = start + len(key) + 3
+    depth, j = 0, i
+    while j < len(text):
+        c = text[j]
+        if c == '"':
+            j += 1
+            while text[j] != '"':
+                j += 2 if text[j] == "\\" else 1
+        elif c == "[":
+            depth += 1
+        elif c == "]":
+            depth -= 1
+            if depth == 0:
+                return json.loads(text[i:j + 1])
+        j += 1
+    return None
+
+
 class Adapter:
     id: str = ""
 

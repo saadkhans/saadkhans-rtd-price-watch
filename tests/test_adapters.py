@@ -67,3 +67,44 @@ def test_lulu():
     assert white.price == 39.95 and white.was_price == 49.40
     assert classify(white.name) == "energy"
     assert classify(offers[2].name) is None
+
+
+def test_danube():
+    from scraper.adapters.danube import parse_search
+    offers, pages = parse_search(json.loads((FX / "danube_search.json").read_text()), "search:gatorade")
+    assert pages == 1 and len(offers) == 3
+    bar, mixed, lemon = offers
+    assert classify(bar.name) is None                       # protein bar, 80 g
+    assert mixed.name == "Gatorade Sports Drink Mixed Fruit Flavoured 495ml"
+    assert mixed.price == 5.25 and mixed.was_price == 6
+    assert mixed.url == "https://danube.sa/en/products/gatorade-sports-drink-mixed-fruit-flavoured-495ml"
+    assert mixed.sales_7d == 37 and mixed.barcode == "012000055799"
+    assert classify(mixed.name, mixed.brand_raw) == "hydration"
+    assert lemon.in_stock is False and lemon.barcode == "012000055782"
+
+
+def test_tamimi():
+    from scraper.adapters.tamimi import parse_search
+    offers, pages = parse_search(json.loads((FX / "tamimi_search.json").read_text()), "search:energy drink", "V152")
+    assert pages == 1 and len(offers) == 4
+    code_red, loco, p2o, green = offers
+    assert code_red.name == "Code Red Energy Drink Zero 240ml" and code_red.price == 5.5 and code_red.was_price is None
+    assert loco.price == 8.5 and loco.was_price == 9.95
+    assert loco.url == "https://www.tamimimarkets.com/products/mango-loco-energy-drink-430274"
+    assert loco.barcode == "5061013945684"
+    assert classify(p2o.name, p2o.brand_raw) == "protein_water"     # Protein2O hydration drink
+    assert green.in_stock is False
+    assert classify(green.name, green.brand_raw) == "energy"
+
+
+def test_panda():
+    from scraper.adapters.panda import parse_listing
+    offers, pages = parse_listing((FX / "panda_search.html").read_text(), "search:power horse")
+    assert pages == 2 and len(offers) == 3
+    single, four, gator = offers
+    assert single.url == "https://www.panda.sa/en/p/power-horse-red-rush-250ml-158464"
+    assert single.price == 9.25 and single.was_price is None and single.in_stock
+    assert four.price == 32.5 and four.was_price == 36.0
+    assert gator.name == "Gatorade Lemon Lime 495ml" and gator.in_stock is False
+    assert gator.barcode == "0120000557820"
+    assert classify(four.name, four.brand_raw) == "energy"

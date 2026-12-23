@@ -21,6 +21,8 @@ class Offer:
     rating_count: int | None = None
     is_bestseller: bool = False      # retailer's own best-seller badge
     ready_to_drink: bool = False     # retailer says "ready to drink"
+    sales_7d: int | None = None      # units sold in the last 7 days, where the retailer shows it
+    barcode: str | None = None       # EAN/UPC, where the retailer shows it
     source: str = ""                 # query or category that found it
     rank: int = 0                    # position in that result list (0 = top)
     currency: str = "SAR"

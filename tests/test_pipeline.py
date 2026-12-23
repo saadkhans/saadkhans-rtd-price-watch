@@ -77,3 +77,14 @@ def test_ids_are_stable_and_blocked_retailer_is_carried_over(tmp_data):
     assert {o["key"]: o["cluster_id"] for o in second} == first
     assert all(o.get("stale") for o in second if o["retailer"] == "carrefour")
     assert any(o["retailer"] == "carrefour" for o in second)
+
+
+def test_barcode_links_listings_with_different_titles(tmp_data):
+    cat = pipeline.Catalog()
+    base = dict(brand="Gatorade", segment="hydration", unit_ml=495.0, pack=1, variant=[], title="x")
+    a = dict(base, key="danube:1", retailer="danube", barcode="012000055782", variant=["lemonlime"])
+    b = dict(base, key="panda:2", retailer="panda", barcode="12000055782")          # no flavour in its title
+    c = dict(base, key="panda:3", retailer="panda", barcode="12000055782", pack=12)  # 12-pack, same barcode
+    ca, cb, cc = (cat.assign(o, "2026-12-23") for o in (a, b, c))
+    assert ca == cb
+    assert cc != ca

@@ -105,6 +105,26 @@ class BrowserSession:
             raise Blocked(f"{url} answered {r.status}: {r.text[:300]!r}")
         return r
 
+    async def api(self, url: str, method: str = "GET", body: str | None = None,
+                  headers: dict | None = None) -> Response:
+        """Call a retailer's search provider (Algolia, Constructor) from the
+        browser session itself. Used only after the retailer's own home page
+        has loaded without a block; the page's cross-site rules would
+        otherwise stop these calls in a headless browser."""
+        await self._pause()
+        kw = {"headers": headers or {}, "timeout": 60000}
+        if body is not None:
+            kw["data"] = body
+        req = self.context.request
+        resp = await (req.post(url, **kw) if method == "POST" else req.get(url, **kw))
+        text = await resp.text()
+        self._last = time.monotonic()
+        self.requests += 1
+        r = Response(resp.status, resp.url, text)
+        if looks_blocked(r.status, r.text):
+            raise Blocked(f"{url} answered {r.status}: {r.text[:300]!r}")
+        return r
+
     async def resource_urls(self, url: str, pattern: str) -> list[str]:
         """Open a page and list the requests it made that contain `pattern`
         (used to rediscover an endpoint after a site redeploy)."""
