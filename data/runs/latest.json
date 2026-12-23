@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-23T05:53:34+00:00",
+ "finished_at": "2026-12-23T05:56:27+00:00",
  "date": "2026-12-23",
  "retailers": {
   "noon": {
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 49,
+   "seconds": 50,
    "tracked": 83
   },
   "lulu": {
@@ -50,7 +50,7 @@
     "home page answered 403: '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>Attention Required! | Cloudflare</title>\\n<meta charset=\"UTF-8\">\\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\">\\n<meta name=\"robots\" content=\"noindex'"
    ],
    "sources": {},
-   "seconds": 5,
+   "seconds": 4,
    "tracked": 0
   },
   "danube": {
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 71,
+   "seconds": 69,
    "tracked": 86
   },
   "tamimi": {
@@ -112,7 +112,7 @@
     "search:aquatein": 13,
     "search:aqualytes": 20
    },
-   "seconds": 67,
+   "seconds": 66,
    "tracked": 75
   },
   "panda": {
@@ -143,7 +143,7 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 109,
+   "seconds": 101,
    "tracked": 54
   }
  },
