@@ -88,3 +88,12 @@ def test_barcode_links_listings_with_different_titles(tmp_data):
     ca, cb, cc = (cat.assign(o, "2026-12-23") for o in (a, b, c))
     assert ca == cb
     assert cc != ca
+
+
+def test_listing_moves_when_its_pack_is_read_differently(tmp_data):
+    cat = pipeline.Catalog()
+    o = dict(key="danube:9", retailer="danube", brand="Red Bull", segment="energy", unit_ml=250.0,
+             pack=1, variant=[], title="Red Bull Energy Drink 24*250ml")
+    first = cat.assign(o, "2026-12-23")
+    second = cat.assign(dict(o, pack=24), "2026-12-24")
+    assert first != second and cat.data["clusters"][second]["pack"] == 24

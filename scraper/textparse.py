@@ -43,7 +43,7 @@ _SIZE_RE = re.compile(rf"(?<![\d.]){_NUM}\s*({_UNIT})(?![a-z])")
 
 _PACK_RES = [
     # "12 x 500 ml", "6 x 1.5 litres", "4 x 250ml"
-    re.compile(rf"(?<![\d.])(\d{{1,3}})\s*x\s*{_NUM}\s*({_UNIT})(?![a-z])"),
+    re.compile(rf"(?<![\d.])(\d{{1,3}})\s*[x*]\s*{_NUM}\s*({_UNIT})(?![a-z])"),
     # "250ml x 4", "185ml x 30", "500 ml x 12 pcs"
     re.compile(rf"{_NUM}\s*{_UNIT}\s*[x*]\s*(\d{{1,3}})(?![\d.])"),
     # "Shake Banana 10 - 330 ml" (Nahdi style)
@@ -187,7 +187,10 @@ _WEIGHT = re.compile(rf"(?<![\d.]){_NUM}\s*(g|gm|gms|grams?|kg|kgs|lbs?)\b")
 _RTD_WORDS = re.compile(r"\b(ready[- ]to[- ]drink|rtd)\b")
 _ACCESSORY = re.compile(
     r"\b(shaker|tumbler|flask|infuser|stainless|insulated|bpa|tritan|sipper|lid|straws?|jug|"
-    r"water bottle with|motivational|thermos|cooler bag|bottle holder|cup holder|mug)\b"
+    r"water bottle with|motivational|thermos|cooler bag|bottle holder|cup holder|mug|"
+    # personal care and appliances that share a drink brand's name
+    r"shampoo|conditioner|facial|face wash|cleanser|lotion|soap|deodorant|body wash|"
+    r"blender|juicer|processor|coffee maker|kettle|mixer|\d+\s?w)\b"
 )
 _KW = {
     "protein_water": re.compile(r"\b(protein water|clear protein|clear whey|protein[- ]infused water|sparkling protein|protein soda|protein2o|protein 2o|hydration protein|protein hydration)\b"),
@@ -223,8 +226,9 @@ def classify(title: str, retailer_brand: str | None = None, ready_to_drink: bool
         # and not when it is sold by weight ("700 gm", "2 kg" = powder)
         if not drinkish or _NOT_DRINK.search(t):
             return None
-        if not rtd and any(_grams(m) >= 100 for m in _WEIGHT.finditer(t)):
-            return None
+        if not rtd and any(not re.match(r"\s*(?:of\s+)?(?:whey\s+)?(?:protein|بروتين)", t[m.end():])
+                           for m in _WEIGHT.finditer(t)):
+            return None   # "Iced Coffee 33g", "Shake 700 gm": sold by weight
     elif not (drinkish or hint):
         return None  # "Turtle Food Stick 250 ml, Protein-Rich"
 

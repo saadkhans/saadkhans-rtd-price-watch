@@ -137,3 +137,29 @@ def test_classify_live_nahdi_titles(title, rtd, segment):
 def test_dash_pack():
     assert parse_size("U Fit 25g High Protein Shake Banana 10 - 330 ml") == (330, 10)
     assert parse_size("Leolyte 4X237 Ml") == (237, 4)
+
+
+@pytest.mark.parametrize("title,ml,pack", [
+    # live Danube titles, 23 Dec 2026
+    ("Code Red Energy Drink 6*200ml", 200, 6),
+    ("Red Bull Energy Drink 24*250ml", 250, 24),
+    ("Almarai Protein Milk Lacto-Free Low Fat 2*400 ml", 400, 2),
+    ("Code Red Energy Drink Mojito 240ml X 6", 240, 6),
+])
+def test_star_packs(title, ml, pack):
+    assert parse_size(title) == (ml, pack)
+
+
+@pytest.mark.parametrize("title,brand,segment", [
+    ("Clear Men's Anti Dandruff Shampoo Red Bull Scalp Maxcharge 400ml", None, None),
+    ("Herbal Essences Bio:Renew Hydrate Coconut Milk Shampoo, 400 ml", None, None),
+    ("Prime Blender, 2 speeds & pulse with 2 Mills, power 400W, 1.5 L, White", "Prime", None),
+    ("Prime Citrus Juicer 25W, 500ml, motor reverse option", "Prime", None),
+    ("Yoko Facial Foam Milk Protein 100ml", None, None),
+    ("Bite & More Protein Iced Coffee Caramel Macchiato 33g", None, None),
+    ("Nada Power Milk Chocolate 40g Protein 425ml", "Nada", "protein_shake"),
+    ("Grenade Protein Shake Cookies and Cream 330ml", "Grenade", "protein_shake"),
+    ("Arla Protein Chocolate Shake 250ml", "Arla", "protein_shake"),
+])
+def test_live_supermarket_titles(title, brand, segment):
+    assert classify(title, brand) == segment
