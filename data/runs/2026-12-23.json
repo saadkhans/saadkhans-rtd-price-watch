@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-23T07:42:13+00:00",
+ "finished_at": "2026-12-23T07:45:05+00:00",
  "date": "2026-12-23",
  "retailers": {
   "noon": {
@@ -21,7 +21,7 @@
     "site refused the connection (Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.carrefourksa.com/mafsau/en/)"
    ],
    "sources": {},
-   "seconds": 20,
+   "seconds": 21,
    "tracked": 0
   },
   "nahdi": {
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 48,
+   "seconds": 49,
    "tracked": 83
   },
   "lulu": {
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 74,
+   "seconds": 71,
    "tracked": 86
   },
   "tamimi": {
@@ -112,7 +112,7 @@
     "search:aquatein": 13,
     "search:aqualytes": 20
    },
-   "seconds": 63,
+   "seconds": 62,
    "tracked": 75
   },
   "panda": {
@@ -143,7 +143,7 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 104,
+   "seconds": 95,
    "tracked": 54
   }
  },
