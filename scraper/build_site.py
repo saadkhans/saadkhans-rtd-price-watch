@@ -46,9 +46,15 @@ def build() -> dict:
     run_path = DATA / "runs" / "latest.json"
     run = json.loads(run_path.read_text(encoding="utf-8")) if run_path.exists() else {}
 
-    # daily lowest price per product, last 90 days
+    # daily lowest price per product, last 90 days. History rows are joined
+    # to products through each listing's current product id, so a catalog
+    # rebuild never loses history.
+    catalog_path = DATA / "catalog.json"
+    listing_to_product = (json.loads(catalog_path.read_text(encoding="utf-8")).get("listings", {})
+                          if catalog_path.exists() else {})
     series: dict[str, dict[str, float]] = defaultdict(dict)
     for r in read_history(90):
+        r["cluster_id"] = listing_to_product.get(f'{r["retailer"]}:{r["product_id"]}', r["cluster_id"])
         try:
             p = float(r["price"])
         except (TypeError, ValueError):
