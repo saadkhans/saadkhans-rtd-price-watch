@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T05:42:56.216360+00:00",
+ "at": "2026-12-23T05:44:24.859568+00:00",
  "sites": {
   "danube": {
    "home": "https://danube.sa/en",
@@ -10,7 +10,9 @@
    "data_bytes": 26,
    "data_has_products": false,
    "data_blocked": false,
-   "data_head": "TypeError: Failed to fetch"
+   "data_head": "TypeError: Failed to fetch",
+   "api_status": 200,
+   "api_has_products": true
   },
   "tamimi": {
    "home": "https://www.tamimimarkets.com/",
@@ -21,23 +23,9 @@
    "data_bytes": 26,
    "data_has_products": false,
    "data_blocked": false,
-   "data_head": "TypeError: Failed to fetch"
-  },
-  "panda": {
-   "home": "https://www.panda.sa/en",
-   "home_status": 200,
-   "home_blocked": false,
-   "home_title": "Panda KSA - Supermarket Deals & Online Shopping",
-   "data_status": 200,
-   "data_bytes": 206559,
-   "data_has_products": true,
-   "data_blocked": false
-  },
-  "aldawaa": {
-   "home": "https://www.al-dawaa.com/en/",
-   "home_status": 403,
-   "home_blocked": true,
-   "home_title": "Attention Required! | Cloudflare"
+   "data_head": "TypeError: Failed to fetch",
+   "api_status": 200,
+   "api_has_products": true
   }
  }
 }
