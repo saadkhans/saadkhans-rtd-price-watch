@@ -32,10 +32,10 @@ def _set_stock(o: Offer, stock: dict) -> None:
 
 
 def drop_mirror_stores(offers: list[Offer], min_items: int = 20) -> list[str]:
-    """Some Tamimi store codes report exactly the same units as another code
-    for every item (V108 = V101 and V555 = V511 when this was written): the
-    same stock listed twice. Count each such pair once. Returns the codes
-    dropped."""
+    """Some Tamimi store codes report the same units as another code for
+    nearly every item (V555 = V511 on 73 of 75 items when this was written):
+    the same stock listed twice, read a moment apart. Count each such pair
+    once. Returns the codes dropped."""
     items = {o.product_id: o for o in offers if o.store_units}
     if len(items) < min_items:
         return []
@@ -48,7 +48,8 @@ def drop_mirror_stores(offers: list[Offer], min_items: int = 20) -> list[str]:
             if b in dropped:
                 continue
             both = [o for o in items.values() if a in o.store_units and b in o.store_units]
-            if len(both) >= min_items and all(o.store_units[a] == o.store_units[b] for o in both) \
+            same = sum(o.store_units[a] == o.store_units[b] for o in both)
+            if len(both) >= min_items and same >= 0.95 * len(both) \
                     and len({o.store_units[a] for o in both}) > 3:
                 dropped.append(b)
     if dropped:

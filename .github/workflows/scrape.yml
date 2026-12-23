@@ -53,7 +53,7 @@ jobs:
         run: |
           git config user.name "rtd-price-watch bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data docs/data.json docs/latest.csv
+          git add data docs/data.json docs/latest.csv docs/stock.csv
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Prices $(date -u +%Y-%m-%d)"
           git pull --rebase --autostash

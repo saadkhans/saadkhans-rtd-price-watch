@@ -142,3 +142,17 @@ def test_tamimi_duplicate_store_codes_count_once():
     assert drop_mirror_stores(offers) == ["V108"]
     assert offers[5].stores_total == 3 and offers[5].units == 15 + 36 + 35
     assert drop_mirror_stores(offers[:5]) == []     # too few items to tell
+
+
+def test_tamimi_near_identical_store_codes_count_once():
+    from scraper.adapters.tamimi import _set_stock, drop_mirror_stores
+    from scraper.models import Offer
+    offers = []
+    for i in range(40):
+        o = Offer(retailer="tamimi", product_id=str(i), name=f"Drink {i}", price=5.0, url="")
+        # V555 copies V511 except on one item (read a moment later); V101 and V108 often agree but not mostly
+        _set_stock(o, {"V511": i * 5, "V555": i * 5 + (1 if i == 7 else 0),
+                       "V101": i * 2, "V108": i * 2 if i % 3 else i + 100})
+        offers.append(o)
+    assert drop_mirror_stores(offers) == ["V555"]
+    assert offers[3].stores_total == 3
