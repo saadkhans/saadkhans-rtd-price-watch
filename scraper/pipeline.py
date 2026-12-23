@@ -125,7 +125,8 @@ class Catalog:
         bc = self.norm_barcode(o.get("barcode"))
         cid = listings.get(o["key"])
         if cid in clusters and (clusters[cid].get("segment") != o["segment"]
-                                or not self._same_size(clusters[cid], o)):
+                                or not self._same_size(clusters[cid], o)
+                                or (not o.get("barcode") and clusters[cid].get("variant") != o["variant"])):
             cid = None   # the title is now read differently (better parsing): re-match it
         if cid is None or cid not in clusters:
             cid = barcodes.get(bc) if bc else None
