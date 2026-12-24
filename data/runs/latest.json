@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-24T10:31:13+00:00",
+ "finished_at": "2026-12-24T22:52:52+00:00",
  "date": "2026-12-24",
  "retailers": {
   "noon": {
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 48,
+   "seconds": 50,
    "tracked": 83
   },
   "lulu": {
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 72,
+   "seconds": 70,
    "tracked": 86
   },
   "tamimi": {
@@ -112,13 +112,13 @@
     "search:aquatein": 13,
     "search:aqualytes": 20
    },
-   "seconds": 66,
+   "seconds": 69,
    "tracked": 75
   },
   "panda": {
    "status": "ok",
    "requests": 34,
-   "offers": 776,
+   "offers": 775,
    "errors": [],
    "sources": {
     "search:protein water": 60,
@@ -133,7 +133,7 @@
     "search:hydration drink": 58,
     "search:gatorade": 6,
     "search:powerade": 0,
-    "search:prime hydration": 28,
+    "search:prime hydration": 27,
     "search:pedialyte": 0,
     "search:energy drink": 60,
     "search:red bull": 60,
@@ -143,10 +143,10 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 109,
-   "tracked": 53
+   "seconds": 100,
+   "tracked": 52
   }
  },
- "tracked_listings": 297,
+ "tracked_listings": 296,
  "products": 228
 }
