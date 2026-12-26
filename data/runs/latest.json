@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-26T10:09:50+00:00",
+ "finished_at": "2026-12-26T21:48:48+00:00",
  "date": "2026-12-26",
  "retailers": {
   "noon": {
@@ -14,41 +14,35 @@
    "tracked": 0
   },
   "carrefour": {
-   "status": "ok",
-   "requests": 10,
+   "status": "blocked",
+   "requests": 2,
    "offers": 0,
-   "errors": [],
-   "sources": {
-    "category:Protein milk": 0,
-    "category:Sports drinks": 0,
-    "category:Energy drinks": 0,
-    "search:protein shake": 0,
-    "search:electrolyte drink": 0,
-    "search:prime hydration": 0,
-    "search:powerade": 0,
-    "search:red bull": 0,
-    "search:aquatein": 0
-   },
-   "seconds": 27,
+   "errors": [
+    "site refused the connection (Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.carrefourksa.com/mafsau/en/)"
+   ],
+   "sources": {},
+   "seconds": 21,
    "tracked": 0
   },
   "nahdi": {
-   "status": "ok",
-   "requests": 16,
-   "offers": 412,
-   "errors": [],
+   "status": "partial",
+   "requests": 17,
+   "offers": 393,
+   "errors": [
+    "search:protein shake: ValueError: not JSON ('<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n</body>\\r\\n</html>')"
+   ],
    "sources": {
     "search:protein water": 66,
     "search:clear protein": 12,
     "search:protein drink": 72,
-    "search:protein shake": 52,
+    "search:protein shake": 33,
     "search:electrolyte": 69,
     "search:hydration drink": 62,
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 48,
-   "tracked": 83
+   "seconds": 62,
+   "tracked": 82
   },
   "lulu": {
    "status": "blocked",
@@ -64,7 +58,7 @@
   "danube": {
    "status": "ok",
    "requests": 25,
-   "offers": 354,
+   "offers": 355,
    "errors": [],
    "sources": {
     "search:protein water": 9,
@@ -81,7 +75,7 @@
     "search:powerade": 3,
     "search:prime hydration": 2,
     "search:pedialyte": 0,
-    "search:energy drink": 47,
+    "search:energy drink": 48,
     "search:red bull": 57,
     "search:monster energy": 4,
     "search:code red": 4,
@@ -89,13 +83,13 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 73,
+   "seconds": 67,
    "tracked": 86
   },
   "tamimi": {
    "status": "ok",
    "requests": 24,
-   "offers": 617,
+   "offers": 618,
    "errors": [],
    "sources": {
     "search:protein water": 20,
@@ -116,11 +110,11 @@
     "search:red bull": 20,
     "search:monster energy": 19,
     "search:code red": 19,
-    "search:power horse": 19,
+    "search:power horse": 20,
     "search:aquatein": 13,
     "search:aqualytes": 20
    },
-   "seconds": 65,
+   "seconds": 69,
    "tracked": 75
   },
   "panda": {
@@ -151,10 +145,10 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 105,
+   "seconds": 98,
    "tracked": 52
   }
  },
- "tracked_listings": 296,
- "products": 228
+ "tracked_listings": 295,
+ "products": 227
 }
