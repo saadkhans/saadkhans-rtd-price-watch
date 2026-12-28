@@ -1,6 +1,6 @@
 {
- "finished_at": "2026-12-27T22:21:06+00:00",
- "date": "2026-12-27",
+ "finished_at": "2026-12-28T11:43:02+00:00",
+ "date": "2026-12-28",
  "retailers": {
   "noon": {
    "status": "blocked",
@@ -21,16 +21,16 @@
     "site refused the connection (Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.carrefourksa.com/mafsau/en/)"
    ],
    "sources": {},
-   "seconds": 21,
+   "seconds": 22,
    "tracked": 0
   },
   "nahdi": {
    "status": "ok",
    "requests": 16,
-   "offers": 412,
+   "offers": 413,
    "errors": [],
    "sources": {
-    "search:protein water": 66,
+    "search:protein water": 67,
     "search:clear protein": 12,
     "search:protein drink": 72,
     "search:protein shake": 52,
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 46,
+   "seconds": 52,
    "tracked": 83
   },
   "lulu": {
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 65,
+   "seconds": 72,
    "tracked": 86
   },
   "tamimi": {
@@ -112,22 +112,22 @@
     "search:aquatein": 13,
     "search:aqualytes": 20
    },
-   "seconds": 66,
+   "seconds": 65,
    "tracked": 75
   },
   "panda": {
    "status": "ok",
    "requests": 34,
-   "offers": 772,
+   "offers": 775,
    "errors": [],
    "sources": {
     "search:protein water": 60,
     "search:clear protein": 60,
     "search:protein2o": 0,
-    "search:protein milk": 59,
+    "search:protein milk": 60,
     "search:protein shake": 0,
     "search:protein drink": 59,
-    "search:muscle milk": 59,
+    "search:muscle milk": 60,
     "search:sports drink": 58,
     "search:electrolyte drink": 58,
     "search:hydration drink": 58,
@@ -135,7 +135,7 @@
     "search:powerade": 0,
     "search:prime hydration": 27,
     "search:pedialyte": 0,
-    "search:energy drink": 59,
+    "search:energy drink": 60,
     "search:red bull": 60,
     "search:monster energy": 29,
     "search:code red": 60,
@@ -143,7 +143,7 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 106,
+   "seconds": 107,
    "tracked": 50
   }
  },
