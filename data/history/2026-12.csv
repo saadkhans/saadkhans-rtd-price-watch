@@ -2428,3 +2428,8 @@ date,retailer,product_id,cluster_id,segment,brand,title,price,was_price,per_100m
 2026-12-29,panda,153082,p1b344f5028,energy,Sting,Sting Red Sspet 250ml,1.5,,0.6,True,https://www.panda.sa/en/p/sting-red-sspet-250ml-153082
 2026-12-29,panda,158464,p697d32877a,energy,Power Horse,Power Horse Red Rush 250ml,9.25,,3.7,True,https://www.panda.sa/en/p/power-horse-red-rush-250ml-158464
 2026-12-29,panda,158465,p5176ae225f,energy,Power Horse,Power Horse Red Rush 4×250ml,32.5,,3.25,True,https://www.panda.sa/en/p/power-horse-red-rush-4x250ml-158465
+2026-12-29,tamimi,439009EA,pbb4473ba82,energy,Code Red,Code Red Energy Drink Mojito 240ml,5.5,,2.29,True,https://www.tamimimarkets.com/products/energy-drink-mojito-439009
+2026-12-29,tamimi,402692EA,pa5cefc6346,energy,Code Red,Code Red Energy Drink 275ml,10.95,,3.98,False,https://www.tamimimarkets.com/products/energy-drink-402692
+2026-12-29,danube,64919,pd975147080,energy,Monster,Monster Energy Drink Mango Loco 500ml,9.99,,2.0,True,https://danube.sa/en/products/monster-energy-drink-mango-loco-500-ml
+2026-12-29,panda,164067,p43b48ff732,protein_shake,Nada,Nada Protein Milk Coffee 320ml,5.0,5.99,1.56,True,https://www.panda.sa/en/p/nada-protein-milk-coffee-320ml-164067
+2026-12-29,panda,166575,p317edda1cb,energy,Code Red,Code Red Energy Drink Zero Sugar 240ml,5.0,,2.08,True,https://www.panda.sa/en/p/code-red-energy-drink-zero-sugar-240ml-166575
