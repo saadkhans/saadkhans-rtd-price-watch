@@ -1,6 +1,6 @@
 {
- "finished_at": "2026-12-28T11:43:02+00:00",
- "date": "2026-12-28",
+ "finished_at": "2026-12-29T01:53:12+00:00",
+ "date": "2026-12-29",
  "retailers": {
   "noon": {
    "status": "blocked",
@@ -21,7 +21,7 @@
     "site refused the connection (Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.carrefourksa.com/mafsau/en/)"
    ],
    "sources": {},
-   "seconds": 22,
+   "seconds": 20,
    "tracked": 0
   },
   "nahdi": {
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 52,
+   "seconds": 47,
    "tracked": 83
   },
   "lulu": {
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 72,
+   "seconds": 71,
    "tracked": 86
   },
   "tamimi": {
@@ -112,16 +112,16 @@
     "search:aquatein": 13,
     "search:aqualytes": 20
    },
-   "seconds": 65,
+   "seconds": 68,
    "tracked": 75
   },
   "panda": {
    "status": "ok",
    "requests": 34,
-   "offers": 775,
+   "offers": 773,
    "errors": [],
    "sources": {
-    "search:protein water": 60,
+    "search:protein water": 59,
     "search:clear protein": 60,
     "search:protein2o": 0,
     "search:protein milk": 60,
@@ -135,7 +135,7 @@
     "search:powerade": 0,
     "search:prime hydration": 27,
     "search:pedialyte": 0,
-    "search:energy drink": 60,
+    "search:energy drink": 59,
     "search:red bull": 60,
     "search:monster energy": 29,
     "search:code red": 60,
@@ -143,10 +143,10 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 107,
-   "tracked": 50
+   "seconds": 100,
+   "tracked": 49
   }
  },
- "tracked_listings": 294,
+ "tracked_listings": 293,
  "products": 228
 }
