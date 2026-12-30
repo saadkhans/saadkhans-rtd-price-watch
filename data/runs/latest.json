@@ -1,6 +1,6 @@
 {
- "finished_at": "2026-12-29T23:35:32+00:00",
- "date": "2026-12-29",
+ "finished_at": "2026-12-30T10:52:15+00:00",
+ "date": "2026-12-30",
  "retailers": {
   "noon": {
    "status": "blocked",
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 49,
+   "seconds": 48,
    "tracked": 83
   },
   "lulu": {
@@ -56,13 +56,13 @@
   "danube": {
    "status": "ok",
    "requests": 25,
-   "offers": 357,
+   "offers": 356,
    "errors": [],
    "sources": {
     "search:protein water": 9,
     "search:clear protein": 0,
     "search:protein2o": 100,
-    "search:protein milk": 54,
+    "search:protein milk": 53,
     "search:protein shake": 3,
     "search:protein drink": 18,
     "search:muscle milk": 1,
@@ -81,16 +81,16 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 67,
+   "seconds": 72,
    "tracked": 87
   },
   "tamimi": {
    "status": "ok",
    "requests": 24,
-   "offers": 621,
+   "offers": 619,
    "errors": [],
    "sources": {
-    "search:protein water": 20,
+    "search:protein water": 19,
     "search:clear protein": 21,
     "search:protein2o": 100,
     "search:protein milk": 38,
@@ -110,43 +110,43 @@
     "search:code red": 20,
     "search:power horse": 20,
     "search:aquatein": 13,
-    "search:aqualytes": 20
+    "search:aqualytes": 19
    },
-   "seconds": 64,
+   "seconds": 65,
    "tracked": 76
   },
   "panda": {
    "status": "ok",
    "requests": 34,
-   "offers": 733,
+   "offers": 772,
    "errors": [],
    "sources": {
-    "search:protein water": 59,
-    "search:clear protein": 58,
+    "search:protein water": 60,
+    "search:clear protein": 60,
     "search:protein2o": 0,
     "search:protein milk": 58,
     "search:protein shake": 0,
-    "search:protein drink": 55,
-    "search:muscle milk": 58,
-    "search:sports drink": 50,
-    "search:electrolyte drink": 52,
-    "search:hydration drink": 50,
+    "search:protein drink": 58,
+    "search:muscle milk": 59,
+    "search:sports drink": 59,
+    "search:electrolyte drink": 59,
+    "search:hydration drink": 59,
     "search:gatorade": 6,
     "search:powerade": 0,
-    "search:prime hydration": 26,
+    "search:prime hydration": 27,
     "search:pedialyte": 0,
-    "search:energy drink": 57,
+    "search:energy drink": 58,
     "search:red bull": 60,
     "search:monster energy": 30,
     "search:code red": 60,
-    "search:power horse": 54,
+    "search:power horse": 59,
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 103,
+   "seconds": 108,
    "tracked": 50
   }
  },
  "tracked_listings": 296,
- "products": 227
+ "products": 228
 }
