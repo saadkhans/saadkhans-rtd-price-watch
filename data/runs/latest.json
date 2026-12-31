@@ -1,6 +1,6 @@
 {
- "finished_at": "2026-12-30T23:39:29+00:00",
- "date": "2026-12-30",
+ "finished_at": "2026-12-31T11:06:11+00:00",
+ "date": "2026-12-31",
  "retailers": {
   "noon": {
    "status": "blocked",
@@ -27,19 +27,19 @@
   "nahdi": {
    "status": "ok",
    "requests": 16,
-   "offers": 413,
+   "offers": 412,
    "errors": [],
    "sources": {
     "search:protein water": 67,
     "search:clear protein": 12,
     "search:protein drink": 72,
     "search:protein shake": 52,
-    "search:electrolyte": 69,
+    "search:electrolyte": 68,
     "search:hydration drink": 62,
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 52,
+   "seconds": 49,
    "tracked": 83
   },
   "lulu": {
@@ -50,34 +50,34 @@
     "home page answered 403: '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>Attention Required! | Cloudflare</title>\\n<meta charset=\"UTF-8\">\\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\">\\n<meta name=\"robots\" content=\"noindex'"
    ],
    "sources": {},
-   "seconds": 4,
+   "seconds": 5,
    "tracked": 0
   },
   "danube": {
    "status": "ok",
    "requests": 25,
-   "offers": 373,
+   "offers": 359,
    "errors": [],
    "sources": {
     "search:protein water": 9,
     "search:clear protein": 0,
     "search:protein2o": 100,
-    "search:protein milk": 53,
+    "search:protein milk": 55,
     "search:protein shake": 3,
     "search:protein drink": 18,
     "search:muscle milk": 1,
     "search:sports drink": 7,
-    "search:electrolyte drink": 3,
-    "search:hydration drink": 11,
+    "search:electrolyte drink": 1,
+    "search:hydration drink": 4,
     "search:gatorade": 7,
-    "search:powerade": 5,
+    "search:powerade": 3,
     "search:prime hydration": 2,
     "search:pedialyte": 0,
-    "search:energy drink": 49,
-    "search:red bull": 60,
+    "search:energy drink": 48,
+    "search:red bull": 57,
     "search:monster energy": 5,
     "search:code red": 4,
-    "search:power horse": 11,
+    "search:power horse": 10,
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
@@ -87,7 +87,7 @@
   "tamimi": {
    "status": "ok",
    "requests": 24,
-   "offers": 619,
+   "offers": 620,
    "errors": [],
    "sources": {
     "search:protein water": 19,
@@ -96,7 +96,7 @@
     "search:protein milk": 38,
     "search:protein shake": 30,
     "search:protein drink": 39,
-    "search:muscle milk": 19,
+    "search:muscle milk": 20,
     "search:sports drink": 13,
     "search:electrolyte drink": 20,
     "search:hydration drink": 19,
@@ -112,13 +112,13 @@
     "search:aquatein": 13,
     "search:aqualytes": 19
    },
-   "seconds": 66,
+   "seconds": 63,
    "tracked": 76
   },
   "panda": {
    "status": "ok",
    "requests": 34,
-   "offers": 772,
+   "offers": 773,
    "errors": [],
    "sources": {
     "search:protein water": 60,
@@ -133,7 +133,7 @@
     "search:hydration drink": 59,
     "search:gatorade": 6,
     "search:powerade": 0,
-    "search:prime hydration": 27,
+    "search:prime hydration": 28,
     "search:pedialyte": 0,
     "search:energy drink": 58,
     "search:red bull": 60,
@@ -143,10 +143,10 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 109,
-   "tracked": 50
+   "seconds": 105,
+   "tracked": 51
   }
  },
- "tracked_listings": 296,
- "products": 227
+ "tracked_listings": 297,
+ "products": 228
 }
