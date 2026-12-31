@@ -1,77 +1,76 @@
 segment,rank,brand,title,pack,unit_ml,units_per_day,sar_per_day,litres_per_day,share_of_segment_value,tamimi_price,hours_measured,stock_status
-energy,1,Red Bull,Red Bull Energy Drink 250ml,1,250.0,424.2,5090,106.0,0.216,12.0,180.2,ok
-energy,2,Red Bull,Red Bull Energy Drink White Edition 250ml,1,250.0,279.8,3358,70.0,0.142,12.0,180.2,ok
-energy,3,Red Bull,Red Bull Iced Vanilla Berry Edition Energy Drink 250ml,1,250.0,264.1,3169,66.0,0.134,12.0,180.2,watch
-energy,4,Red Bull,Red Bull Energy Drink Sugar Free 250ml,1,250.0,180.3,2164,45.1,0.092,12.0,180.2,ok
-energy,5,Red Bull,Red Bull Energy Drink Blue Edition 250ml,1,250.0,96.0,1152,24.0,0.049,12.0,180.2,ok
-energy,6,Monster,Monster Ultra White Energy Drink Zero Sugar 500ml,1,500.0,112.4,1118,56.2,0.047,9.95,180.2,watch
-energy,7,Celsius,Celsius Sparkling Peach Vibe Functional Energy Drink 355ml,1,355.0,61.7,861,21.9,0.037,13.95,180.2,watch
-energy,8,Code Red,Code Red Energy Drink Regular 240ml,1,240.0,155.2,854,37.2,0.036,5.5,180.2,watch
-energy,9,Monster,Monster Energy Drink Mango Loco 500ml,1,500.0,82.7,823,41.4,0.035,9.95,180.2,watch
-energy,10,Red Bull,Red Bull Energy Drink Red Edition Watermelon 250ml,1,250.0,57.8,694,14.4,0.029,12.0,180.2,ok
-energy,11,Celsius,Celsius Sparkling Fuji Apple Pear Functional Energy Drink 355ml,1,355.0,39.2,547,13.9,0.023,13.95,180.2,watch
-energy,12,Celsius,Celsius Sparkling Watermelon Functional Energy Drink 355ml,1,355.0,38.2,533,13.6,0.023,13.95,180.2,ok
-energy,13,Celsius,Celsius Sparkling Tropical Vibe 355ml,1,355.0,36.5,509,13.0,0.022,13.95,180.2,ok
-energy,14,Red Bull,Red Bull Summer Edition Apricot Strawberry Energy Drink 250ml,1,250.0,45.9,503,11.5,0.021,10.95,180.2,ok
-energy,15,Monster,Monster Green Energy Drink 500ml,1,500.0,44.9,447,22.4,0.019,9.95,180.2,ok
-energy,16,Celsius,Celsius Sparkling Kiwi Strawberry 355ml,1,355.0,31.3,437,11.1,0.019,13.95,180.2,watch
-energy,17,Celsius,Celsius Sparkling Orange Functional Energy Drink 355ml,1,355.0,26.9,375,9.5,0.016,13.95,180.2,ok
-energy,18,Code Red,Code Red Energy Drink Zero Sugar 240ml,1,240.0,44.8,246,10.8,0.01,5.5,180.2,ok
-energy,19,Code Red,Code Red Cere Boost Blue Energy Drink 330ml,1,330.0,21.4,213,7.1,0.009,9.95,180.2,ok
-energy,20,Code Red,Code Red Energy Drink Focus Pink 330ml,1,330.0,18.4,183,6.1,0.008,9.95,180.2,ok
-energy,21,Code Red,Code Red Energy Drink Mojito 240ml X 6,6,240.0,4.4,145,6.3,0.006,33.0,99.0,ok
-energy,22,Sting,Sting Red Energy Drink Can 240ml,1,240.0,14.5,72,3.5,0.003,5.0,180.2,ok
-energy,23,Sting,Sting Red Energy Drink Can 185ml,1,185.0,17.7,53,3.3,0.002,3.0,180.2,ok
-energy,24,Sting,Sting Power Energy Drink Glass Bottle 300ml,1,300.0,5.6,28,1.7,0.001,5.0,180.2,ok
-energy,25,Code Red,Code Red Energy Drink 275ml,1,275.0,0.0,0,,0.0,10.95,48.0,falling
-hydration,1,Gatorade,Gatorade Sports Drink Cool Blue Raspberry 495ml,1,495.0,159.4,717,78.9,0.454,4.5,180.2,watch
-hydration,2,Gatorade,Gatorade Sport Fruit Punch 495ml,1,495.0,40.5,182,20.0,0.115,4.5,180.2,ok
-hydration,3,Gatorade,Gatorade Lemon Lime 495ml,1,495.0,38.9,175,19.3,0.111,4.5,180.2,ok
-hydration,4,Gatorade,Gatorade Orange 495ml,1,495.0,37.6,169,18.6,0.107,4.5,180.2,watch
-hydration,5,Gatorade,Gatorade Fruit Punch Drink 828ml,1,828.0,4.4,88,3.6,0.056,19.99,180.2,ok
-hydration,6,Gatorade,Gatorade Thirst Quencher Grape 591ml,1,591.0,4.3,73,2.5,0.046,16.95,180.2,short
-hydration,7,Gatorade,Gatorade Glacier Freeze Drink 828ml,1,828.0,2.7,54,2.2,0.034,19.99,180.2,ok
-hydration,8,Gatorade,Gatorade Glacier Cherry Drink 828ml,1,828.0,2.7,54,2.2,0.034,19.99,180.2,ok
-hydration,9,Gatorade,Gatorade Orange Drink 828ml,1,828.0,2.4,48,2.0,0.03,19.99,180.2,ok
-hydration,10,Gatorade,Gatorade Lime & Cucumber Drink 828ml,1,828.0,0.9,18,0.7,0.011,19.99,180.2,short
-protein_shake,1,Almarai,Almarai Muscle Protein Chocolate Milk 400ml,1,400.0,364.3,3260,145.7,0.204,8.95,180.2,falling
-protein_shake,2,Nada,Nada Power Milk Chocolate Protein 425ml,1,425.0,163.3,1298,69.4,0.081,7.95,180.2,watch
-protein_shake,3,Nada,Nada Milk Protein Chocolate Drink 320ml,1,320.0,220.4,1212,70.5,0.076,5.5,180.2,watch
-protein_shake,4,Nada,Nada Milk Protein Plain 320ml,1,320.0,195.8,1077,62.7,0.068,5.5,180.2,falling
-protein_shake,5,Almarai,Almarai Protein Milk Vanilla 400ml,1,400.0,123.3,980,49.3,0.061,7.95,180.2,ok
-protein_shake,6,Nada,Nada Power Milk Vanilla Protein 425ml,1,425.0,122.0,970,51.9,0.061,7.95,180.2,watch
-protein_shake,7,Nada,Nada Power Milk Strawberry Protein 425ml,1,425.0,99.1,788,42.1,0.049,7.95,180.2,watch
-protein_shake,8,Nada,Nada Protein Milk Vanilla 320Ml,1,320.0,134.0,737,42.9,0.046,5.5,180.2,watch
-protein_shake,9,Nada,Nada Protein Milk Coffee 320ml,1,320.0,133.2,733,42.6,0.046,5.5,180.2,falling
-protein_shake,10,Almarai,Almarai Protein Milk Strawberry Banana Fat Free 400ml,1,400.0,96.0,720,38.4,0.045,7.5,180.2,watch
-protein_shake,11,Almarai,Almarai Protein Milk Chocolate 400Ml,1,400.0,83.1,661,33.2,0.041,7.95,180.2,falling
-protein_shake,12,Nada,Nada Milk Protein Dates 320ml,1,320.0,97.4,536,31.2,0.034,5.5,180.2,falling
-protein_shake,13,Yopro,Yopro High Protein Chocolate Milk 300ml,1,300.0,88.3,529,26.5,0.033,5.99,180.2,ok
-protein_shake,14,Yopro,Yopro High Protein Vanilla Milk 300ml,1,300.0,85.1,510,25.5,0.032,5.99,180.2,ok
-protein_shake,15,Nada,Nada Protein Milk Strawberry 320Ml,1,320.0,91.0,500,29.1,0.031,5.5,180.2,watch
-protein_shake,16,Yopro,Yopro Strawberry Flavoured Milk 30g Protein 300ml,1,300.0,49.4,296,14.8,0.019,5.99,180.2,ok
-protein_shake,17,Almarai,Almarai Muscle Protein Milk Plain 400ml,1,400.0,18.5,157,7.4,0.01,8.5,180.2,watch
-protein_shake,18,Iconic,Iconic Chocolate Truffle Protein Drink 330ml,1,330.0,3.9,129,1.3,0.008,32.95,180.2,short
-protein_shake,19,Alpro,Alpro Protein Caramel Coffee Drink 250ml,1,250.0,6.7,87,1.7,0.005,12.95,180.2,ok
-protein_shake,20,Premier Protein,Premier Protein Chocolate Shake 325ml,1,325.0,3.3,76,1.1,0.005,22.95,180.2,short
-protein_shake,21,Arla,Arla Protein Chocolate Flavoured Shake No Added Sugar 250ml,1,250.0,9.3,74,2.3,0.005,7.95,180.2,ok
-protein_shake,22,Nada,Nada High Protein Soya Milk Plain 1L,1,1000.0,3.6,65,3.6,0.004,17.95,180.2,ok
-protein_shake,23,Optimum Nutrition,Optimum Nutrition Protein Shake Chocolate 330ml,1,330.0,2.9,64,1.0,0.004,21.99,180.2,watch
-protein_shake,24,Iconic,Iconic Cacao Greens Protein Drink 330ml,1,330.0,1.9,63,0.6,0.004,32.95,180.2,ok
-protein_shake,25,Ready,Huel Pineapple Mango Vitamin Drink Ready To Drink Complete Meal Protein Shakes 330ml,1,330.0,4.0,48,1.3,0.003,11.99,180.2,short
-protein_shake,26,Premier Protein,Premier Protein Vanilla Shake 325ml,1,325.0,2.1,48,0.7,0.003,22.95,180.2,short
-protein_shake,27,Nada,Nada High Protein Soya Milk Vanilla 1L,1,1000.0,2.4,43,2.4,0.003,17.95,180.2,watch
-protein_shake,28,Iconic,Iconic Vanilla Bean Protein Drink 330ml,1,330.0,1.3,43,0.4,0.003,32.95,180.2,watch
-protein_shake,29,Ecomil,Ecomil Organic Almond Milk Nature Protein Sugar Free 1L,1,1000.0,1.7,39,1.7,0.002,22.95,180.2,watch
-protein_shake,30,Alpro,Alpro High Protein Chocolate Drink 250ml,1,250.0,2.8,36,0.7,0.002,12.95,180.2,ok
-protein_shake,31,Iconic,Iconic Café Latte Protein Drink 330ml,1,330.0,0.9,30,0.3,0.002,32.95,180.2,short
-protein_shake,32,Luna,Luna Protein Caramel Flavor Iced Coffee 240ml,1,240.0,4.5,29,1.1,0.002,6.5,180.2,watch
-protein_shake,33,Grenade,Grenade Protein Shake Strawberry Cream 330ml,1,330.0,1.9,27,0.6,0.002,13.99,180.2,ok
-protein_shake,34,Grenade,Grenade Protein Shake Cookies and Cream 330ml,1,330.0,1.6,22,0.5,0.001,13.99,180.2,watch
-protein_shake,35,Optimum Nutrition,Optimum Nutrition Protein Shake Vanilla 330ml,1,330.0,0.9,20,0.3,0.001,21.99,180.2,watch
-protein_shake,36,Grenade,Grenade Protein Shake Salted Caramel 330ml,1,330.0,1.2,17,0.4,0.001,13.99,180.2,ok
-protein_shake,37,Luna,Luna Protein Iced Coffee Espresso 240ml,1,240.0,2.1,14,0.5,0.001,6.5,180.2,watch
-protein_shake,38,Optimum Nutrition,Optimum Nutrition Protein Shake Strawberry 330ml,1,330.0,0.3,7,0.1,0.0,21.99,180.2,watch
-protein_shake,39,Yopro,Yopro High Protein Matcha Milk 300ml,1,300.0,0.0,0,,0.0,5.99,180.2,short
-protein_water,1,Protein2o,Protein2o Protein Isolate Hydration Drink Mixberry 500ml,1,500.0,7.2,144,3.6,0.567,19.95,180.2,short
-protein_water,2,Protein2o,Protein2o Protein Isolate Hydration Drink Strawberry Watermelon 500ml,1,500.0,5.5,110,2.8,0.433,19.95,180.2,short
+energy,1,Red Bull,Red Bull Energy Drink 250ml,1,250.0,460.6,5527,115.2,0.224,12.0,192.7,ok
+energy,2,Red Bull,Red Bull Energy Drink White Edition 250ml,1,250.0,294.3,3532,73.6,0.143,12.0,192.7,ok
+energy,3,Red Bull,Red Bull Iced Vanilla Berry Edition Energy Drink 250ml,1,250.0,276.5,3318,69.1,0.135,12.0,192.7,watch
+energy,4,Red Bull,Red Bull Energy Drink Sugar Free 250ml,1,250.0,188.8,2266,47.2,0.092,12.0,192.7,ok
+energy,5,Red Bull,Red Bull Energy Drink Blue Edition 250ml,1,250.0,96.0,1152,24.0,0.047,12.0,192.7,ok
+energy,6,Monster,Monster Ultra White Energy Drink Zero Sugar 500ml,1,500.0,112.8,1122,56.4,0.046,9.95,192.7,watch
+energy,7,Code Red,Code Red Energy Drink Regular 240ml,1,240.0,200.4,1102,48.1,0.045,5.5,192.7,ok
+energy,8,Celsius,Celsius Sparkling Peach Vibe Functional Energy Drink 355ml,1,355.0,63.0,879,22.4,0.036,13.95,192.7,watch
+energy,9,Monster,Monster Energy Drink Mango Loco 500ml,1,500.0,85.2,848,42.6,0.034,9.95,192.7,watch
+energy,10,Red Bull,Red Bull Energy Drink Red Edition Watermelon 250ml,1,250.0,58.2,698,14.6,0.028,12.0,192.7,ok
+energy,11,Celsius,Celsius Sparkling Watermelon Functional Energy Drink 355ml,1,355.0,38.1,531,13.5,0.022,13.95,192.7,ok
+energy,12,Celsius,Celsius Sparkling Fuji Apple Pear Functional Energy Drink 355ml,1,355.0,37.9,529,13.5,0.021,13.95,192.7,watch
+energy,13,Red Bull,Red Bull Summer Edition Apricot Strawberry Energy Drink 250ml,1,250.0,47.1,516,11.8,0.021,10.95,192.7,ok
+energy,14,Celsius,Celsius Sparkling Tropical Vibe 355ml,1,355.0,36.1,504,12.8,0.02,13.95,192.7,ok
+energy,15,Monster,Monster Green Energy Drink 500ml,1,500.0,46.6,464,23.3,0.019,9.95,192.7,ok
+energy,16,Celsius,Celsius Sparkling Kiwi Strawberry 355ml,1,355.0,31.9,445,11.3,0.018,13.95,192.7,watch
+energy,17,Celsius,Celsius Sparkling Orange Functional Energy Drink 355ml,1,355.0,27.2,379,9.7,0.015,13.95,192.7,ok
+energy,18,Code Red,Code Red Energy Drink Zero Sugar 240ml,1,240.0,50.3,277,12.1,0.011,5.5,192.7,ok
+energy,19,Code Red,Code Red Cere Boost Blue Energy Drink 330ml,1,330.0,21.7,216,7.2,0.009,9.95,192.7,ok
+energy,20,Code Red,Code Red Energy Drink Focus Pink 330ml,1,330.0,18.1,180,6.0,0.007,9.95,192.7,ok
+energy,21,Sting,Sting Red Energy Drink Can 240ml,1,240.0,14.7,74,3.5,0.003,5.0,192.7,ok
+energy,22,Sting,Sting Red Energy Drink Can 185ml,1,185.0,19.2,58,3.6,0.002,3.0,192.7,ok
+energy,23,Sting,Sting Power Energy Drink Glass Bottle 300ml,1,300.0,5.6,28,1.7,0.001,5.0,192.7,ok
+energy,24,Code Red,Code Red Energy Drink 275ml,1,275.0,0.0,0,,0.0,10.95,60.4,falling
+hydration,1,Gatorade,Gatorade Sports Drink Cool Blue Raspberry 495ml,1,495.0,158.9,715,78.7,0.446,4.5,192.7,watch
+hydration,2,Gatorade,Gatorade Sport Fruit Punch 495ml,1,495.0,41.4,186,20.5,0.116,4.5,192.7,ok
+hydration,3,Gatorade,Gatorade Lemon Lime 495ml,1,495.0,39.6,178,19.6,0.111,4.5,192.7,ok
+hydration,4,Gatorade,Gatorade Orange 495ml,1,495.0,38.4,173,19.0,0.108,4.5,192.7,watch
+hydration,5,Gatorade,Gatorade Fruit Punch Drink 828ml,1,828.0,4.5,90,3.7,0.056,19.99,192.7,ok
+hydration,6,Gatorade,Gatorade Thirst Quencher Grape 591ml,1,591.0,4.2,71,2.5,0.044,16.95,192.7,short
+hydration,7,Gatorade,Gatorade Glacier Freeze Drink 828ml,1,828.0,3.0,60,2.5,0.037,19.99,192.7,ok
+hydration,8,Gatorade,Gatorade Glacier Cherry Drink 828ml,1,828.0,3.0,60,2.5,0.037,19.99,192.7,ok
+hydration,9,Gatorade,Gatorade Orange Drink 828ml,1,828.0,2.4,48,2.0,0.03,19.99,192.7,ok
+hydration,10,Gatorade,Gatorade Lime & Cucumber Drink 828ml,1,828.0,1.1,22,0.9,0.014,19.99,192.7,short
+protein_shake,1,Almarai,Almarai Muscle Protein Chocolate Milk 400ml,1,400.0,368.7,3300,147.5,0.209,8.95,192.7,falling
+protein_shake,2,Nada,Nada Power Milk Chocolate Protein 425ml,1,425.0,159.4,1267,67.7,0.08,7.95,192.7,watch
+protein_shake,3,Nada,Nada Milk Protein Chocolate Drink 320ml,1,320.0,220.1,1211,70.4,0.077,5.5,192.7,watch
+protein_shake,4,Nada,Nada Milk Protein Plain 320ml,1,320.0,195.4,1075,62.5,0.068,5.5,192.7,falling
+protein_shake,5,Almarai,Almarai Protein Milk Vanilla 400ml,1,400.0,119.2,948,47.7,0.06,7.95,192.7,ok
+protein_shake,6,Nada,Nada Power Milk Vanilla Protein 425ml,1,425.0,118.8,944,50.5,0.06,7.95,192.7,watch
+protein_shake,7,Nada,Nada Power Milk Strawberry Protein 425ml,1,425.0,95.2,757,40.5,0.048,7.95,192.7,watch
+protein_shake,8,Nada,Nada Protein Milk Coffee 320ml,1,320.0,137.1,754,43.9,0.048,5.5,192.7,falling
+protein_shake,9,Nada,Nada Protein Milk Vanilla 320Ml,1,320.0,131.5,723,42.1,0.046,5.5,192.7,watch
+protein_shake,10,Almarai,Almarai Protein Milk Strawberry Banana Fat Free 400ml,1,400.0,93.5,701,37.4,0.044,7.5,192.7,watch
+protein_shake,11,Almarai,Almarai Protein Milk Chocolate 400Ml,1,400.0,79.2,630,31.7,0.04,7.95,192.7,watch
+protein_shake,12,Nada,Nada Milk Protein Dates 320ml,1,320.0,98.0,539,31.4,0.034,5.5,192.7,falling
+protein_shake,13,Yopro,Yopro High Protein Chocolate Milk 300ml,1,300.0,88.8,532,26.6,0.034,5.99,192.7,ok
+protein_shake,14,Yopro,Yopro High Protein Vanilla Milk 300ml,1,300.0,86.4,518,25.9,0.033,5.99,192.7,ok
+protein_shake,15,Nada,Nada Protein Milk Strawberry 320Ml,1,320.0,87.4,481,28.0,0.03,5.5,192.7,watch
+protein_shake,16,Yopro,Yopro Strawberry Flavoured Milk 30g Protein 300ml,1,300.0,51.8,310,15.5,0.02,5.99,192.7,ok
+protein_shake,17,Almarai,Almarai Muscle Protein Milk Plain 400ml,1,400.0,18.4,156,7.4,0.01,8.5,192.7,watch
+protein_shake,18,Iconic,Iconic Chocolate Truffle Protein Drink 330ml,1,330.0,3.6,119,1.2,0.008,32.95,192.7,short
+protein_shake,19,Arla,Arla Protein Chocolate Flavoured Shake No Added Sugar 250ml,1,250.0,10.2,81,2.5,0.005,7.95,192.7,ok
+protein_shake,20,Alpro,Alpro Protein Caramel Coffee Drink 250ml,1,250.0,6.2,80,1.6,0.005,12.95,192.7,ok
+protein_shake,21,Premier Protein,Premier Protein Chocolate Shake 325ml,1,325.0,3.1,71,1.0,0.004,22.95,192.7,short
+protein_shake,22,Nada,Nada High Protein Soya Milk Plain 1L,1,1000.0,3.5,63,3.5,0.004,17.95,192.7,ok
+protein_shake,23,Optimum Nutrition,Optimum Nutrition Protein Shake Chocolate 330ml,1,330.0,2.7,59,0.9,0.004,21.99,192.7,watch
+protein_shake,24,Iconic,Iconic Cacao Greens Protein Drink 330ml,1,330.0,1.7,56,0.6,0.004,32.95,192.7,ok
+protein_shake,25,Ready,Huel Pineapple Mango Vitamin Drink Ready To Drink Complete Meal Protein Shakes 330ml,1,330.0,4.1,49,1.4,0.003,11.99,192.7,short
+protein_shake,26,Premier Protein,Premier Protein Vanilla Shake 325ml,1,325.0,2.0,46,0.7,0.003,22.95,192.7,short
+protein_shake,27,Nada,Nada High Protein Soya Milk Vanilla 1L,1,1000.0,2.4,43,2.4,0.003,17.95,192.7,watch
+protein_shake,28,Iconic,Iconic Vanilla Bean Protein Drink 330ml,1,330.0,1.2,40,0.4,0.003,32.95,192.7,watch
+protein_shake,29,Ecomil,Ecomil Organic Almond Milk Nature Protein Sugar Free 1L,1,1000.0,1.6,37,1.6,0.002,22.95,192.7,watch
+protein_shake,30,Alpro,Alpro High Protein Chocolate Drink 250ml,1,250.0,2.7,35,0.7,0.002,12.95,192.7,ok
+protein_shake,31,Luna,Luna Protein Caramel Flavor Iced Coffee 240ml,1,240.0,5.1,33,1.2,0.002,6.5,192.7,watch
+protein_shake,32,Iconic,Iconic Café Latte Protein Drink 330ml,1,330.0,0.9,30,0.3,0.002,32.95,192.7,short
+protein_shake,33,Grenade,Grenade Protein Shake Strawberry Cream 330ml,1,330.0,1.7,24,0.6,0.002,13.99,192.7,ok
+protein_shake,34,Yopro,Yopro High Protein Matcha Milk 300ml,1,300.0,3.7,22,1.1,0.001,5.99,192.7,short
+protein_shake,35,Grenade,Grenade Protein Shake Cookies and Cream 330ml,1,330.0,1.5,21,0.5,0.001,13.99,192.7,watch
+protein_shake,36,Optimum Nutrition,Optimum Nutrition Protein Shake Vanilla 330ml,1,330.0,0.9,20,0.3,0.001,21.99,192.7,watch
+protein_shake,37,Grenade,Grenade Protein Shake Salted Caramel 330ml,1,330.0,1.2,17,0.4,0.001,13.99,192.7,ok
+protein_shake,38,Luna,Luna Protein Iced Coffee Espresso 240ml,1,240.0,2.2,14,0.5,0.001,6.5,192.7,watch
+protein_shake,39,Optimum Nutrition,Optimum Nutrition Protein Shake Strawberry 330ml,1,330.0,0.2,4,0.1,0.0,21.99,192.7,watch
+protein_water,1,Protein2o,Protein2o Protein Isolate Hydration Drink Mixberry 500ml,1,500.0,7.3,146,3.6,0.549,19.95,192.7,short
+protein_water,2,Protein2o,Protein2o Protein Isolate Hydration Drink Strawberry Watermelon 500ml,1,500.0,6.0,120,3.0,0.451,19.95,192.7,short
