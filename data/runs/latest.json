@@ -1,5 +1,5 @@
 {
- "finished_at": "2027-01-01T11:14:11+00:00",
+ "finished_at": "2027-01-01T23:36:35+00:00",
  "date": "2027-01-01",
  "retailers": {
   "noon": {
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 47,
+   "seconds": 52,
    "tracked": 83
   },
   "lulu": {
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 72,
+   "seconds": 78,
    "tracked": 87
   },
   "tamimi": {
@@ -112,7 +112,7 @@
     "search:aquatein": 13,
     "search:aqualytes": 19
    },
-   "seconds": 68,
+   "seconds": 62,
    "tracked": 76
   },
   "panda": {
@@ -143,7 +143,7 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 106,
+   "seconds": 114,
    "tracked": 51
   }
  },
