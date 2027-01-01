@@ -1,6 +1,6 @@
 {
- "finished_at": "2026-12-31T23:35:29+00:00",
- "date": "2026-12-31",
+ "finished_at": "2027-01-01T11:14:11+00:00",
+ "date": "2027-01-01",
  "retailers": {
   "noon": {
    "status": "blocked",
@@ -25,23 +25,22 @@
    "tracked": 0
   },
   "nahdi": {
-   "status": "partial",
-   "requests": 12,
-   "offers": 64,
-   "errors": [
-    "search:protein water: ValueError: not JSON ('<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\\n<HTML><HEAD><META')",
-    "search:protein drink: ValueError: not JSON ('<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n</body>\\r\\n</html>')",
-    "search:electrolyte: ValueError: not JSON ('<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n</body>\\r\\n</html>')",
-    "search:hydration drink: ValueError: not JSON ('<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n</body>\\r\\n</html>')",
-    "search:pedialyte: ValueError: not JSON ('<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n</body>\\r\\n</html>')",
-    "search:aquatein: ValueError: not JSON ('<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></center>\\r\\n</body>\\r\\n</html>')"
-   ],
+   "status": "ok",
+   "requests": 16,
+   "offers": 413,
+   "errors": [],
    "sources": {
+    "search:protein water": 67,
     "search:clear protein": 12,
-    "search:protein shake": 52
+    "search:protein drink": 72,
+    "search:protein shake": 52,
+    "search:electrolyte": 69,
+    "search:hydration drink": 62,
+    "search:pedialyte": 10,
+    "search:aquatein": 69
    },
-   "seconds": 85,
-   "tracked": 42
+   "seconds": 47,
+   "tracked": 83
   },
   "lulu": {
    "status": "blocked",
@@ -57,18 +56,18 @@
   "danube": {
    "status": "ok",
    "requests": 25,
-   "offers": 359,
+   "offers": 357,
    "errors": [],
    "sources": {
     "search:protein water": 9,
     "search:clear protein": 0,
     "search:protein2o": 100,
-    "search:protein milk": 55,
+    "search:protein milk": 54,
     "search:protein shake": 3,
     "search:protein drink": 18,
     "search:muscle milk": 1,
     "search:sports drink": 7,
-    "search:electrolyte drink": 1,
+    "search:electrolyte drink": 0,
     "search:hydration drink": 4,
     "search:gatorade": 7,
     "search:powerade": 3,
@@ -82,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 68,
+   "seconds": 72,
    "tracked": 87
   },
   "tamimi": {
@@ -113,13 +112,13 @@
     "search:aquatein": 13,
     "search:aqualytes": 19
    },
-   "seconds": 64,
+   "seconds": 68,
    "tracked": 76
   },
   "panda": {
    "status": "ok",
-   "requests": 34,
-   "offers": 770,
+   "requests": 35,
+   "offers": 773,
    "errors": [],
    "sources": {
     "search:protein water": 60,
@@ -138,16 +137,16 @@
     "search:pedialyte": 0,
     "search:energy drink": 58,
     "search:red bull": 60,
-    "search:monster energy": 30,
+    "search:monster energy": 31,
     "search:code red": 60,
-    "search:power horse": 57,
+    "search:power horse": 59,
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 111,
-   "tracked": 50
+   "seconds": 106,
+   "tracked": 51
   }
  },
- "tracked_listings": 255,
- "products": 189
+ "tracked_listings": 297,
+ "products": 227
 }
