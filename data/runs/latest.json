@@ -1,6 +1,6 @@
 {
- "finished_at": "2027-01-01T23:36:35+00:00",
- "date": "2027-01-01",
+ "finished_at": "2027-01-02T10:30:30+00:00",
+ "date": "2027-01-02",
  "retailers": {
   "noon": {
    "status": "blocked",
@@ -39,7 +39,7 @@
     "search:pedialyte": 10,
     "search:aquatein": 69
    },
-   "seconds": 52,
+   "seconds": 50,
    "tracked": 83
   },
   "lulu": {
@@ -56,13 +56,13 @@
   "danube": {
    "status": "ok",
    "requests": 25,
-   "offers": 357,
+   "offers": 358,
    "errors": [],
    "sources": {
     "search:protein water": 9,
     "search:clear protein": 0,
     "search:protein2o": 100,
-    "search:protein milk": 54,
+    "search:protein milk": 55,
     "search:protein shake": 3,
     "search:protein drink": 18,
     "search:muscle milk": 1,
@@ -81,7 +81,7 @@
     "search:aquatein": 25,
     "search:aqualytes": 0
    },
-   "seconds": 78,
+   "seconds": 65,
    "tracked": 87
   },
   "tamimi": {
@@ -118,10 +118,10 @@
   "panda": {
    "status": "ok",
    "requests": 35,
-   "offers": 773,
+   "offers": 772,
    "errors": [],
    "sources": {
-    "search:protein water": 60,
+    "search:protein water": 59,
     "search:clear protein": 60,
     "search:protein2o": 0,
     "search:protein milk": 58,
@@ -143,10 +143,10 @@
     "search:aquatein": 0,
     "search:aqualytes": 0
    },
-   "seconds": 114,
-   "tracked": 51
+   "seconds": 103,
+   "tracked": 52
   }
  },
- "tracked_listings": 297,
- "products": 227
+ "tracked_listings": 298,
+ "products": 228
 }
